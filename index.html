@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direktori Demo Kafe | hanvisuals</title>
+  <meta name="description" content="Katalog demo website interaktif kafe lokal oleh hanvisuals.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <style>
+    :root {
+      --bg: #FDFCF9;
+      --surface: #F4F2EC;
+      --text: #2D3142;
+      --muted: #575B6E;
+      --dark: #15171E;
+      --accent: #51B8B9;
+      --border: #C8C6BE;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+    }
+
+    a[href], button:not(:disabled) {
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--dark);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-block: 1.25rem;
+    }
+
+    .header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+      color: var(--dark);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-left: 0.5rem;
+    }
+
+    .header-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      background-color: var(--accent);
+      color: var(--dark);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    main {
+      padding-block: 2.75rem 4rem;
+    }
+
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.85rem, 3.8vw, 2.75rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      color: var(--dark);
+    }
+
+    .lead {
+      margin: 0 0 2rem;
+      color: var(--muted);
+      max-width: 60ch;
+    }
+
+    .state-box {
+      padding: 1.75rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .state-box[hidden], .demo-grid[hidden] {
+      display: none;
+    }
+
+    .demo-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 1.15rem;
+    }
+
+    @media (min-width: 640px) {
+      .demo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .demo-card {
+      padding: 1.4rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.1rem;
+      min-width: 0;
+    }
+
+    .demo-city {
+      margin: 0 0 0.25rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .demo-name {
+      margin: 0 0 0.35rem;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+
+    .demo-theme {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .demo-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .btn-open, .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .btn-open {
+      background-color: var(--dark);
+      color: var(--bg);
+      border: 1.5px solid var(--dark);
+    }
+
+    .btn-copy {
+      background-color: var(--bg);
+      color: var(--dark);
+      border: 1.5px solid var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-block: 1.75rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-row">
+      <a href="./" class="brand">hanvisuals <span>/ Cafe Demo Factory</span></a>
+      <a href="https://hanvisuals-co.github.io" target="_blank" rel="noopener noreferrer" class="header-link">Kunjungi hanvisuals.co</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Direktori Demo Website Kafe</h1>
+      <p class="lead">Kumpulan prototipe interaktif siap kirim untuk pitching Show, Don't Tell. Pilih kafe untuk membuka halaman demo atau salin URL publiknya.</p>
+
+      <div id="dir-loading" class="state-box" aria-live="polite">
+        <p>Memuat daftar demo kafe...</p>
+      </div>
+
+      <div id="dir-error" class="state-box" role="alert" hidden>
+        <p id="dir-error-msg">Gagal membaca file demos.json.</p>
+        <button type="button" id="dir-retry" class="btn-open">Coba Muat Ulang</button>
+      </div>
+
+      <div id="dir-empty" class="state-box" hidden>
+        <p>Belum ada demo kafe di dalam demos.json. Duplikasi folder <code>template/</code> ke <code>demos/nama-kafe/</code> lalu daftarkan di <code>demos.json</code>.</p>
+      </div>
+
+      <ul id="dir-list" class="demo-grid" hidden></ul>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>hanvisuals · Direktori internal dan preview publik GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      function $(id) { return document.getElementById(id); }
+
+      async function loadDemos() {
+        const loading = $("dir-loading");
+        const errorBox = $("dir-error");
+        const emptyBox = $("dir-empty");
+        const list = $("dir-list");
+
+        loading.hidden = false;
+        errorBox.hidden = true;
+        emptyBox.hidden = true;
+        list.hidden = true;
+
+        try {
+          const res = await fetch("./demos.json", { cache: "no-store" });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const demos = await res.json();
+
+          loading.hidden = true;
+          if (!Array.isArray(demos) || demos.length === 0) {
+            emptyBox.hidden = false;
+            return;
+          }
+
+          list.innerHTML = "";
+          demos.forEach(function (demo) {
+            const li = document.createElement("li");
+            li.className = "demo-card";
+
+            const top = document.createElement("div");
+
+            const city = document.createElement("p");
+            city.className = "demo-city";
+            city.textContent = demo.city || "Indonesia";
+
+            const name = document.createElement("h2");
+            name.className = "demo-name";
+            name.textContent = demo.name || demo.slug;
+
+            const theme = document.createElement("p");
+            theme.className = "demo-theme";
+            theme.textContent = demo.themeSummary || "Tema kustom";
+
+            top.appendChild(city);
+            top.appendChild(name);
+            top.appendChild(theme);
+
+            const actions = document.createElement("div");
+            actions.className = "demo-actions";
+
+            const openLink = document.createElement("a");
+            openLink.className = "btn-open";
+            openLink.href = demo.path || ("./demos/" + demo.slug + "/");
+            openLink.textContent = "Buka Demo";
+
+            const copyBtn = document.createElement("button");
+            copyBtn.type = "button";
+            copyBtn.className = "btn-copy";
+            copyBtn.textContent = "Salin URL";
+            copyBtn.addEventListener("click", async function () {
+              const targetUrl = new URL(openLink.getAttribute("href"), window.location.href).href;
+              try {
+                await navigator.clipboard.writeText(targetUrl);
+                copyBtn.textContent = "Tersalin";
+                setTimeout(function () { copyBtn.textContent = "Salin URL"; }, 2000);
+              } catch (e) {
+                copyBtn.textContent = targetUrl;
+              }
+            });
+
+            actions.appendChild(openLink);
+            actions.appendChild(copyBtn);
+
+            li.appendChild(top);
+            li.appendChild(actions);
+            list.appendChild(li);
+          });
+
+          list.hidden = false;
+        } catch (err) {
+          loading.hidden = true;
+          errorBox.hidden = false;
+          if (window.location.protocol === "file:") {
+            $("dir-error-msg").textContent =
+              "Halaman dibuka via file:// sehingga demos.json diblokir browser. Jalankan 'python -m http.server 8000' lalu buka http://localhost:8000/.";
+          }
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        $("dir-retry").addEventListener("click", loadDemos);
+        loadDemos();
+      });
+    })();
+  </script>
+</body>
+</html>
