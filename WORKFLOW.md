@@ -19,8 +19,8 @@ Panduan standar bagi Agy untuk memproduksi demo website kafe baru dalam 5 sampai
 
 Minimal yang dibutuhkan dari user saat mulai kafe baru:
 - **Nama kafe** dan **link referensi** (website kafe, Google Maps, Linktree, atau handle Instagram).
-- **Tema visual pilihan user**: warna utama (`bg`, `surface`, `surfaceAlt`, `text`, `muted`, `accent`, `accentText`, `borderStrong`), pairing font (`display`, `body`, `googleFontsUrl`), dan radius (`card`, `button`, `input`).
-  - Jika user belum menentukan warna/font, tanyakan langsung sebelum menulis JSON atau ajukan 1 rekomendasi palet yang cocok dengan karakter kafe untuk disetujui user.
+- **Tema visual pilihan user (WAJIB dari user)**: warna utama (`bg`, `surface`, `surfaceAlt`, `text`, `muted`, `accent`, `accentText`, `borderStrong`), warna band gelap (`darkBg`, `darkSurface`, `darkText`, `darkMuted`, `darkAccent`, `darkAccentText`, `darkBorderStrong`), pairing font (`display`, `body`, `googleFontsUrl`), dan radius (`card`, `button`, `input`).
+  - **Aturan mutlak**: Agy dilarang memilih atau menebak tema warna/font sendiri. Jika user belum menyebutkan warna, font, atau mood tema, wajib tanyakan terlebih dahulu dan tunggu keputusan user sebelum menulis `cafe-data.json`.
 - **Toggle fitur (opsional)**: beri tahu modul mana yang perlu `false` di `features`. Default seluruh 5 modul aktif (`true`).
 
 ---

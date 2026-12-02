@@ -14,7 +14,8 @@
     selectedPackageId: null,
     guestCount: 15,
     selectedAddons: new Set(),
-    selectedRating: 0
+    selectedRating: 0,
+    badgeDismissed: false
   };
 
   const FINDER_STEPS = [
@@ -204,34 +205,15 @@
     }
 
     const primaryCta = $("hero-primary-cta");
-    const secondaryCta = $("hero-secondary-cta");
-
     if (primaryCta) {
       if (features.interactiveMenu) {
         primaryCta.href = "#menu";
-        primaryCta.textContent = "Lihat Menu Signature";
+        primaryCta.textContent = "Lihat Menu";
       } else if (navItems.length > 0) {
         primaryCta.href = navItems[0].href;
         primaryCta.textContent = "Lihat " + navItems[0].label;
       } else {
         primaryCta.hidden = true;
-      }
-    }
-
-    if (secondaryCta) {
-      if (features.tableReservation) {
-        secondaryCta.href = "#reservasi";
-        secondaryCta.textContent = "Reservasi Meja";
-      } else if (data.meta && data.meta.whatsappNumber) {
-        secondaryCta.href = buildWaUrl(
-          data.meta.whatsappNumber,
-          "Halo " + data.meta.name + ", saya ingin bertanya seputar kunjungan."
-        );
-        secondaryCta.target = "_blank";
-        secondaryCta.rel = "noopener noreferrer";
-        secondaryCta.textContent = "Hubungi WhatsApp";
-      } else {
-        secondaryCta.hidden = true;
       }
     }
   }
@@ -880,10 +862,10 @@
     const badge = $("agency-badge");
     if (badge && agency.enabled !== false) {
       badge.hidden = false;
-      setText("agency-label", agency.label || "Konsep Demo oleh hanvisuals");
+      setText("agency-label", "Demo hanvisuals");
       const cta = $("agency-cta");
       if (cta) {
-        cta.textContent = agency.ctaText || "Tanya Versi Live";
+        cta.textContent = "Tanya Live";
         cta.href = buildWaUrl(
           agency.whatsapp,
           "Halo hanvisuals, saya tertarik dengan konsep website demo untuk " + (meta.name || "kafe kami") + "."
@@ -894,9 +876,14 @@
 
   function setupScrollEffects() {
     const header = $("site-header");
+    const badge = $("agency-badge");
     function onScroll() {
-      if (!header) return;
-      header.classList.toggle("is-scrolled", window.scrollY > 32);
+      if (header) {
+        header.classList.toggle("is-scrolled", window.scrollY > 32);
+      }
+      if (badge && !badge.hidden) {
+        badge.classList.toggle("is-revealed", !state.badgeDismissed && window.scrollY > 280);
+      }
     }
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
@@ -1132,8 +1119,12 @@
     const agencyClose = $("agency-close-btn");
     if (agencyClose) {
       agencyClose.addEventListener("click", function () {
+        state.badgeDismissed = true;
         const badge = $("agency-badge");
-        if (badge) badge.hidden = true;
+        if (badge) {
+          badge.classList.remove("is-revealed");
+          badge.hidden = true;
+        }
       });
     }
   }
