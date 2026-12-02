@@ -57,15 +57,19 @@ Salin seluruh isi `template/` ke subfolder baru `demos/<slug>/`:
 
 Edit `demos/<slug>/cafe-data.json`:
 1. **`meta`**: Isi data kafe. Jika nomor WhatsApp kafe belum dipakai untuk demo atau user ingin semua klik demo mengarah ke WhatsApp hanvisuals saat testing, cek kembali kebutuhan user (default untuk demo pitching: pakai nomor WA kafe jika tersedia publik agar owner langsung melihat simulasi pesan masuk ke nomornya, atau pakai nomor placeholder yang jelas).
-2. **`theme`**: Masukkan warna, Google Fonts URL, dan radius pilihan user.
+2. **`theme`**: Masukkan warna terang (`bg`, `surface`, `surfaceAlt`, `text`, `muted`, `accent`, `accentText`, `borderStrong`), warna band gelap (`darkBg`, `darkSurface`, `darkText`, `darkMuted`, `darkAccent`, `darkAccentText`, `darkBorderStrong`), Google Fonts URL, dan radius pilihan user.
 3. **Cek Kontras WCAG AA (Wajib sebelum lanjut)**:
-   Jalankan script contrast checker pada pasangan warna berikut:
+   Jalankan script contrast checker pada pasangan warna terang dan gelap berikut:
    ```bash
    python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<text>" "<bg>"
    python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<muted>" "<bg>"
    python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<muted>" "<surfaceAlt>"
    python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<accentText>" "<accent>"
    python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<borderStrong>" "<bg>"
+   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<darkText>" "<darkBg>"
+   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<darkMuted>" "<darkBg>"
+   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<darkAccentText>" "<darkAccent>"
+   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<darkBorderStrong>" "<darkBg>"
    ```
    - Teks normal wajib minimal **4.5:1**.
    - Batas input/tombol (`borderStrong`) wajib minimal **3.0:1**.
@@ -77,7 +81,7 @@ Edit `demos/<slug>/cafe-data.json`:
    - `eventCalculator`: Kalkulator estimasi booking rombongan/acara.
    - `feedbackFunnel`: Simulasi QR penjaga rating (bintang 4-5 ke Maps, 1-3 ke WA owner).
    Catatan closing: ingatkan pemilik kafe bahwa kebijakan Google Maps melarang *review gating* jika dijalankan persis sama di produksi, sehingga pada versi live alur QR dapat diframing sebagai *"Kartu Masukan Pelanggan"* dengan opsi ulasan terbuka.
-5. **`menu.items`**: Pastikan tiap item memiliki `tags` (`taste`: `"creamy" | "bold" | "fresh" | "sweet"`, `temp`: `"iced" | "hot" | "both"`, `caffeine`: `"coffee" | "non-coffee"`) agar fitur *Flavor Finder* memberi hasil yang akurat.
+5. **`menu.items` & Foto Signature**: Pastikan tiap item memiliki `tags` (`taste`: `"creamy" | "bold" | "fresh" | "sweet"`, `temp`: `"iced" | "hot" | "both"`, `caffeine`: `"coffee" | "non-coffee"`) agar fitur *Flavor Finder* akurat. Item dengan `"signature": true` sebaiknya punya field `"image"` (URL Unsplash/lokal `4:3`) dan `media.ambienceImage` diisi foto suasana kafe agar bagian Signature Showcase dan Reservasi tampil maksimal.
 
 ---
 

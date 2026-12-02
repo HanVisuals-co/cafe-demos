@@ -17,21 +17,24 @@
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
+      <nav class="desktop-nav" id="desktop-nav" aria-label="Navigasi utama"></nav>
+
       <a href="#hero" class="brand-link" id="brand-link">
         <span id="brand-text" class="brand-text">Kopi Contoh</span>
       </a>
 
-      <nav class="desktop-nav" id="desktop-nav" aria-label="Navigasi utama"></nav>
-
-      <button
-        type="button"
-        class="mobile-menu-btn"
-        id="mobile-menu-btn"
-        aria-expanded="false"
-        aria-controls="mobile-drawer"
-      >
-        <span>Menu</span>
-      </button>
+      <div class="header-right">
+        <a href="#reservasi" id="header-cta" class="header-cta">Reservasi Meja</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span>Menu</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -56,7 +59,7 @@
   <section id="state-loading" class="state-screen" aria-live="polite">
     <div class="container state-box">
       <p class="state-title">Memuat halaman demo kafe...</p>
-      <p class="state-desc">Menyiapkan data menu, tema visual, dan modul interaktif.</p>
+      <p class="state-desc">Menyiapkan data menu, foto sajian, tema visual, dan modul interaktif.</p>
     </div>
   </section>
 
@@ -71,71 +74,87 @@
   </section>
 
   <main id="main" hidden>
-    <section id="hero" class="section hero-section">
-      <div class="container hero-grid">
+    <section id="hero" class="hero-section">
+      <figure class="hero-backdrop">
+        <img
+          id="hero-img"
+          src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1600&q=80"
+          alt="Suasana bar kopi dengan pencahayaan hangat dan mesin espresso"
+          width="1600"
+          height="1067"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </figure>
+
+      <div class="container hero-content">
         <div class="hero-copy">
           <p class="hero-location" id="hero-location"></p>
           <h1 id="hero-headline" class="hero-headline"></h1>
           <p id="hero-subheadline" class="hero-subheadline"></p>
-          <ul id="hero-highlights" class="hero-highlights"></ul>
           <div class="hero-actions">
-            <a href="#menu" id="hero-primary-cta" class="btn-primary">Lihat Daftar Menu</a>
-            <a href="#reservasi" id="hero-secondary-cta" class="btn-secondary">Reservasi Meja</a>
+            <a href="#menu" id="hero-primary-cta" class="btn-hero-primary">Lihat Menu Signature</a>
+            <a href="#reservasi" id="hero-secondary-cta" class="btn-hero-secondary">Reservasi Meja</a>
           </div>
-          <p class="hero-hours" id="hero-hours"></p>
         </div>
 
-        <figure class="hero-media">
-          <img
-            id="hero-img"
-            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
-            alt="Penyajian kopi kafe"
-            width="1200"
-            height="900"
-            fetchpriority="high"
-            decoding="async"
-          >
-        </figure>
+        <div class="hero-meta-bar">
+          <p class="hero-hours" id="hero-hours"></p>
+          <ul id="hero-highlights" class="hero-highlights"></ul>
+        </div>
       </div>
     </section>
 
     <section id="menu" class="section" data-feature="interactiveMenu">
       <div class="container">
-        <div class="section-head-split">
-          <div>
-            <h2 id="menu-title" class="section-title">Daftar Menu</h2>
-            <p id="menu-subtitle" class="section-subtitle"></p>
+        <div id="signature-block" class="signature-block" data-reveal>
+          <div class="section-head">
+            <p class="section-kicker">Kurasi Barista</p>
+            <h2 id="signature-title" class="section-title">Pilihan Signature Barista</h2>
+            <p id="signature-subtitle" class="section-subtitle"></p>
           </div>
-          <div class="menu-search-wrap">
-            <label for="menu-search" class="field-label">Cari menu atau bahan</label>
-            <input
-              type="search"
-              id="menu-search"
-              class="field-input"
-              placeholder="Contoh: aren, matcha, croissant"
-              autocomplete="off"
-            >
-          </div>
+          <ul class="signature-grid" id="signature-grid"></ul>
         </div>
 
-        <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Kategori menu"></div>
+        <div class="menu-board-block" data-reveal>
+          <div class="section-head-split">
+            <div>
+              <p class="section-kicker">Menu Lengkap</p>
+              <h2 id="menu-title" class="section-title">Daftar Menu</h2>
+              <p id="menu-subtitle" class="section-subtitle"></p>
+            </div>
+            <div class="menu-search-wrap">
+              <label for="menu-search" class="field-label">Cari menu atau bahan</label>
+              <input
+                type="search"
+                id="menu-search"
+                class="field-input"
+                placeholder="Contoh: aren, matcha, croissant"
+                autocomplete="off"
+              >
+            </div>
+          </div>
 
-        <ul class="menu-grid" id="menu-list"></ul>
+          <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Kategori menu"></div>
 
-        <div class="empty-box" id="menu-empty" hidden>
-          <p class="empty-title">Tidak ada menu yang cocok dengan filter saat ini.</p>
-          <p class="empty-desc">Coba kata kunci lain atau tampilkan kembali seluruh kategori.</p>
-          <button type="button" class="btn-secondary" id="menu-reset-btn">Reset Filter</button>
+          <ul class="menu-board" id="menu-list"></ul>
+
+          <div class="empty-box" id="menu-empty" hidden>
+            <p class="empty-title">Tidak ada menu yang cocok dengan filter saat ini.</p>
+            <p class="empty-desc">Coba kata kunci lain atau tampilkan kembali seluruh kategori.</p>
+            <button type="button" class="btn-secondary" id="menu-reset-btn">Reset Filter</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="rekomendasi" class="section section-alt" data-feature="flavorFinder">
-      <div class="container finder-grid">
+    <section id="rekomendasi" class="section section-dark" data-feature="flavorFinder">
+      <div class="container finder-grid" data-reveal>
         <div class="finder-intro">
           <p class="step-kicker" id="finder-step-label">Langkah 1 dari 3</p>
-          <h2 id="finder-title" class="section-title">Bingung pesan apa?</h2>
-          <p id="finder-subtitle" class="section-subtitle"></p>
+          <h2 id="finder-title" class="section-title section-title-dark">Bingung pesan apa?</h2>
+          <p id="finder-subtitle" class="section-subtitle section-subtitle-dark"></p>
         </div>
 
         <div class="finder-panel" id="finder-panel">
@@ -143,15 +162,15 @@
             <h3 id="finder-question" class="finder-question"></h3>
             <div id="finder-options" class="finder-options"></div>
             <div class="finder-controls">
-              <button type="button" class="btn-secondary btn-compact" id="finder-back-btn" hidden>Kembali</button>
+              <button type="button" class="btn-dark-outline btn-compact" id="finder-back-btn" hidden>Kembali</button>
             </div>
           </div>
 
           <div id="finder-result" class="finder-result" hidden>
-            <p class="result-kicker">Rekomendasi paling pas untukmu</p>
+            <p class="result-kicker result-kicker-dark">Rekomendasi paling pas untukmu</p>
             <div id="finder-result-list" class="finder-result-list"></div>
             <div class="finder-result-actions">
-              <button type="button" class="btn-secondary" id="finder-restart-btn">Ulangi Pilihan</button>
+              <button type="button" class="btn-dark-outline" id="finder-restart-btn">Ulangi Pilihan</button>
             </div>
           </div>
         </div>
@@ -159,10 +178,23 @@
     </section>
 
     <section id="reservasi" class="section" data-feature="tableReservation">
-      <div class="container reservation-grid">
+      <div class="container reservation-grid" data-reveal>
         <div class="reservation-info">
+          <p class="section-kicker">Kunjungan &amp; Meja</p>
           <h2 id="res-title" class="section-title">Reservasi Meja</h2>
           <p id="res-subtitle" class="section-subtitle"></p>
+
+          <figure class="ambience-media" id="ambience-figure">
+            <img
+              id="ambience-img"
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80"
+              alt="Interior ruang duduk kafe"
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
 
           <dl class="info-list">
             <div class="info-row">
@@ -242,8 +274,9 @@
     </section>
 
     <section id="event" class="section section-alt" data-feature="eventCalculator">
-      <div class="container">
+      <div class="container" data-reveal>
         <div class="section-head">
+          <p class="section-kicker">Acara &amp; Rombongan</p>
           <h2 id="event-title" class="section-title">Estimasi Booking Acara &amp; Rombongan</h2>
           <p id="event-subtitle" class="section-subtitle"></p>
         </div>
@@ -284,7 +317,7 @@
               <strong id="receipt-total" class="receipt-total"></strong>
             </div>
 
-            <a id="event-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">
+            <a id="event-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-hero-primary btn-full">
               Minta Penawaran via WhatsApp
             </a>
             <p class="receipt-disclaimer">Angka di atas adalah estimasi awal demo dan dapat disesuaikan dengan kebutuhan acara.</p>
@@ -294,8 +327,9 @@
     </section>
 
     <section id="feedback" class="section" data-feature="feedbackFunnel">
-      <div class="container feedback-container">
+      <div class="container feedback-container" data-reveal>
         <div class="feedback-card">
+          <p class="section-kicker">Simulasi QR Meja</p>
           <h2 id="feedback-title" class="section-title">Simulasi QR Meja: Penjaga Rating &amp; Masukan</h2>
           <p id="feedback-subtitle" class="section-subtitle"></p>
 
@@ -357,6 +391,8 @@
         <ul class="footer-links" id="footer-links"></ul>
       </div>
     </div>
+
+    <p class="footer-watermark" id="footer-watermark" aria-hidden="true">Kopi Contoh</p>
   </footer>
 
   <aside id="agency-badge" class="agency-badge" aria-label="Informasi pembuat demo" hidden>

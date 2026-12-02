@@ -14,40 +14,51 @@
   },
   "theme": {
     "colors": {
-      "bg": "#F7F3EC",
-      "surface": "#FFFDF9",
-      "surfaceAlt": "#ECE4D6",
-      "text": "#1E1915",
-      "muted": "#574D44",
-      "accent": "#8C3B20",
-      "accentHover": "#722E17",
-      "accentText": "#FFFDF9",
-      "border": "#C9BCAE",
-      "borderStrong": "#85776A"
+      "bg": "#F6F1E7",
+      "surface": "#FFFDF8",
+      "surfaceAlt": "#EAE1D2",
+      "text": "#161310",
+      "muted": "#564C42",
+      "accent": "#7D4E1D",
+      "accentHover": "#5E3913",
+      "accentText": "#FFFDF8",
+      "border": "#D2C7B8",
+      "borderStrong": "#7E7265",
+      "darkBg": "#121310",
+      "darkSurface": "#1B1D18",
+      "darkText": "#F7F2E8",
+      "darkMuted": "#C2B9AC",
+      "darkAccent": "#D9A74A",
+      "darkAccentHover": "#E5B864",
+      "darkAccentText": "#121310",
+      "darkBorder": "#2D3028",
+      "darkBorderStrong": "#6B675E"
     },
     "fonts": {
-      "display": "Fraunces",
+      "display": "Playfair Display",
       "body": "Plus Jakarta Sans",
-      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     },
     "radius": {
-      "card": "12px",
+      "card": "14px",
       "button": "8px",
       "input": "8px"
     }
   },
   "media": {
     "logoImage": "",
-    "heroImage": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80",
-    "heroAlt": "Secangkir kopi latte disajikan di atas meja kayu hangat"
+    "heroImage": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1600&q=80",
+    "heroAlt": "Suasana bar kopi dengan pencahayaan hangat dan mesin espresso",
+    "ambienceImage": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80",
+    "ambienceAlt": "Interior ruang duduk kafe yang tenang dengan meja kayu dan tanaman"
   },
   "hero": {
     "headline": "Seduhan pagi yang tenang di jantung kota",
-    "subheadline": "Contoh tata letak website interaktif untuk kafe lokal. Pelanggan bisa cek menu, cari rasa yang cocok, dan reservasi meja langsung ke WhatsApp.",
+    "subheadline": "Racikan espresso harian, seduh manual single origin, dan ruang nyaman untuk bekerja atau bercengkerama tanpa terburu-buru.",
     "highlights": [
       "Seduh manual dan espresso harian",
-      "Area indoor ber-AC dan halaman belakang",
-      "Reservasi cepat langsung lewat WhatsApp"
+      "Ruang indoor ber-AC dan area taman",
+      "Reservasi meja instan ke WhatsApp"
     ]
   },
   "features": {
@@ -60,6 +71,8 @@
   "menu": {
     "title": "Daftar Menu",
     "subtitle": "Harga contoh untuk keperluan demo. Pilih kategori atau cari minuman favoritmu.",
+    "signatureTitle": "Pilihan Signature Barista",
+    "signatureSubtitle": "Empat sajian yang paling sering dicari tamu saat mampir pertama kali.",
     "categories": [
       "Semua",
       "Kopi Susu",
@@ -75,6 +88,7 @@
         "price": 24000,
         "description": "Double ristretto arabika dipadukan susu segar dan sirup aren bakar.",
         "signature": true,
+        "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
         "tags": {
           "taste": "creamy",
           "temp": "iced",
@@ -101,6 +115,7 @@
         "price": 30000,
         "description": "Seduh tetes dengan karakter beri matang, cokelat lembut, dan aftertaste bersih.",
         "signature": true,
+        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80",
         "tags": {
           "taste": "fresh",
           "temp": "both",
@@ -127,6 +142,7 @@
         "price": 29000,
         "description": "Bubuk matcha Jepang diseduh dengan susu segar dan sedikit manis alami.",
         "signature": true,
+        "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80",
         "tags": {
           "taste": "creamy",
           "temp": "both",
@@ -166,6 +182,7 @@
         "price": 34000,
         "description": "Kue keju panggang karamel bertekstur lembut di bagian tengah.",
         "signature": true,
+        "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
         "tags": {
           "taste": "sweet",
           "temp": "both",

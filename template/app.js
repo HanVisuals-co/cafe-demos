@@ -79,7 +79,16 @@
       accentHover: "--accent-hover",
       accentText: "--accent-text",
       border: "--border",
-      borderStrong: "--border-strong"
+      borderStrong: "--border-strong",
+      darkBg: "--dark-bg",
+      darkSurface: "--dark-surface",
+      darkText: "--dark-text",
+      darkMuted: "--dark-muted",
+      darkAccent: "--dark-accent",
+      darkAccentHover: "--dark-accent-hover",
+      darkAccentText: "--dark-accent-text",
+      darkBorder: "--dark-border",
+      darkBorderStrong: "--dark-border-strong"
     };
 
     Object.keys(colorMap).forEach(function (key) {
@@ -175,13 +184,32 @@
       footerLinks.appendChild(li);
     }
 
+    const headerCta = $("header-cta");
+    if (headerCta) {
+      if (features.tableReservation) {
+        headerCta.href = "#reservasi";
+        headerCta.textContent = "Reservasi Meja";
+        headerCta.removeAttribute("target");
+      } else if (data.meta && data.meta.whatsappNumber) {
+        headerCta.href = buildWaUrl(
+          data.meta.whatsappNumber,
+          "Halo " + data.meta.name + ", saya ingin bertanya seputar kunjungan."
+        );
+        headerCta.target = "_blank";
+        headerCta.rel = "noopener noreferrer";
+        headerCta.textContent = "Hubungi WhatsApp";
+      } else {
+        headerCta.hidden = true;
+      }
+    }
+
     const primaryCta = $("hero-primary-cta");
     const secondaryCta = $("hero-secondary-cta");
 
     if (primaryCta) {
       if (features.interactiveMenu) {
         primaryCta.href = "#menu";
-        primaryCta.textContent = "Lihat Daftar Menu";
+        primaryCta.textContent = "Lihat Menu Signature";
       } else if (navItems.length > 0) {
         primaryCta.href = navItems[0].href;
         primaryCta.textContent = "Lihat " + navItems[0].label;
@@ -256,6 +284,91 @@
       }
       heroImg.alt = media.heroAlt || "Suasana dan sajian di " + meta.name;
     }
+
+    const ambienceFigure = $("ambience-figure");
+    const ambienceImg = $("ambience-img");
+    if (ambienceFigure && ambienceImg) {
+      if (media.ambienceImage) {
+        ambienceFigure.hidden = false;
+        ambienceImg.src = media.ambienceImage;
+        ambienceImg.alt = media.ambienceAlt || "Suasana ruang duduk di " + meta.name;
+      } else {
+        ambienceFigure.hidden = true;
+      }
+    }
+  }
+
+  function renderSignatureShowcase(data) {
+    if (!data.features || !data.features.interactiveMenu) return;
+    const menu = data.menu || {};
+    const sigBlock = $("signature-block");
+    const sigGrid = $("signature-grid");
+    if (!sigBlock || !sigGrid) return;
+
+    setText("signature-title", menu.signatureTitle || "Pilihan Signature Barista");
+    setText("signature-subtitle", menu.signatureSubtitle || "");
+
+    const signatureItems = (menu.items || []).filter(function (item) {
+      return Boolean(item.signature && item.image);
+    }).slice(0, 4);
+
+    if (signatureItems.length === 0) {
+      sigBlock.hidden = true;
+      return;
+    }
+
+    sigBlock.hidden = false;
+    sigGrid.innerHTML = "";
+    signatureItems.forEach(function (item) {
+      const li = document.createElement("li");
+      li.className = "signature-card";
+
+      const media = document.createElement("div");
+      media.className = "signature-media";
+
+      const img = document.createElement("img");
+      img.src = item.image;
+      img.alt = item.name;
+      img.width = 800;
+      img.height = 600;
+      img.loading = "lazy";
+      img.decoding = "async";
+
+      const tag = document.createElement("span");
+      tag.className = "signature-tag";
+      tag.textContent = "Signature";
+
+      media.appendChild(img);
+      media.appendChild(tag);
+
+      const body = document.createElement("div");
+      body.className = "signature-body";
+
+      const cat = document.createElement("p");
+      cat.className = "signature-cat";
+      cat.textContent = item.category;
+
+      const name = document.createElement("h3");
+      name.className = "signature-name";
+      name.textContent = item.name;
+
+      const desc = document.createElement("p");
+      desc.className = "signature-desc";
+      desc.textContent = item.description;
+
+      const price = document.createElement("p");
+      price.className = "signature-price";
+      price.textContent = formatRupiah(item.price);
+
+      body.appendChild(cat);
+      body.appendChild(name);
+      body.appendChild(desc);
+      body.appendChild(price);
+
+      li.appendChild(media);
+      li.appendChild(body);
+      sigGrid.appendChild(li);
+    });
   }
 
   function renderMenu(data) {
@@ -433,18 +546,18 @@
       title.textContent = item.name;
 
       const price = document.createElement("span");
-      price.className = "menu-item-price";
+      price.className = "finder-rec-price";
       price.textContent = formatRupiah(item.price);
 
       head.appendChild(title);
       head.appendChild(price);
 
       const desc = document.createElement("p");
-      desc.className = "menu-item-desc";
+      desc.className = "finder-rec-desc";
       desc.textContent = item.description;
 
       const waLink = document.createElement("a");
-      waLink.className = "btn-primary btn-compact";
+      waLink.className = "btn-hero-primary btn-compact";
       waLink.target = "_blank";
       waLink.rel = "noopener noreferrer";
       waLink.textContent = "Pesan Menu Ini via WhatsApp";
@@ -762,6 +875,7 @@
       "footer-demo-note",
       "Halaman ini adalah prototipe interaktif oleh hanvisuals. Informasi final mengikuti konfirmasi pemilik kafe."
     );
+    setText("footer-watermark", meta.name || "Kopi Contoh");
 
     const badge = $("agency-badge");
     if (badge && agency.enabled !== false) {
@@ -776,6 +890,41 @@
         );
       }
     }
+  }
+
+  function setupScrollEffects() {
+    const header = $("site-header");
+    function onScroll() {
+      if (!header) return;
+      header.classList.toggle("is-scrolled", window.scrollY > 32);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    const revealEls = document.querySelectorAll("[data-reveal]");
+    const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion || typeof IntersectionObserver === "undefined") {
+      revealEls.forEach(function (el) {
+        el.classList.add("is-visible");
+      });
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+
+    revealEls.forEach(function (el) {
+      observer.observe(el);
+    });
   }
 
   function openMobileDrawer() {
@@ -1011,6 +1160,7 @@
       applyTheme(data.theme);
       applyFeatures(data);
       renderHeaderAndHero(data);
+      renderSignatureShowcase(data);
       renderMenu(data);
       renderFlavorFinder(data);
       renderReservation(data);
@@ -1021,6 +1171,7 @@
       loadingEl.hidden = true;
       mainEl.hidden = false;
       footerEl.hidden = false;
+      setupScrollEffects();
     } catch (err) {
       loadingEl.hidden = true;
       errorEl.hidden = false;
