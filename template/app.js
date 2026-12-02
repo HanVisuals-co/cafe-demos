@@ -874,6 +874,181 @@
     }
   }
 
+  function createLeafSvg(size) {
+    return (
+      '<svg width="' +
+      size +
+      '" height="' +
+      size +
+      '" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M52 12C33 13 18 24 14 44c19-3 32-16 38-32z"></path>' +
+      '<path d="M12 50c9-11 22-22 36-32"></path>' +
+      '<path d="M26 35c-2-5-1-10 2-14M34 28c4 1 8 0 11-2"></path>' +
+      "</svg>"
+    );
+  }
+
+  function createBeanSvg(size) {
+    return (
+      '<svg width="' +
+      size +
+      '" height="' +
+      size +
+      '" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<ellipse cx="32" cy="32" rx="16" ry="23" transform="rotate(-18 32 32)"></ellipse>' +
+      '<path d="M25 13c7 11 1 25 11 38"></path>' +
+      "</svg>"
+    );
+  }
+
+  function renderAmbientMotifs(data) {
+    const layers = document.querySelectorAll(".ambient-layer");
+    layers.forEach(function (layer) {
+      layer.innerHTML = "";
+    });
+
+    const motion = (data && data.motion) || {};
+    if (motion.enabled === false || motion.motif === "none") return;
+
+    const motifType = motion.motif || "botanical-coffee";
+    const allowLeaf = motifType === "botanical-coffee" || motifType === "botanical";
+    const allowBean = motifType === "botanical-coffee" || motifType === "coffee";
+
+    const specs = [
+      {
+        zone: "hero",
+        kind: "leaf",
+        size: 132,
+        top: "14%",
+        right: "6%",
+        speed: -0.14,
+        drift: 18,
+        rotate: -12
+      },
+      {
+        zone: "hero",
+        kind: "bean",
+        size: 62,
+        bottom: "7%",
+        right: "6%",
+        speed: -0.22,
+        drift: -14,
+        rotate: 22
+      },
+      {
+        zone: "intro",
+        kind: "leaf",
+        size: 96,
+        top: "5%",
+        right: "4%",
+        speed: 0.12,
+        drift: 14,
+        rotate: 18
+      },
+      {
+        zone: "intro",
+        kind: "bean",
+        size: 56,
+        bottom: "10%",
+        right: "7%",
+        speed: -0.15,
+        drift: -12,
+        rotate: -24
+      },
+      {
+        zone: "dark",
+        kind: "leaf",
+        size: 124,
+        top: "12%",
+        right: "5%",
+        speed: 0.14,
+        drift: -16,
+        rotate: -16
+      },
+      {
+        zone: "dark",
+        kind: "bean",
+        size: 62,
+        bottom: "10%",
+        left: "5%",
+        speed: -0.12,
+        drift: 14,
+        rotate: 28
+      }
+    ];
+
+    specs.forEach(function (spec) {
+      if (spec.kind === "leaf" && !allowLeaf) return;
+      if (spec.kind === "bean" && !allowBean) return;
+
+      const layer = document.querySelector('.ambient-layer[data-ambient-zone="' + spec.zone + '"]');
+      if (!layer) return;
+
+      const node = document.createElement("div");
+      node.className = "ambient-motif";
+      node.setAttribute("aria-hidden", "true");
+      node.setAttribute("data-parallax-speed", String(spec.speed));
+      node.setAttribute("data-parallax-drift", String(spec.drift));
+      node.setAttribute("data-base-rotate", String(spec.rotate));
+
+      if (spec.top) node.style.top = spec.top;
+      if (spec.bottom) node.style.bottom = spec.bottom;
+      if (spec.left) node.style.left = spec.left;
+      if (spec.right) node.style.right = spec.right;
+
+      node.style.transform = "translate3d(0, 0, 0) rotate(" + spec.rotate + "deg)";
+      node.innerHTML = spec.kind === "leaf" ? createLeafSvg(spec.size) : createBeanSvg(spec.size);
+      layer.appendChild(node);
+    });
+  }
+
+  function setupParallaxMotion() {
+    const heroBackdrop = document.querySelector(".hero-backdrop");
+    const motifs = Array.from(document.querySelectorAll(".ambient-motif"));
+    if (!heroBackdrop && motifs.length === 0) return;
+
+    let ticking = false;
+
+    function updateFrame() {
+      ticking = false;
+      const scrollY = window.scrollY || 0;
+
+      if (heroBackdrop && scrollY < window.innerHeight * 1.3) {
+        const heroOffset = Math.round(scrollY * 0.16 * 10) / 10;
+        heroBackdrop.style.transform = "translate3d(0, " + heroOffset + "px, 0)";
+      }
+
+      const viewH = window.innerHeight || 800;
+      motifs.forEach(function (node) {
+        const section = node.closest("section");
+        if (!section) return;
+        const rect = section.getBoundingClientRect();
+        if (rect.bottom < -120 || rect.top > viewH + 120) return;
+
+        const progress = (viewH * 0.5 - (rect.top + rect.height * 0.5)) / viewH;
+        const speed = Number(node.getAttribute("data-parallax-speed")) || 0;
+        const drift = Number(node.getAttribute("data-parallax-drift")) || 0;
+        const baseRotate = Number(node.getAttribute("data-base-rotate")) || 0;
+
+        const dy = Math.round(progress * speed * 260 * 10) / 10;
+        const dx = Math.round(progress * drift * 10) / 10;
+        const rot = Math.round((baseRotate + progress * 10) * 10) / 10;
+
+        node.style.transform = "translate3d(" + dx + "px, " + dy + "px, 0) rotate(" + rot + "deg)";
+      });
+    }
+
+    function requestFrame() {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateFrame);
+      }
+    }
+
+    window.addEventListener("scroll", requestFrame, { passive: true });
+    updateFrame();
+  }
+
   function setupScrollEffects() {
     const header = $("site-header");
     const badge = $("agency-badge");
@@ -896,6 +1071,8 @@
       });
       return;
     }
+
+    setupParallaxMotion();
 
     const observer = new IntersectionObserver(
       function (entries) {
@@ -1158,6 +1335,7 @@
       renderEventCalculator(data);
       renderFeedbackFunnel(data);
       renderFooterAndAgency(data);
+      renderAmbientMotifs(data);
 
       loadingEl.hidden = true;
       mainEl.hidden = false;

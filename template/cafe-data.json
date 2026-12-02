@@ -68,6 +68,10 @@
     "eventCalculator": true,
     "feedbackFunnel": true
   },
+  "motion": {
+    "enabled": true,
+    "motif": "botanical-coffee"
+  },
   "menu": {
     "title": "Daftar Menu",
     "subtitle": "Harga contoh untuk keperluan demo. Pilih kategori atau cari minuman favoritmu.",

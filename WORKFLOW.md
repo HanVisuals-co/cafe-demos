@@ -82,6 +82,7 @@ Edit `demos/<slug>/cafe-data.json`:
    - `feedbackFunnel`: Simulasi QR penjaga rating (bintang 4-5 ke Maps, 1-3 ke WA owner).
    Catatan closing: ingatkan pemilik kafe bahwa kebijakan Google Maps melarang *review gating* jika dijalankan persis sama di produksi, sehingga pada versi live alur QR dapat diframing sebagai *"Kartu Masukan Pelanggan"* dengan opsi ulasan terbuka.
 5. **`menu.items` & Foto Signature**: Pastikan tiap item memiliki `tags` (`taste`: `"creamy" | "bold" | "fresh" | "sweet"`, `temp`: `"iced" | "hot" | "both"`, `caffeine`: `"coffee" | "non-coffee"`) agar fitur *Flavor Finder* akurat. Item dengan `"signature": true` sebaiknya punya field `"image"` (URL Unsplash/lokal `4:3`) dan `media.ambienceImage` diisi foto suasana kafe agar bagian Signature Showcase dan Reservasi tampil maksimal.
+6. **`motion` (Opsional)**: Gunakan `"enabled": true` dan `"motif"` (`"botanical-coffee"`, `"botanical"`, `"coffee"`, atau `"none"`) untuk mengatur animasi garis daun dan biji kopi saat scroll sesuai karakter kafe.
 
 ---
 
