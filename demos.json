@@ -5,5 +5,12 @@
     "city": "Surabaya",
     "themeSummary": "Espresso & Warm Ivory · Playfair Display + Plus Jakarta Sans",
     "path": "./template/"
+  },
+  {
+    "slug": "labore-coffee-eatery",
+    "name": "Labore Coffee Eatery",
+    "city": "Malang",
+    "themeSummary": "Espresso Noir & Foam Cream · Josefin Sans + Outfit",
+    "path": "./demos/labore-coffee-eatery/"
   }
 ]

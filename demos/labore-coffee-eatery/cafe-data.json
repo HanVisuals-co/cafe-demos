@@ -1,0 +1,1100 @@
+{
+  "meta": {
+    "slug": "labore-coffee-eatery",
+    "name": "Labore Coffee Eatery",
+    "badgeNote": "Konsep Demo",
+    "city": "Malang",
+    "neighborhood": "Soekarno Hatta, Malang",
+    "address": "Jl. Soekarno Hatta No. 25, Mojolangu, Lowokwaru, Kota Malang",
+    "hours": "Setiap hari, 08.00 - 23.00 WIB",
+    "mapsUrl": "https://maps.google.com/?q=Labore+Coffee+Eatery+Jl.+Soekarno+Hatta+No.+25+Malang",
+    "instagramHandle": "@laborecoffeeeatery",
+    "instagramUrl": "https://www.instagram.com/laborecoffeeeatery/",
+    "whatsappNumber": "6281919047777",
+    "wordmark": "LABORĖ",
+    "wordmarkSub": "COFFEE EATERY"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#0E0806",
+      "surface": "#1B0E09",
+      "surfaceAlt": "#26140C",
+      "text": "#F4ECE2",
+      "muted": "#CDA787",
+      "accent": "#D68B57",
+      "accentHover": "#E3A275",
+      "accentText": "#0B0604",
+      "border": "#33150A",
+      "borderStrong": "#A8714D",
+      "darkBg": "#0B0604",
+      "darkSurface": "#1B0E09",
+      "darkText": "#F4ECE2",
+      "darkMuted": "#CDA787",
+      "darkAccent": "#D68B57",
+      "darkAccentHover": "#E3A275",
+      "darkAccentText": "#0B0604",
+      "darkBorder": "#33150A",
+      "darkBorderStrong": "#A8714D"
+    },
+    "fonts": {
+      "display": "Josefin Sans",
+      "body": "Outfit",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&family=Outfit:wght@300;400;500;600;700&display=swap"
+    },
+    "radius": {
+      "card": "4px",
+      "button": "2px",
+      "input": "2px"
+    }
+  },
+  "media": {
+    "logoImage": "",
+    "heroImage": "./assets/hero-espresso.jpg",
+    "heroAlt": "Espresso dituang ke gelas susu di bar Labore",
+    "ambienceImage": "./assets/interior-oura.jpg",
+    "ambienceAlt": "Interior Labore at OURA dengan gorden merah dan rak kayu"
+  },
+  "hero": {
+    "headline": "Your ultimate WFC companion.",
+    "subheadline": "Espresso harian, manual brew, dan ruang tenang di Soekarno Hatta untuk kerja, meeting, atau sekadar ngopi sampai malam.",
+    "highlights": [
+      "Buka setiap hari sampai 23.00",
+      "Ruang WFC dan meeting room",
+      "Reservasi meja langsung ke WhatsApp"
+    ],
+    "headlineParts": [
+      {
+        "t": "Your "
+      },
+      {
+        "t": "ultimate WFC",
+        "b": true
+      },
+      {
+        "t": " companion."
+      }
+    ]
+  },
+  "features": {
+    "interactiveMenu": true,
+    "flavorFinder": true,
+    "tableReservation": true,
+    "eventCalculator": true,
+    "feedbackFunnel": true
+  },
+  "motion": {
+    "enabled": true,
+    "motif": "none"
+  },
+  "menu": {
+    "title": "Daftar Menu",
+    "subtitle": "Nama dan harga dari buku menu Labore. Harga bisa berubah, cek kembali di kafe.",
+    "signatureTitle": "Favorit di Labore",
+    "signatureSubtitle": "Yang paling sering menemani sesi kerja dan pagi kamu di Labore.",
+    "categories": [
+      "Classic 25",
+      "Barista Signature",
+      "Sweet Ice Coffee",
+      "Manual Brew",
+      "Coffee Canned",
+      "Non Coffee",
+      "Fresh n Fun",
+      "Tea & Matcha",
+      "Main Course",
+      "Noodle & Pasta",
+      "Wings & Fries",
+      "Snack",
+      "Pastry & Dessert"
+    ],
+    "items": [
+      {
+        "id": "coffee-pastry-bundle",
+        "name": "Coffee & Pastry Bundle",
+        "category": "Classic 25",
+        "price": 39000,
+        "description": "Paket morning ritual: kopi dan pastry, tersedia 08.00 - 11.00. Harga mulai Rp39.000++.",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "coffee"
+        },
+        "image": "./assets/croissant-latte.jpg"
+      },
+      {
+        "id": "americano",
+        "name": "Americano",
+        "category": "Classic 25",
+        "price": 19000,
+        "description": "Clean, smooth, dan tanpa drama. Kopi klasik yang simple dan nikmat.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "smooth-latte-25",
+        "name": "Smooth Latte 25",
+        "category": "Classic 25",
+        "price": 23000,
+        "description": "Espresso ditambahkan fresh milk, perpaduan rasa creamy, balance, dan bikin nagih. Ice/hot.",
+        "signature": true,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        },
+        "image": "./assets/latte-art.jpg"
+      },
+      {
+        "id": "cappucino",
+        "name": "Cappucino",
+        "category": "Classic 25",
+        "price": 24000,
+        "description": "Espresso one shot dengan susu yang disteam hingga creamy. Hot only.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "dirty-25-latte",
+        "name": "Dirty 25 Latte",
+        "category": "Classic 25",
+        "price": 26000,
+        "description": "Espresso bold langsung dituangkan ke susu dingin tanpa diaduk.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "salted-cream-bliss",
+        "name": "Salted Cream Bliss",
+        "category": "Barista Signature",
+        "price": 30000,
+        "description": "Kombinasi rasa creamy, salty, dan rich yang bikin nagih.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "mont-blanc",
+        "name": "Mont Blanc",
+        "category": "Barista Signature",
+        "price": 28000,
+        "description": "Cold brew ditambahkan cream yang lembut dengan citrus aromatic.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "black-sesame-latte",
+        "name": "Black Sesame Latte",
+        "category": "Barista Signature",
+        "price": 30000,
+        "description": "Nutty dan creamy dengan aroma black sesame khas Jepang.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "cocoa-cola-float",
+        "name": "Cocoa Cola Float",
+        "category": "Barista Signature",
+        "price": 28000,
+        "description": "Kombinasi Coca-cola, espresso, dan ice cream yang segar dan unik.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "peoples-choice",
+        "name": "People's Choice",
+        "category": "Sweet Ice Coffee",
+        "price": 20000,
+        "description": "Best-seller kopi susu, smooth dan balance. 12 oz Rp20.000, 16 oz Rp26.000.",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        },
+        "image": "./assets/takeaway-cup.jpg"
+      },
+      {
+        "id": "cold-war-70",
+        "name": "Cold War 70",
+        "category": "Sweet Ice Coffee",
+        "price": 20000,
+        "description": "Espresso yang strong dan smooth, kopi susu dingin tanpa manis berlebih. 12 oz Rp20.000, 16 oz Rp26.000.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "royal-honey-bee",
+        "name": "Royal Honey Bee",
+        "category": "Sweet Ice Coffee",
+        "price": 28000,
+        "description": "Espresso, madu alami, lemon segar, dan oat milk. Light dan citrusy.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "golden-aren-drip",
+        "name": "Golden Aren Drip",
+        "category": "Sweet Ice Coffee",
+        "price": 23000,
+        "description": "Espresso ditambah gula aren asli, manis alami yang pas.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "handcrafted-brew",
+        "name": "Handcrafted Brew",
+        "category": "Manual Brew",
+        "price": 28000,
+        "description": "V60, Kalita, atau Aeropress untuk rasa kopi yang lebih clean.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "chilled-filter-brew",
+        "name": "Chilled Filter Brew",
+        "category": "Manual Brew",
+        "price": 28000,
+        "description": "Cold brew yang light tapi tetap punya karakter kuat.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "canned-hazelnut",
+        "name": "Canned Hazelnut",
+        "category": "Coffee Canned",
+        "price": 28000,
+        "description": "Kopi susu kalengan rasa hazelnut.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "canned-oat-pandan",
+        "name": "Canned Oat Pandan",
+        "category": "Coffee Canned",
+        "price": 28000,
+        "description": "Kopi susu kalengan dengan oat milk dan pandan.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "canned-coconut",
+        "name": "Canned Coconut",
+        "category": "Coffee Canned",
+        "price": 28000,
+        "description": "Kopi susu kalengan rasa kelapa.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "canned-baileys",
+        "name": "Canned Baileys",
+        "category": "Coffee Canned",
+        "price": 28000,
+        "description": "Kopi susu kalengan rasa Baileys.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "canned-classic",
+        "name": "Canned Classic",
+        "category": "Coffee Canned",
+        "price": 28000,
+        "description": "Kopi susu kalengan rasa original.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "velvet-latte",
+        "name": "Velvet Latte",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Terinspirasi rasa lembut dan manis red velvet cake.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "labore-ginger-butter",
+        "name": "Labore Ginger Butter",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Clean dan fresh non-alcoholic beer dengan cream yang smooth.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choco-royale",
+        "name": "Choco Royale",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Dark cokelat yang pekat dengan hint pahit khas cocoa.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "coguma-latte",
+        "name": "Coguma Latte",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Coconut goguma latte creamy dengan tekstur super smooth.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "kyoto-inu-matcha",
+        "name": "Kyoto Inu Matcha",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Matcha khas Jepang yang ringan dan creamy.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sunbrust-citrus",
+        "name": "Sunbrust Citrus",
+        "category": "Fresh n Fun",
+        "price": 30000,
+        "description": "Jus jeruk fresh yang penuh vitamin C. Boost your immune and energy.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lively-lychee-yakult",
+        "name": "Lively Lychee Yakult",
+        "category": "Fresh n Fun",
+        "price": 32000,
+        "description": "Kombinasi Yakult yang creamy dengan lychee fruity yang fresh.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "berry-watermelons-bliss",
+        "name": "Berry Watermelons Bliss",
+        "category": "Fresh n Fun",
+        "price": 34000,
+        "description": "Semangka segar dipadukan mixed berries, juicy dan balance.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pure-noir-brew",
+        "name": "Pure Noir Brew",
+        "category": "Tea & Matcha",
+        "price": 15000,
+        "description": "Classic black tea, bold dan deep flavor buat yang suka teh tanpa tambahan rasa.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "zesty-lemon-splash",
+        "name": "Zesty Lemon Splash",
+        "category": "Tea & Matcha",
+        "price": 22000,
+        "description": "Lemon tea yang fresh dan citrusy untuk energy boost sepanjang hari.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lush-lychee-breeze",
+        "name": "Lush Lychee Breeze",
+        "category": "Tea & Matcha",
+        "price": 22000,
+        "description": "Floral lychee tea yang manis dan fruity dengan aftertaste calming.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "apple-spice-royale",
+        "name": "Apple Spice Royale",
+        "category": "Tea & Matcha",
+        "price": 22000,
+        "description": "Apple-infused tea dengan cinnamon dan spice. Cozy dan rich.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "inu-matcha-usucha",
+        "name": "Inu Matcha Usucha",
+        "category": "Tea & Matcha",
+        "price": 30000,
+        "description": "Matcha diseduh tradisional, lebih light dan segar. Pilih blend Aoi, Ojji, atau Yui.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "inu-matcha-latte",
+        "name": "Inu Matcha Latte",
+        "category": "Tea & Matcha",
+        "price": 35000,
+        "description": "Bubuk matcha dengan susu dingin, dikombinasikan dengan Labore Milk Blend.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "classic-25-fried-rice",
+        "name": "Classic 25 Fried Rice",
+        "category": "Main Course",
+        "price": 30000,
+        "description": "Nasi goreng bumbu merah khas Labore, dimasak dengan telur bebek spesial.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-sapi-bakar-with-fried-egg",
+        "name": "Nasi Sapi Bakar with Fried Egg",
+        "category": "Main Course",
+        "price": 40000,
+        "description": "Irisan smoked brisket yang dimarinasi, dengan flavorful beef broth.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "grilled-fried-locomoco",
+        "name": "Grilled/Fried Locomoco",
+        "category": "Main Course",
+        "price": 42000,
+        "description": "Grilled/fried beef patty, with choice of carbo and sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "hambagu-steak",
+        "name": "Hambagu Steak",
+        "category": "Main Course",
+        "price": 60000,
+        "description": "Grilled/fried beef patty, with choice of carbo and sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "signature-nasi-lemak",
+        "name": "Signature Nasi Lemak",
+        "category": "Main Course",
+        "price": 36000,
+        "description": "Nasi lemak yang gurih dan wangi, dimasak dengan santan yang creamy.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nanban-chicken",
+        "name": "Nanban Chicken",
+        "category": "Main Course",
+        "price": 39000,
+        "description": "Chicken fillet, tar-tar, spring onion.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-katsu-curry",
+        "name": "Chicken Katsu Curry",
+        "category": "Main Course",
+        "price": 39000,
+        "description": "Chicken breast, scrambled egg, Japanese curry sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "salted-egg-chicken",
+        "name": "Salted Egg Chicken",
+        "category": "Main Course",
+        "price": 39000,
+        "description": "Chicken pop, salted egg sauce, curry leaf, red chili.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pho-bo",
+        "name": "Pho Bo",
+        "category": "Noodle & Pasta",
+        "price": 47000,
+        "description": "Vietnam noodles, meatball, beef meltique, vegetables, beef stock.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "char-kwetiaw",
+        "name": "Char Kwetiaw",
+        "category": "Noodle & Pasta",
+        "price": 34000,
+        "description": "Kwetiau lebar digoreng dengan api besar (wok hei) untuk aroma smoky khas.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "creamy-tori-paitan",
+        "name": "Creamy Tori Paitan",
+        "category": "Noodle & Pasta",
+        "price": 42000,
+        "description": "Creamy miso broth, ramen noodle, narutomaki, ajitsuke. Topping: chasu 42, katsu 46, karage 49, beef patty 53 (ribu).",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tan-tan-ramen",
+        "name": "Tan-Tan Ramen",
+        "category": "Noodle & Pasta",
+        "price": 45000,
+        "description": "Spicy cream broth, ramen noodle, narutomaki, ajitsuke tamago, nori. Topping: chasu 45, katsu 49, karage 52, beef patty 56 (ribu).",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-carbonara",
+        "name": "Spaghetti Carbonara",
+        "category": "Noodle & Pasta",
+        "price": 30000,
+        "description": "Saus carbonara creamy dan gurih dengan topping nori crispy.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-aglio-olio",
+        "name": "Spaghetti Aglio Olio",
+        "category": "Noodle & Pasta",
+        "price": 28000,
+        "description": "Tumisan bawang putih dan cabai yang gurih dan aromatik.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-bolognese",
+        "name": "Spaghetti Bolognese",
+        "category": "Noodle & Pasta",
+        "price": 34000,
+        "description": "Saus bolognese berbahan dasar tomat dan daging yang gurih.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sizzling-classic-25-beef-burger",
+        "name": "Sizzling Classic 25 Beef Burger",
+        "category": "Main Course",
+        "price": 48000,
+        "description": "Burger beef juicy di atas hotplate sizzling dengan lapisan keju leleh.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "honey-soy-chicken-wings",
+        "name": "Honey Soy Chicken Wings",
+        "category": "Wings & Fries",
+        "price": 38000,
+        "description": "Chicken wings glazed dengan honey dan soy sauce yang seimbang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "korean-chicken-wings",
+        "name": "Korean Chicken Wings",
+        "category": "Wings & Fries",
+        "price": 38000,
+        "description": "Glazed Korean-style: sweet, spicy, garlicky, gochujang, ditabur sesame.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cireng-cabe-garam",
+        "name": "Cireng Cabe Garam",
+        "category": "Snack",
+        "price": 24000,
+        "description": "Cireng goreng dengan spicy kick cabe garam.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "steamed-chicken-tofu",
+        "name": "Steamed Chicken Tofu",
+        "category": "Snack",
+        "price": 28000,
+        "description": "Tahu kukus ayam lezat dan chili sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "salted-egg-tofu",
+        "name": "Salted Egg Tofu",
+        "category": "Snack",
+        "price": 32000,
+        "description": "Tofu goreng dengan saus salted egg.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fried-banana-with-kaya",
+        "name": "Fried Banana with Kaya",
+        "category": "Snack",
+        "price": 28000,
+        "description": "Pisang goreng dengan selai kaya tradisional.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "classic-fried-mendoan",
+        "name": "Classic Fried Mendoan",
+        "category": "Snack",
+        "price": 26000,
+        "description": "Tender and flavorful on the inside.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "salt-and-pepper-tofu",
+        "name": "Salt and Pepper Tofu",
+        "category": "Snack",
+        "price": 28000,
+        "description": "Crispy tofu cube dengan salt and pepper seasoning.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tori-katsu-mentai",
+        "name": "Tori Katsu Mentai",
+        "category": "Wings & Fries",
+        "price": 25000,
+        "description": "Chicken katsu topped with burnt mentai.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "shumay-mentai",
+        "name": "Shumay Mentai",
+        "category": "Wings & Fries",
+        "price": 26000,
+        "description": "Traditional Chinese dumpling topped burnt mentai.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "gyoza",
+        "name": "Gyoza",
+        "category": "Wings & Fries",
+        "price": 26000,
+        "description": "Juicy Japanese dumpling.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "potato-chips",
+        "name": "Potato Chips",
+        "category": "Wings & Fries",
+        "price": 22000,
+        "description": "BBQ seasoned potato slices with tar-tar sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cheese-fries",
+        "name": "Cheese Fries",
+        "category": "Wings & Fries",
+        "price": 30000,
+        "description": "Fries topped with cheese sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mixed-fries",
+        "name": "Mixed Fries",
+        "category": "Wings & Fries",
+        "price": 38000,
+        "description": "Mixed potatoes with tartar and chili sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "croffle",
+        "name": "Croffle",
+        "category": "Pastry & Dessert",
+        "price": 18000,
+        "description": "Croffle hangat dengan rasa lezat.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "milo-dirty-bun",
+        "name": "Milo Dirty Bun",
+        "category": "Pastry & Dessert",
+        "price": 30000,
+        "description": "Pastry isian cokelat dipadukan taburan Milo.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "french-toast",
+        "name": "French Toast",
+        "category": "Pastry & Dessert",
+        "price": 33000,
+        "description": "Roti dicelupkan adonan telur, digoreng hingga golden brown.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mochi-cheese-cake",
+        "name": "Mochi Cheese Cake",
+        "category": "Pastry & Dessert",
+        "price": 45000,
+        "description": "Mochi lembut dan kenyal membungkus baked cheesecake yang creamy.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "molten-lava",
+        "name": "Molten Lava",
+        "category": "Pastry & Dessert",
+        "price": 36000,
+        "description": "Kue cokelat hangat yang lumer, disajikan dengan es krim vanilla.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "panookie-classic",
+        "name": "Panookie Classic",
+        "category": "Pastry & Dessert",
+        "price": 38000,
+        "description": "Soft cookie renyah di luar, chewy di dalam, dengan es krim.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      }
+    ]
+  },
+  "flavorFinder": {
+    "title": "Bingung pesan apa?",
+    "subtitle": "Jawab tiga pertanyaan singkat, kami pilihkan menu Labore yang paling pas dengan seleramu."
+  },
+  "reservation": {
+    "title": "Reservasi Meja",
+    "subtitle": "Isi detail kunjungan, pesan otomatis tersusun dan siap dikirim ke WhatsApp Labore.",
+    "areas": [
+      "Indoor",
+      "Meeting Room",
+      "Meja Kerja (WFC)"
+    ],
+    "timeSlots": [
+      "08:00",
+      "11:00",
+      "14:00",
+      "17:00",
+      "20:00"
+    ],
+    "maxGuests": 16
+  },
+  "eventCalculator": {
+    "title": "Estimasi Meeting & Rombongan",
+    "subtitle": "Hitung cepat kisaran biaya meeting tim atau kumpul komunitas (angka simulasi demo, bukan harga resmi Labore).",
+    "packages": [
+      {
+        "id": "coffee-break",
+        "name": "Coffee Break Meeting",
+        "pricePerPerson": 55000,
+        "minGuests": 10,
+        "includes": "1 minuman pilihan + 1 snack per orang"
+      },
+      {
+        "id": "meeting-room",
+        "name": "Meeting Room 3 Jam",
+        "pricePerPerson": 85000,
+        "minGuests": 8,
+        "includes": "Ruang meeting 3 jam + 1 minuman + 1 makanan"
+      },
+      {
+        "id": "community-gathering",
+        "name": "Kumpul Komunitas",
+        "pricePerPerson": 75000,
+        "minGuests": 15,
+        "includes": "1 minuman signature + snack platter meja"
+      }
+    ],
+    "addons": [
+      {
+        "id": "projector",
+        "name": "Proyektor dan Audio Portable",
+        "flatPrice": 250000
+      },
+      {
+        "id": "snack-platter",
+        "name": "Snack Platter Tambahan",
+        "flatPrice": 150000
+      }
+    ]
+  },
+  "feedbackFunnel": {
+    "title": "Gimana kunjunganmu hari ini?",
+    "subtitle": "Contoh alur QR di meja. Bintang 4-5 diarahkan ke ulasan Google Maps. Bintang 1-3 bisa cerita langsung di sini, terkirim anonim ke owner.",
+    "threshold": 4,
+    "googleMapsReviewUrl": "https://goo.gl/maps/qY1y8Mz7uSfQtGUu9"
+  },
+  "agency": {
+    "enabled": true,
+    "name": "hanvisuals",
+    "label": "Konsep Demo oleh hanvisuals",
+    "ctaText": "Tanya Versi Live",
+    "whatsapp": "6281334535073",
+    "instagram": "https://www.instagram.com/hanvisuals._",
+    "website": "https://hanvisuals-co.github.io"
+  }
+}
