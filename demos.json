@@ -12,5 +12,12 @@
     "city": "Malang",
     "themeSummary": "Espresso Noir & Foam Cream · Josefin Sans + Outfit",
     "path": "./demos/labore-coffee-eatery/"
+  },
+  {
+    "slug": "roketto-coffee",
+    "name": "Roketto Coffee & Co",
+    "city": "Malang",
+    "themeSummary": "Concrete & Teak (siang/malam) · Quicksand + Manrope",
+    "path": "./demos/roketto-coffee/"
   }
 ]

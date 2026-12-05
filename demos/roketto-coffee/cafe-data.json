@@ -1,0 +1,1504 @@
+{
+  "meta": {
+    "slug": "roketto-coffee",
+    "name": "Roketto Coffee & Co",
+    "badgeNote": "Konsep Demo",
+    "city": "Malang",
+    "neighborhood": "Kendalsari, Malang",
+    "address": "Jl. Kendalsari No. 6, Lowokwaru, Kota Malang",
+    "hours": "Buka 24 jam, setiap hari",
+    "mapsUrl": "https://maps.google.com/?q=Roketto+Coffee+Jl.+Kendalsari+6+Malang",
+    "instagramHandle": "@roketto.coffee",
+    "instagramUrl": "https://www.instagram.com/roketto.coffee/",
+    "whatsappNumber": "6281332702628",
+    "wordmark": "rokétto",
+    "wordmarkSub": "COFFEE & CO"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#EFEDE8",
+      "surface": "#E4E1DA",
+      "surfaceAlt": "#D9D5CC",
+      "text": "#1E1F1D",
+      "muted": "#5C5A54",
+      "accent": "#8F5320",
+      "accentHover": "#7A4519",
+      "accentText": "#FFFFFF",
+      "border": "#D2CEC5",
+      "borderStrong": "#8A867D",
+      "darkBg": "#23251F",
+      "darkSurface": "#2D2F29",
+      "darkText": "#EFEDE8",
+      "darkMuted": "#B5B1A6",
+      "darkAccent": "#D9A15F",
+      "darkAccentHover": "#E6B57A",
+      "darkAccentText": "#1E1F1D",
+      "darkBorder": "#3A3D35",
+      "darkBorderStrong": "#8A867D"
+    },
+    "fonts": {
+      "display": "Quicksand",
+      "body": "Manrope",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400&display=swap"
+    },
+    "radius": {
+      "card": "12px",
+      "button": "8px",
+      "input": "8px"
+    }
+  },
+  "media": {
+    "logoImage": "",
+    "heroImage": "./assets/hero-day.jpg",
+    "heroAlt": "Area semi-outdoor Roketto dengan dinding beton dan meja kayu",
+    "ambienceImage": "./assets/interior-lounge.jpg",
+    "ambienceAlt": "Ruang lounge Roketto dengan sofa abu-abu, panel kayu, dan poster Gunung Fuji"
+  },
+  "hero": {
+    "headline": "Your daily booster.",
+    "subheadline": "Kopi, ramen, dan meja kerja di Kendalsari. Buka 24 jam, dengan promo setiap hari di tempat.",
+    "highlights": [
+      "Buka 24 jam setiap hari",
+      "Promo setiap hari di tempat",
+      "Reservasi langsung ke WhatsApp"
+    ],
+    "headlineParts": [
+      {
+        "t": "Your "
+      },
+      {
+        "t": "daily booster",
+        "b": true
+      },
+      {
+        "t": "."
+      }
+    ]
+  },
+  "features": {
+    "interactiveMenu": true,
+    "flavorFinder": true,
+    "tableReservation": true,
+    "eventCalculator": true,
+    "feedbackFunnel": true
+  },
+  "motion": {
+    "enabled": true,
+    "motif": "none"
+  },
+  "menu": {
+    "title": "Daftar Menu",
+    "subtitle": "Nama dan harga dari buku menu Roketto Kendalsari (Mei 2026). Harga belum termasuk pajak dan bisa berubah.",
+    "signatureTitle": "Favorit di Roketto",
+    "signatureSubtitle": "Yang paling sering menemani kerja, nugas, dan begadang di Kendalsari.",
+    "categories": [
+      "Specialty",
+      "Signature",
+      "Coffee",
+      "Matcha Series",
+      "Healthy Blend",
+      "Juice",
+      "Milkshake & Milk",
+      "Tea",
+      "Sparkling",
+      "Ramen & Donburi",
+      "Asian",
+      "Western",
+      "Snacks"
+    ],
+    "items": [
+      {
+        "id": "amerikano",
+        "name": "Amerikano",
+        "category": "Specialty",
+        "price": 21000,
+        "description": "I'm a supermodel.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "iced-roketto",
+        "name": "Iced Roketto",
+        "category": "Specialty",
+        "price": 21000,
+        "description": "Special brown sugar iced coffee.",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        },
+        "image": "./assets/iced-roketto.jpg"
+      },
+      {
+        "id": "hikari",
+        "name": "Hikari",
+        "category": "Specialty",
+        "price": 26000,
+        "description": "Special brown sugar iced coffee dengan whipped cream.",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        },
+        "image": "./assets/hikari.jpg"
+      },
+      {
+        "id": "roketto-booster",
+        "name": "Roketto Booster",
+        "category": "Specialty",
+        "price": 28000,
+        "description": "The best iced coffee in town.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "kohi",
+        "name": "Kohi",
+        "category": "Specialty",
+        "price": 25000,
+        "description": "Vanilla americano.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "kohiro",
+        "name": "Kohiro",
+        "category": "Specialty",
+        "price": 21000,
+        "description": "Like Vietnam drip style. Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "asian-dolce",
+        "name": "Asian Dolce",
+        "category": "Specialty",
+        "price": 25000,
+        "description": "Asian iced coffee.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "berrykano",
+        "name": "Berrykano",
+        "category": "Specialty",
+        "price": 28000,
+        "description": "Americano dengan berry.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "montblanc",
+        "name": "Montblanc",
+        "category": "Specialty",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "dirty-latte",
+        "name": "Dirty Latte",
+        "category": "Specialty",
+        "price": 28000,
+        "description": "Add on oat milk atau soy milk +7.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "avocadopresso",
+        "name": "Avocadopresso",
+        "category": "Signature",
+        "price": 35000,
+        "description": "Seasonal. Avocado, espresso, vanilla ice cream.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "machoa",
+        "name": "Machoa",
+        "category": "Signature",
+        "price": 30000,
+        "description": "Matcha, chocolate, pudding, vanilla ice cream.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mokato",
+        "name": "Mokato",
+        "category": "Signature",
+        "price": 28000,
+        "description": "Mocha with special cream.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "creamberry",
+        "name": "Creamberry",
+        "category": "Signature",
+        "price": 28000,
+        "description": "Berry jam with special cream.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "butterscotch-sea-salt-latte",
+        "name": "Butterscotch Sea Salt Latte",
+        "category": "Signature",
+        "price": 28000,
+        "description": "Sweet and rich butterscotch, savory, creamy, topped with sea salt cream. Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "thai-tea",
+        "name": "Thai Tea",
+        "category": "Signature",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choconutty-delight",
+        "name": "Choconutty Delight",
+        "category": "Signature",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "espresso",
+        "name": "Espresso",
+        "category": "Coffee",
+        "price": 18000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "piccolo",
+        "name": "Piccolo",
+        "category": "Coffee",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "cappucino",
+        "name": "Cappucino",
+        "category": "Coffee",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "coffe-latte",
+        "name": "Coffe Latte",
+        "category": "Coffee",
+        "price": 24000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "caramel-macchitto",
+        "name": "Caramel Macchitto",
+        "category": "Coffee",
+        "price": 28000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "magic",
+        "name": "Magic",
+        "category": "Coffee",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "mocha-latte",
+        "name": "Mocha Latte",
+        "category": "Coffee",
+        "price": 25000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "affogato",
+        "name": "Affogato",
+        "category": "Coffee",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "v60-manual-brew",
+        "name": "V60 Manual Brew",
+        "category": "Coffee",
+        "price": 37000,
+        "description": "Selected single origin coffee beans. Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "sorei-matcha",
+        "name": "Sorei Matcha",
+        "category": "Matcha Series",
+        "price": 25000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "matcha-berry",
+        "name": "Matcha Berry",
+        "category": "Matcha Series",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sakura-matcha",
+        "name": "Sakura Matcha",
+        "category": "Matcha Series",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "matchafogato",
+        "name": "Matchafogato",
+        "category": "Matcha Series",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "paranoid-wonder",
+        "name": "Paranoid Wonder",
+        "category": "Healthy Blend",
+        "price": 32000,
+        "description": "Strawberry, pineapple, papaya.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "easy-detox",
+        "name": "Easy Detox",
+        "category": "Healthy Blend",
+        "price": 28000,
+        "description": "Papaya, fresh milk.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "melowdic",
+        "name": "Melowdic",
+        "category": "Healthy Blend",
+        "price": 30000,
+        "description": "Melon, pineapple, orange.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "everything-is-green",
+        "name": "Everything Is Green",
+        "category": "Healthy Blend",
+        "price": 29000,
+        "description": "Pak choy, cucumber, lemon.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-juice",
+        "name": "Strawberry Juice",
+        "category": "Juice",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "avocado-juice",
+        "name": "Avocado Juice",
+        "category": "Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pineapple-juice",
+        "name": "Pineapple Juice",
+        "category": "Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "papaya-juice",
+        "name": "Papaya Juice",
+        "category": "Juice",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "melon-juice",
+        "name": "Melon Juice",
+        "category": "Juice",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "japanese-nutty",
+        "name": "Japanese Nutty",
+        "category": "Milkshake & Milk",
+        "price": 31000,
+        "description": "Our new favourite nutty milkshake.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "vanilla-milkshake",
+        "name": "Vanilla Milkshake",
+        "category": "Milkshake & Milk",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chocolate-milkshake",
+        "name": "Chocolate Milkshake",
+        "category": "Milkshake & Milk",
+        "price": 29000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cookies-and-cream",
+        "name": "Cookies And Cream",
+        "category": "Milkshake & Milk",
+        "price": 30000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chocolate",
+        "name": "Chocolate",
+        "category": "Milkshake & Milk",
+        "price": 23000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "roku",
+        "name": "Roku",
+        "category": "Milkshake & Milk",
+        "price": 23000,
+        "description": "Choco jelly with brown sugar.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "oatmilk",
+        "name": "Oatmilk",
+        "category": "Milkshake & Milk",
+        "price": 21000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "soy-milk",
+        "name": "Soy Milk",
+        "category": "Milkshake & Milk",
+        "price": 21000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fresh-milk",
+        "name": "Fresh Milk",
+        "category": "Milkshake & Milk",
+        "price": 18000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "milk-brown-sugar",
+        "name": "Milk Brown Sugar",
+        "category": "Milkshake & Milk",
+        "price": 21000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "provence",
+        "name": "Provence",
+        "category": "Tea",
+        "price": 28000,
+        "description": "Green tea, lavender, myosotis petal, pineapple bits, fruit extract.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sugus-jeruk",
+        "name": "Sugus Jeruk",
+        "category": "Tea",
+        "price": 28000,
+        "description": "Black tea, orange peel, marigold, fruit and flavor extract.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "trapical-blue",
+        "name": "Trapical Blue",
+        "category": "Tea",
+        "price": 28000,
+        "description": "Butterfly pea flower, spearmint, apple bits, lemongrass, green tea, fruit and herb extract.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "english-breakfast",
+        "name": "English Breakfast",
+        "category": "Tea",
+        "price": 23000,
+        "description": "Regular hot tea.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chamomile",
+        "name": "Chamomile",
+        "category": "Tea",
+        "price": 23000,
+        "description": "Regular hot tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "earl-grey",
+        "name": "Earl Grey",
+        "category": "Tea",
+        "price": 23000,
+        "description": "Regular hot tea.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "house-blend-iced-tea",
+        "name": "House Blend Iced Tea",
+        "category": "Tea",
+        "price": 18000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemon-tea",
+        "name": "Lemon Tea",
+        "category": "Tea",
+        "price": 21000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lychee-tea",
+        "name": "Lychee Tea",
+        "category": "Tea",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "peach-tea",
+        "name": "Peach Tea",
+        "category": "Tea",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "passion-tea",
+        "name": "Passion Tea",
+        "category": "Tea",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sparkling-coffee",
+        "name": "Sparkling Coffee",
+        "category": "Sparkling",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "sparkling-lemonade",
+        "name": "Sparkling Lemonade",
+        "category": "Sparkling",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sparkling-strawberry",
+        "name": "Sparkling Strawberry",
+        "category": "Sparkling",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sparkling-orange",
+        "name": "Sparkling Orange",
+        "category": "Sparkling",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mineral-water-750ml",
+        "name": "Mineral Water 750ml",
+        "category": "Sparkling",
+        "price": 15000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "japanese-ramen-original",
+        "name": "Japanese Ramen Original",
+        "category": "Ramen & Donburi",
+        "price": 30000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "japanese-ramen-chicken",
+        "name": "Japanese Ramen Chicken",
+        "category": "Ramen & Donburi",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "japanese-ramen-beef",
+        "name": "Japanese Ramen Beef",
+        "category": "Ramen & Donburi",
+        "price": 40000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nikudon",
+        "name": "Nikudon",
+        "category": "Ramen & Donburi",
+        "price": 42000,
+        "description": "A hearty bowl of seasoned beef and fluffy egg served with Roketto special sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "beef-teriyaki",
+        "name": "Beef Teriyaki",
+        "category": "Ramen & Donburi",
+        "price": 40000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-teriyaki",
+        "name": "Chicken Teriyaki",
+        "category": "Ramen & Donburi",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-katsu",
+        "name": "Chicken Katsu",
+        "category": "Ramen & Donburi",
+        "price": 37000,
+        "description": "Child friendly.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-katsudon",
+        "name": "Chicken Katsudon",
+        "category": "Ramen & Donburi",
+        "price": 40000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "japanese-chicken-curry",
+        "name": "Japanese Chicken Curry",
+        "category": "Ramen & Donburi",
+        "price": 37000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "gangnam-chicken-rice",
+        "name": "Gangnam Chicken Rice",
+        "category": "Ramen & Donburi",
+        "price": 34000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fried-rice",
+        "name": "Fried Rice",
+        "category": "Asian",
+        "price": 32000,
+        "description": "Child friendly. Add on telor +5.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fried-noodle",
+        "name": "Fried Noodle",
+        "category": "Asian",
+        "price": 32000,
+        "description": "Child friendly. Add on telor +5.",
+        "signature": true,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/fried-noodle.jpg"
+      },
+      {
+        "id": "chicken-spicy-garlic-rice",
+        "name": "Chicken Spicy Garlic Rice",
+        "category": "Asian",
+        "price": 35000,
+        "description": "Spicy.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-sesame-rice",
+        "name": "Chicken Sesame Rice",
+        "category": "Asian",
+        "price": 34000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "salted-egg-rice",
+        "name": "Salted Egg Rice",
+        "category": "Asian",
+        "price": 40000,
+        "description": "Spicy. Chicken with special Roketto's salted egg sauce and rice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "singapore-curry-rice",
+        "name": "Singapore Curry Rice",
+        "category": "Asian",
+        "price": 36000,
+        "description": "Spicy. Singaporean style chicken curry rice.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "ayam-balado",
+        "name": "Ayam Balado",
+        "category": "Asian",
+        "price": 34000,
+        "description": "Spicy.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "ayam-kecap",
+        "name": "Ayam Kecap",
+        "category": "Asian",
+        "price": 34000,
+        "description": "Child friendly.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "napolitan-bolognese",
+        "name": "Napolitan Bolognese",
+        "category": "Western",
+        "price": 37000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "carbonara",
+        "name": "Carbonara",
+        "category": "Western",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "alfredo",
+        "name": "Alfredo",
+        "category": "Western",
+        "price": 33000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "aglio-olio-mushroom",
+        "name": "Aglio Olio Mushroom",
+        "category": "Western",
+        "price": 40000,
+        "description": "Spicy.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mac-n-cheese",
+        "name": "Mac N Cheese",
+        "category": "Western",
+        "price": 37000,
+        "description": "Child friendly.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "beef-steak",
+        "name": "Beef Steak",
+        "category": "Western",
+        "price": 87000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-steak",
+        "name": "Chicken Steak",
+        "category": "Western",
+        "price": 52000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fried-chicken-steak",
+        "name": "Fried Chicken Steak",
+        "category": "Western",
+        "price": 55000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mix-platter",
+        "name": "Mix Platter",
+        "category": "Snacks",
+        "price": 47000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fried-cassava",
+        "name": "Fried Cassava",
+        "category": "Snacks",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "roketto-fries",
+        "name": "Roketto Fries",
+        "category": "Snacks",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "edamame",
+        "name": "Edamame",
+        "category": "Snacks",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "enoki-fries",
+        "name": "Enoki Fries",
+        "category": "Snacks",
+        "price": 30000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-karage",
+        "name": "Chicken Karage",
+        "category": "Snacks",
+        "price": 34000,
+        "description": "Original 34, Japanese 35, Gangnam 36 (ribu).",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-wings",
+        "name": "Chicken Wings",
+        "category": "Snacks",
+        "price": 36000,
+        "description": "Original 36, Japanese 37, Gangnam 38 (ribu).",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "italian-chicken-salad",
+        "name": "Italian Chicken Salad",
+        "category": "Snacks",
+        "price": 28000,
+        "description": "Salad.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "japanese-chicken-salad",
+        "name": "Japanese Chicken Salad",
+        "category": "Snacks",
+        "price": 26000,
+        "description": "Salad.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "risolle-meat-lova",
+        "name": "Risolle Meat Lova",
+        "category": "Snacks",
+        "price": 14000,
+        "description": "Risolle by Racel Risol.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      }
+    ]
+  },
+  "flavorFinder": {
+    "title": "Bingung pesan apa?",
+    "subtitle": "Jawab tiga pertanyaan singkat, kami pilihkan menu Roketto yang paling pas dengan seleramu."
+  },
+  "reservation": {
+    "title": "Reservasi Meja",
+    "subtitle": "Isi detail kunjungan, pesan otomatis tersusun dan siap dikirim ke WhatsApp reservasi Roketto.",
+    "areas": [
+      "Indoor",
+      "Semi-outdoor",
+      "Meja Kerja (WFC)"
+    ],
+    "timeSlots": [
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00",
+      "00:00",
+      "04:00"
+    ],
+    "maxGuests": 20
+  },
+  "eventCalculator": {
+    "title": "Estimasi Meeting & Rombongan",
+    "subtitle": "Hitung cepat kisaran biaya meeting tim atau kumpul komunitas (angka simulasi demo, bukan harga resmi Roketto).",
+    "packages": [
+      {
+        "id": "nugas-bareng",
+        "name": "Nugas & Kerja Bareng",
+        "pricePerPerson": 45000,
+        "minGuests": 6,
+        "includes": "1 minuman pilihan + 1 snack per orang"
+      },
+      {
+        "id": "meeting-tim",
+        "name": "Meeting Tim",
+        "pricePerPerson": 75000,
+        "minGuests": 8,
+        "includes": "1 minuman + 1 makanan per orang"
+      },
+      {
+        "id": "kumpul-komunitas",
+        "name": "Kumpul Komunitas",
+        "pricePerPerson": 65000,
+        "minGuests": 15,
+        "includes": "1 minuman specialty + snack platter meja"
+      }
+    ],
+    "addons": [
+      {
+        "id": "projector",
+        "name": "Proyektor dan Audio Portable",
+        "flatPrice": 250000
+      },
+      {
+        "id": "snack-platter",
+        "name": "Snack Platter Tambahan",
+        "flatPrice": 150000
+      }
+    ]
+  },
+  "feedbackFunnel": {
+    "title": "Gimana kunjunganmu hari ini?",
+    "subtitle": "Contoh alur QR di meja. Bintang 4-5 diarahkan ke ulasan Google Maps. Bintang 1-3 bisa cerita langsung di sini, terkirim anonim ke owner.",
+    "threshold": 4,
+    "googleMapsReviewUrl": "https://maps.google.com/?q=Roketto+Coffee+Jl.+Kendalsari+6+Malang"
+  },
+  "agency": {
+    "enabled": true,
+    "name": "hanvisuals",
+    "label": "Konsep Demo oleh hanvisuals",
+    "ctaText": "Tanya Versi Live",
+    "whatsapp": "6281334535073",
+    "instagram": "https://www.instagram.com/hanvisuals._",
+    "website": "https://hanvisuals-co.github.io"
+  }
+}
