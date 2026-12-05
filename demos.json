@@ -19,5 +19,12 @@
     "city": "Malang",
     "themeSummary": "Concrete & Teak (siang/malam) · Quicksand + Manrope",
     "path": "./demos/roketto-coffee/"
+  },
+  {
+    "slug": "djavu-coffee",
+    "name": "Djavu Coffee",
+    "city": "Malang",
+    "themeSummary": "Toko Merah Retro · Poppins + DM Sans",
+    "path": "./demos/djavu-coffee/"
   }
 ]

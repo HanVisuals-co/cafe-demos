@@ -1,0 +1,849 @@
+{
+  "meta": {
+    "slug": "djavu-coffee",
+    "name": "Djavu Coffee",
+    "badgeNote": "Konsep Demo",
+    "city": "Malang",
+    "neighborhood": "Pisang Candi, Malang",
+    "address": "Jl. Ananas No. 18, Pisang Candi, Sukun, Kota Malang",
+    "hours": "Cek jam buka terbaru di Instagram @djavucoffee._",
+    "mapsUrl": "https://maps.google.com/?q=Djavu%20Coffee,%20Jl.%20Ananas%20No.18,%20Pisang%20Candi,%20Sukun,%20Malang",
+    "instagramHandle": "@djavucoffee._",
+    "instagramUrl": "https://www.instagram.com/djavucoffee._/",
+    "whatsappNumber": "6287777406059",
+    "wordmark": "DJAVU",
+    "wordmarkSub": "TOKO KOPI"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#F4EADB",
+      "surface": "#EBDDC8",
+      "surfaceAlt": "#E2D0B6",
+      "text": "#2A1712",
+      "muted": "#6B4A3C",
+      "accent": "#8E1A12",
+      "accentHover": "#74140E",
+      "accentText": "#FFFFFF",
+      "border": "#E0D0BA",
+      "borderStrong": "#9C7B66",
+      "darkBg": "#1E120E",
+      "darkSurface": "#2A1B15",
+      "darkText": "#F4EADB",
+      "darkMuted": "#C9B39C",
+      "darkAccent": "#E0B347",
+      "darkAccentHover": "#EBC669",
+      "darkAccentText": "#1E120E",
+      "darkBorder": "#3A2820",
+      "darkBorderStrong": "#9C7B66"
+    },
+    "fonts": {
+      "display": "Poppins",
+      "body": "DM Sans",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=DM+Sans:wght@400;500;700&family=Yellowtail&display=swap"
+    },
+    "radius": {
+      "card": "14px",
+      "button": "999px",
+      "input": "10px"
+    }
+  },
+  "media": {
+    "logoImage": "",
+    "heroImage": "./assets/hero-interior.jpg",
+    "heroAlt": "Sudut sofa retro Djavu dengan lampu jamur oranye dan krepyak kayu",
+    "ambienceImage": "./assets/interior-room.jpg",
+    "ambienceAlt": "Ruang dalam Djavu dengan lantai terakota, kursi oranye, dan karpet retro"
+  },
+  "hero": {
+    "headline": "Taste that speaks.",
+    "subheadline": "Toko kopi kecil di Jl. Ananas, Sukun. Kopi susu, pizza, dan meja buat bertukar cerita, nongkrong, atau WFC.",
+    "highlights": [
+      "Kopi Susu Djavu mulai Rp18.000",
+      "Pizza, bakmie, dan pastry",
+      "Reservasi langsung ke WhatsApp"
+    ],
+    "headlineParts": [
+      {
+        "t": "Taste that "
+      },
+      {
+        "t": "speaks",
+        "b": true
+      },
+      {
+        "t": "."
+      }
+    ]
+  },
+  "features": {
+    "interactiveMenu": true,
+    "flavorFinder": true,
+    "tableReservation": true,
+    "eventCalculator": true,
+    "feedbackFunnel": true
+  },
+  "motion": {
+    "enabled": true,
+    "motif": "none"
+  },
+  "menu": {
+    "title": "Daftar Menu",
+    "subtitle": "Nama dan harga dari Menu dari Djavu 2.0 (Malang). Harga bisa berubah, cek kembali di toko.",
+    "signatureTitle": "Favorit di Djavu",
+    "signatureSubtitle": "Yang paling sering dipesan warga Djavu buat nemenin cerita sampai malam.",
+    "categories": [
+      "Djavu Signature",
+      "Coffee Based",
+      "Tea Series",
+      "Non Coffee",
+      "Food",
+      "Pizza",
+      "Bakmie",
+      "Snack",
+      "Pastry"
+    ],
+    "items": [
+      {
+        "id": "kopi-susu-djavu",
+        "name": "Kopi Susu Djavu",
+        "category": "Djavu Signature",
+        "price": 18000,
+        "description": "Rekomendasi Djavu. S 18 / M 20 / L 24 (ribu).",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "kopi-susu-tirex",
+        "name": "Kopi Susu Tirex",
+        "category": "Djavu Signature",
+        "price": 20000,
+        "description": "Rekomendasi Djavu. S 20 / M 24 / L 26 (ribu).",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "caramel-sea-salt-latte",
+        "name": "Caramel Sea Salt Latte",
+        "category": "Djavu Signature",
+        "price": 25000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "butterscotch-sea-salt",
+        "name": "Butterscotch Sea Salt",
+        "category": "Djavu Signature",
+        "price": 25000,
+        "description": "Rekomendasi Djavu. Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "cappucino",
+        "name": "Cappucino",
+        "category": "Djavu Signature",
+        "price": 24000,
+        "description": "Hot.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "latte",
+        "name": "Latte",
+        "category": "Djavu Signature",
+        "price": 21000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "dirty-latte",
+        "name": "Dirty Latte",
+        "category": "Djavu Signature",
+        "price": 28000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "magic-latte",
+        "name": "Magic Latte",
+        "category": "Djavu Signature",
+        "price": 26000,
+        "description": "Rekomendasi Djavu. Hot.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "espresso",
+        "name": "Espresso",
+        "category": "Coffee Based",
+        "price": 15000,
+        "description": "Hot.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "americano",
+        "name": "Americano",
+        "category": "Coffee Based",
+        "price": 21000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "long-black-orange",
+        "name": "Long Black Orange",
+        "category": "Coffee Based",
+        "price": 24000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "americano-berry",
+        "name": "Americano Berry",
+        "category": "Coffee Based",
+        "price": 24000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "peach-trilogy",
+        "name": "Peach Trilogy",
+        "category": "Coffee Based",
+        "price": 24000,
+        "description": "Rekomendasi Djavu. Bold. Bright. Fruity.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "mont-blanc",
+        "name": "Mont Blanc",
+        "category": "Coffee Based",
+        "price": 28000,
+        "description": "Rekomendasi Djavu. Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "lychee-tea",
+        "name": "Lychee Tea",
+        "category": "Tea Series",
+        "price": 18000,
+        "description": "Rekomendasi Djavu. Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "peach-tea",
+        "name": "Peach Tea",
+        "category": "Tea Series",
+        "price": 18000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemon-tea",
+        "name": "Lemon Tea",
+        "category": "Tea Series",
+        "price": 18000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "black-tea",
+        "name": "Black Tea",
+        "category": "Tea Series",
+        "price": 12000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "milk-tea",
+        "name": "Milk Tea",
+        "category": "Non Coffee",
+        "price": 18000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "brown-sugar",
+        "name": "Brown Sugar",
+        "category": "Non Coffee",
+        "price": 18000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "matcha",
+        "name": "Matcha",
+        "category": "Non Coffee",
+        "price": 25000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "matcha-sea-salt-latte",
+        "name": "Matcha Sea Salt Latte",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Rekomendasi Djavu. Ice.",
+        "signature": true,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/matcha-sea-salt.jpg"
+      },
+      {
+        "id": "chocolate",
+        "name": "Chocolate",
+        "category": "Non Coffee",
+        "price": 20000,
+        "description": "Hot / ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chocolate-strawberry",
+        "name": "Chocolate Strawberry",
+        "category": "Non Coffee",
+        "price": 23000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chocolate-pistachio",
+        "name": "Chocolate Pistachio",
+        "category": "Non Coffee",
+        "price": 22000,
+        "description": "Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chocolate-almond",
+        "name": "Chocolate Almond",
+        "category": "Non Coffee",
+        "price": 22000,
+        "description": "Rekomendasi Djavu. Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-sea-salt",
+        "name": "Strawberry Sea Salt",
+        "category": "Non Coffee",
+        "price": 25000,
+        "description": "Rekomendasi Djavu. Ice.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-sambal-cakalang",
+        "name": "Nasi Sambal Cakalang",
+        "category": "Food",
+        "price": 23000,
+        "description": "Rekomendasi Djavu.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-sambal-udang",
+        "name": "Nasi Sambal Udang",
+        "category": "Food",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-telur-dadar",
+        "name": "Nasi Telur Dadar",
+        "category": "Food",
+        "price": 18000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-sambal-ayam",
+        "name": "Nasi Sambal Ayam",
+        "category": "Food",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-ayam-katsu",
+        "name": "Nasi Ayam Katsu",
+        "category": "Food",
+        "price": 22000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng",
+        "name": "Nasi Goreng",
+        "category": "Food",
+        "price": 25000,
+        "description": "Rekomendasi Djavu.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-tenders",
+        "name": "Chicken Tenders",
+        "category": "Food",
+        "price": 28000,
+        "description": "",
+        "signature": true,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/chicken-tenders.jpg"
+      },
+      {
+        "id": "pizza-margherita",
+        "name": "Pizza Margherita",
+        "category": "Pizza",
+        "price": 39000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pizza-pepperoni",
+        "name": "Pizza Pepperoni",
+        "category": "Pizza",
+        "price": 43000,
+        "description": "Rekomendasi Djavu.",
+        "signature": true,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/pizza-pepperoni.jpg"
+      },
+      {
+        "id": "pizza-mushroom",
+        "name": "Pizza Mushroom",
+        "category": "Pizza",
+        "price": 41000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bakmie-djamien",
+        "name": "Bakmie Djamien",
+        "category": "Bakmie",
+        "price": 17000,
+        "description": "Rekomendasi Djavu.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bakmie-granat",
+        "name": "Bakmie Granat",
+        "category": "Bakmie",
+        "price": 18000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "french-fries",
+        "name": "French Fries",
+        "category": "Snack",
+        "price": 18000,
+        "description": "Rekomendasi Djavu.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "french-fries-cheese",
+        "name": "French Fries Cheese",
+        "category": "Snack",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tahu-cabe-garam",
+        "name": "Tahu Cabe Garam",
+        "category": "Snack",
+        "price": 17000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mix-platter",
+        "name": "Mix Platter",
+        "category": "Snack",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "onion-ring",
+        "name": "Onion Ring",
+        "category": "Snack",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "donut",
+        "name": "Donut",
+        "category": "Pastry",
+        "price": 10000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "croissant-classic-butter",
+        "name": "Croissant Classic Butter",
+        "category": "Pastry",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "croissant-cookies-cream",
+        "name": "Croissant Cookies & Cream",
+        "category": "Pastry",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "croissant-martabak",
+        "name": "Croissant Martabak",
+        "category": "Pastry",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "croissant-beng-beng",
+        "name": "Croissant Beng Beng",
+        "category": "Pastry",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "croissant-choconut",
+        "name": "Croissant Choconut",
+        "category": "Pastry",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "ribbon-bowtie",
+        "name": "Ribbon Bowtie",
+        "category": "Pastry",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      }
+    ]
+  },
+  "flavorFinder": {
+    "title": "Bingung pesan apa?",
+    "subtitle": "Jawab tiga pertanyaan singkat, kami pilihkan menu Djavu yang paling pas dengan seleramu."
+  },
+  "reservation": {
+    "title": "Reservasi Meja",
+    "subtitle": "Isi detail kunjungan, pesan otomatis tersusun dan siap dikirim ke WhatsApp reservasi Djavu.",
+    "areas": [
+      "Indoor",
+      "Ruang Sofa",
+      "Meja Kerja (WFC)"
+    ],
+    "timeSlots": [
+      "10:00",
+      "13:00",
+      "16:00",
+      "19:00",
+      "21:00"
+    ],
+    "maxGuests": 20
+  },
+  "eventCalculator": {
+    "title": "Estimasi Meeting & Rombongan",
+    "subtitle": "Hitung cepat kisaran biaya kumpul rombongan atau komunitas (angka simulasi demo, bukan harga resmi Djavu).",
+    "packages": [
+      {
+        "id": "nongkrong-rombongan",
+        "name": "Nongkrong Rombongan",
+        "pricePerPerson": 35000,
+        "minGuests": 8,
+        "includes": "1 minuman + 1 snack per orang"
+      },
+      {
+        "id": "meeting-wfc",
+        "name": "Meeting & WFC",
+        "pricePerPerson": 50000,
+        "minGuests": 6,
+        "includes": "1 minuman + 1 makanan per orang"
+      },
+      {
+        "id": "pizza-party",
+        "name": "Pizza Party",
+        "pricePerPerson": 60000,
+        "minGuests": 10,
+        "includes": "Pizza sharing + 1 minuman per orang"
+      }
+    ],
+    "addons": [
+      {
+        "id": "projector",
+        "name": "Proyektor dan Audio Portable",
+        "flatPrice": 250000
+      },
+      {
+        "id": "snack-platter",
+        "name": "Snack Platter Tambahan",
+        "flatPrice": 150000
+      }
+    ]
+  },
+  "feedbackFunnel": {
+    "title": "Gimana kunjunganmu hari ini?",
+    "subtitle": "Contoh alur QR di meja. Bintang 4-5 diarahkan ke ulasan Google Maps. Bintang 1-3 bisa cerita langsung di sini, terkirim anonim ke owner.",
+    "threshold": 4,
+    "googleMapsReviewUrl": "https://maps.google.com/?q=Djavu%20Coffee,%20Jl.%20Ananas%20No.18,%20Pisang%20Candi,%20Sukun,%20Malang"
+  },
+  "agency": {
+    "enabled": true,
+    "name": "hanvisuals",
+    "label": "Konsep Demo oleh hanvisuals",
+    "ctaText": "Tanya Versi Live",
+    "whatsapp": "6281334535073",
+    "instagram": "https://www.instagram.com/hanvisuals._",
+    "website": "https://hanvisuals-co.github.io"
+  }
+}
