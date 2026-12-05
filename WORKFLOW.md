@@ -1,94 +1,133 @@
 # SOP Produksi Demo Kafe (hanvisuals Demo-Factory)
 
-Panduan standar bagi Agy untuk memproduksi demo website kafe baru dalam 5 sampai 10 menit dari bahan mentah menjadi halaman live di GitHub Pages + draf DM Instagram.
+Panduan standar untuk agent yang memproduksi demo website kafe, mulai dari kafe target sudah dipilih sampai halaman live di GitHub Pages dan draf DM siap kirim.
+
+Contoh acuan yang sudah jadi dan disetujui user: `demos/labore-coffee-eatery/` (live: https://hanvisuals-co.github.io/cafe-demos/demos/labore-coffee-eatery/).
 
 ---
 
-## Ringkasan Alur (6 Langkah)
+## Ringkasan Alur (9 Langkah)
 
-1. Terima input target kafe + arahan tema dari user.
-2. Riset data publik kafe (mode auto-first).
-3. Duplikasi `template/` ke `demos/<slug>/`.
-4. Isi `demos/<slug>/cafe-data.json` + cek kontras warna.
-5. Daftarkan ke `demos.json` + buat draf DM di `pitches/<slug>-dm.txt`.
-6. Verifikasi lokal + push ke GitHub Pages.
-
----
-
-## Langkah 1: Input & Arahan Tema
-
-Minimal yang dibutuhkan dari user saat mulai kafe baru:
-- **Nama kafe** dan **link referensi** (website kafe, Google Maps, Linktree, atau handle Instagram).
-- **Tema visual pilihan user (WAJIB dari user)**: warna utama (`bg`, `surface`, `surfaceAlt`, `text`, `muted`, `accent`, `accentText`, `borderStrong`), warna band gelap (`darkBg`, `darkSurface`, `darkText`, `darkMuted`, `darkAccent`, `darkAccentText`, `darkBorderStrong`), pairing font (`display`, `body`, `googleFontsUrl`), dan radius (`card`, `button`, `input`).
-  - **Aturan mutlak**: Agy dilarang memilih atau menebak tema warna/font sendiri. Jika user belum menyebutkan warna, font, atau mood tema, wajib tanyakan terlebih dahulu dan tunggu keputusan user sebelum menulis `cafe-data.json`.
-- **Toggle fitur (opsional)**: beri tahu modul mana yang perlu `false` di `features`. Default seluruh 5 modul aktif (`true`).
+1. Pelajari estetika kafe dari feed Instagram-nya, lalu ajukan tema ke user.
+2. Riset data publik: alamat, jam, kontak, dan **menu lengkap** dari buku menu.
+3. Ambil foto asli dari Instagram kafe (setelah user setuju), crop, simpan di `assets/`.
+4. Duplikasi `template/` ke `demos/<slug>/`, lalu buat override khusus demo.
+5. Isi `cafe-data.json` dan cek kontras.
+6. Terapkan standar desain hanvisuals (lihat daftar di Langkah 6).
+7. Verifikasi lokal di desktop dan HP.
+8. Daftarkan ke `demos.json`, buat draf DM, update status target.
+9. Push ke GitHub Pages setelah user setuju, cek URL live.
 
 ---
 
-## Langkah 2: Riset Data Publik (Auto-First)
+## Langkah 1: Pelajari Estetika Kafe dan Ajukan Tema
 
-1. Cari website resmi, Linktree/desty/menu online, dan profil Google Maps publik dari kafe target.
-2. Kumpulkan data faktual saja:
-   - Nama resmi, kota/kecamatan, alamat lengkap, jam buka, link Google Maps, handle Instagram, dan nomor WhatsApp resmi (jika tercantum publik).
-   - Daftar menu asli (4 sampai 12 item representatif beserta harga dan deskripsi singkat jika tersedia).
-3. **Aturan Fallback jika Diblokir**:
-   - Instagram atau Google Maps kadang memblokir akses otomatis dengan login wall atau anti-bot check.
-   - **Dilarang** mencoba bypass anti-bot/login wall. Segera berhenti dan minta user drop 1 sampai 3 screenshot profil/menu/highlight kafe.
-4. **Aturan Kejujuran Data (Wajib)**:
-   - Jangan pernah mengarang harga, jumlah ulasan, rating bintang, atau testimoni palsu.
-   - Jika harga menu asli tidak ditemukan di sumber publik, tandai di `menu.subtitle` dengan kalimat jujur seperti: `"Harga berikut adalah contoh simulasi demo dan akan disesuaikan dengan daftar harga resmi kafe."`
+1. Minta user login Instagram di browser bila perlu. **Dilarang** bypass login wall atau anti-bot; kalau terblokir, minta user kirim screenshot.
+2. Buka 10 sampai 15 postingan terbaru dan catat:
+   - **Warna**: latar foto, warna produk, aksen. Ambil sampel warna dari foto dengan PIL (`D:\Tools\Python313\python.exe -I`), jangan menebak dari mata.
+   - **Grading**: gelap/terang, hangat/dingin, kontras.
+   - **Font dan wordmark**: tulis wordmark persis, termasuk diakritik (contoh: `LABORĖ` dengan titik di atas E, bukan È). Cari padanan Google Fonts yang paling dekat.
+   - **Layout feed**: foto produk di latar hitam, teks tipis lebar, dsb.
+3. Ajukan tema ke user (palet, font, mood) dengan alasan dari feed. **Aturan mutlak: tunggu persetujuan user** sebelum menulis `cafe-data.json`. Agent dilarang memutuskan tema sendiri.
+4. Kalau feed kafe gelap, seluruh halaman ikut gelap (bukan hanya hero). Isi token terang dan token `dark*` dengan nilai gelap yang sama.
 
 ---
 
-## Langkah 3: Duplikasi Master Template
+## Langkah 2: Riset Data Publik
 
-Salin seluruh isi `template/` ke subfolder baru `demos/<slug>/`:
-- `<slug>` memakai huruf kecil kebab-case tanpa spasi (contoh: `demos/ruang-seduh/`).
-- Pastikan file berikut tersalin utuh:
-  - `demos/<slug>/index.html`
-  - `demos/<slug>/styles.css`
-  - `demos/<slug>/app.js`
-  - `demos/<slug>/cafe-data.json`
-- Jika ada foto asli kafe yang diberikan user, simpan di `demos/<slug>/assets/` dan arahkan `media.heroImage` atau `media.logoImage` ke `./assets/nama-file.jpg`. Jika tidak ada, pertahankan URL Unsplash terkurasi yang relevan dengan produk kafe.
+1. Mulai dari link di bio IG (Linktree, menu online seperti AnyFlip, website). Ambil:
+   - Nama resmi, alamat lengkap, jam buka, link Google Maps (dan link review Maps jika ada), handle IG, nomor WhatsApp resmi jika tercantum publik.
+2. **Menu lengkap, bukan sampel.** Salin semua item dari buku menu kafe: nama, harga, deskripsi singkat, dan pembagian kategori **mengikuti buku menunya** (contoh Labore: Classic 25, Barista Signature, Sweet Ice Coffee, Manual Brew, Coffee Canned, Non Coffee, Fresh n Fun, Tea & Matcha, Main Course, Noodle & Pasta, Wings & Fries, Snack, Pastry & Dessert).
+   - Kalau buku menu tidak bisa diunduh, minta user kirim screenshot tiap halaman.
+   - Item dengan beberapa harga (ukuran, topping): `price` = harga terendah, varian lain ditulis di `description`.
+   - Promo dari postingan IG (misal bundle pagi) boleh masuk, sebut sumbernya ke user.
+3. **Aturan kejujuran data (wajib)**: jangan mengarang harga, rating, jumlah ulasan, atau testimoni. Angka simulasi (misal paket acara) wajib diberi label simulasi di teks UI.
 
 ---
 
-## Langkah 4: Konfigurasi `cafe-data.json` & Cek Kontras
+## Langkah 3: Foto Asli dari Instagram
 
-Edit `demos/<slug>/cafe-data.json`:
-1. **`meta`**: Isi data kafe. Jika nomor WhatsApp kafe belum dipakai untuk demo atau user ingin semua klik demo mengarah ke WhatsApp hanvisuals saat testing, cek kembali kebutuhan user (default untuk demo pitching: pakai nomor WA kafe jika tersedia publik agar owner langsung melihat simulasi pesan masuk ke nomornya, atau pakai nomor placeholder yang jelas).
-2. **`theme`**: Masukkan warna terang (`bg`, `surface`, `surfaceAlt`, `text`, `muted`, `accent`, `accentText`, `borderStrong`), warna band gelap (`darkBg`, `darkSurface`, `darkText`, `darkMuted`, `darkAccent`, `darkAccentText`, `darkBorderStrong`), Google Fonts URL, dan radius pilihan user.
-3. **Cek Kontras WCAG AA (Wajib sebelum lanjut)**:
-   Jalankan script contrast checker pada pasangan warna terang dan gelap berikut:
+1. Tanyakan ke user sebelum mengunduh. Jangan pakai foto stok Unsplash untuk hero atau objek utama; user menolak tampilan generik.
+2. Unduh per postingan (sekitar 1080px):
    ```bash
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<text>" "<bg>"
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<muted>" "<bg>"
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<muted>" "<surfaceAlt>"
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<accentText>" "<accent>"
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<borderStrong>" "<bg>"
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<darkText>" "<darkBg>"
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<darkMuted>" "<darkBg>"
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<darkAccentText>" "<darkAccent>"
-   python "C:\Users\LENOVO\.gemini\config\plugins\antislop\skills\antislop-human\contrast-check.py" "<darkBorderStrong>" "<darkBg>"
+   curl -sL -A "Mozilla/5.0" "https://www.instagram.com/p/<shortcode>/media/?size=l" -o <file>.jpg
    ```
-   - Teks normal wajib minimal **4.5:1**.
-   - Batas input/tombol (`borderStrong`) wajib minimal **3.0:1**.
-   - Jika ada yang gagal, sesuaikan kecerahan warna bersama user sebelum lanjut.
-4. **`features` (Opsi C Modular Toggle)**:
-   - `interactiveMenu`: Menu filter kategori & pencarian.
-   - `flavorFinder`: Rekomendasi rasa 3 langkah (*Bingung pesan apa?*).
-   - `tableReservation`: Form reservasi meja ke WhatsApp.
-   - `eventCalculator`: Kalkulator estimasi booking rombongan/acara.
-   - `feedbackFunnel`: Simulasi QR penjaga rating (bintang 4-5 ke Maps, 1-3 ke WA owner).
-   Catatan closing: ingatkan pemilik kafe bahwa kebijakan Google Maps melarang *review gating* jika dijalankan persis sama di produksi, sehingga pada versi live alur QR dapat diframing sebagai *"Kartu Masukan Pelanggan"* dengan opsi ulasan terbuka.
-5. **`menu.items` & Foto Signature**: Pastikan tiap item memiliki `tags` (`taste`: `"creamy" | "bold" | "fresh" | "sweet"`, `temp`: `"iced" | "hot" | "both"`, `caffeine`: `"coffee" | "non-coffee"`) agar fitur *Flavor Finder* akurat. Item dengan `"signature": true` sebaiknya punya field `"image"` (URL Unsplash/lokal `4:3`) dan `media.ambienceImage` diisi foto suasana kafe agar bagian Signature Showcase dan Reservasi tampil maksimal.
-6. **`motion` (Opsional)**: Gunakan `"enabled": true` dan `"motif"` (`"botanical-coffee"`, `"botanical"`, `"coffee"`, atau `"none"`) untuk mengatur animasi garis daun dan biji kopi saat scroll sesuai karakter kafe.
+   Simpan unduhan mentah di folder kerja terpisah dulu, baru hasil crop ke `demos/<slug>/assets/`.
+3. Crop dengan PIL untuk membuang watermark, teks, dan ruang kosong. Kebutuhan minimal:
+   - Foto hero (produk andalan di latar gelap).
+   - Satu foto "objek" produk ikonik untuk section setelah hero (contoh Labore: cromboloni dark chocolate).
+   - Foto suasana/interior untuk section Reservasi (`media.ambienceImage`).
+   - 3 foto untuk kartu Signature (item dengan `"signature": true` wajib punya `"image"`).
 
 ---
 
-## Langkah 5: Daftarkan ke `demos.json` & Buat `pitches/<slug>-dm.txt`
+## Langkah 4: Duplikasi Template dan Override Khusus Demo
 
-1. Tambahkan entri baru ke `demos.json` di root repo:
+1. Salin `template/` ke `demos/<slug>/` (`<slug>` kebab-case, contoh `labore-coffee-eatery`).
+2. **Jangan ubah `template/`.** Semua gaya khusus kafe masuk ke file override di folder demo:
+   - `demos/<slug>/<nama>.css`, di-link setelah `styles.css`.
+   - `demos/<slug>/<nama>.js`, dimuat dengan `defer` (animasi scroll, section rail).
+3. Edit kecil di `demos/<slug>/app.js` dan `index.html` boleh, misalnya:
+   - `meta.wordmark` + `meta.wordmarkSub` untuk wordmark dua baris.
+   - `hero.headlineParts` untuk headline dengan bobot campuran (`{"t": "ultimate WFC", "b": true}`).
+   - Kategori menu tanpa tab "Semua" (halaman mulai di kategori pertama; pencarian tetap mencari semua menu).
+4. **Setiap selesai mengedit `app.js` dengan script/regex, bandingkan dengan template:**
+   ```bash
+   diff <(sed 's/\r//' template/app.js) <(sed 's/\r//' demos/<slug>/app.js)
+   node --check demos/<slug>/app.js
+   ```
+   Pernah terjadi regex menghapus kode sukses form reservasi tanpa error sintaks. Diff wajib hanya berisi perubahan yang disengaja.
+
+---
+
+## Langkah 5: Konfigurasi `cafe-data.json` dan Cek Kontras
+
+1. `meta`, `theme`, `media`, `hero`, `menu`, `reservation`, `eventCalculator`, `feedbackFunnel` diisi dari Langkah 1 sampai 3.
+2. Tiap item menu wajib punya `tags` untuk fitur *Bingung pesan apa?*: `taste` (`creamy|bold|fresh|sweet`), `temp` (`iced|hot|both`), `caffeine` (`coffee|non-coffee`). Untuk menu besar, tulis data lewat script Python dengan assert (id unik, jumlah signature benar) daripada mengetik JSON manual.
+3. Cek kontras WCAG AA untuk pasangan teks/latar, `muted`/`bg`, `accentText`/`accent`, dan `borderStrong`/`bg` (bisa dengan PIL/rumus luminans, atau script `contrast-check.py` jika tersedia):
+   - Teks normal minimal **4.5:1**, batas input/tombol minimal **3.0:1**.
+4. `motion.motif`: pakai `"none"` jika motif bawaan (daun/biji kopi) tidak cocok dengan karakter kafe; animasi khusus dibuat di file override.
+
+---
+
+## Langkah 6: Standar Desain hanvisuals (hasil feedback user)
+
+Terapkan semuanya kecuali user bilang lain:
+
+- **Hero**: foto produk asli. Desktop: layout split, foto di kanan memudar ke latar. HP: foto di atas, teks di bawah di atas gradasi gelap. Teks hero kecil dan tenang.
+- **Header**: wordmark persis seperti logo kafe, nav tipis huruf kapital, tombol outline (bukan blok warna).
+- **Section setelah hero**: objek produk ikonik di kiri, pernyataan singkat di kanan. Foto dibuat bulat dengan tepi memudar (radial mask), plus animasi eksklusif: berputar pelan mengikuti scroll, melayang, kilau cahaya, tetesan kopi. Semua animasi mati jika `prefers-reduced-motion: reduce`.
+- **Foto full-bleed**: foto suasana (misal di Reservasi) tanpa bingkai, mentok ke pinggir layar dan memudar ke latar, seperti hero.
+- **Tanpa kotak-kotak**: tab kategori menu berupa teks tipis kapital dengan garis bawah aksen, satu baris yang bisa digeser; bintang rating tanpa kotak; section feedback tanpa kartu.
+- **Menu ringkas**: satu kategori tampil per waktu; baris gaya buku menu (nama, garis titik-titik, harga); deskripsi maksimal 2 baris (1 baris di HP); label kategori disembunyikan karena tab sudah menyebutnya.
+- **Section rail kiri** (desktop ≥1280px): garis tipis dengan titik per section; garis aksen memanjang mengikuti scroll dari titik ke titik; titik aktif membesar dan menampilkan nama section (label aktif hanya ≥1400px agar tidak menabrak teks).
+- **Feedback QR meja**: bintang 4-5 ke ulasan Google Maps; bintang 1-3 menulis masukan **di website, anonim** (tanpa kolom nama/nomor, tanpa WhatsApp). Di demo pengiriman disimulasikan dengan label jelas. Versi live: kirim `{rating, message}` saja ke Google Apps Script/Google Sheet milik kafe. Ingatkan owner bahwa kebijakan Google melarang *review gating*; framing sebagai kartu masukan dengan opsi ulasan terbuka.
+
+---
+
+## Langkah 7: Verifikasi Lokal
+
+1. Minta user menjalankan server di terminal (agent tidak menjalankan server sendiri jika `preview_start` ditolak):
+   ```powershell
+   python -m http.server 8000 --directory "D:\Han Visuals\Cafe Demo"
+   ```
+2. Buka `http://localhost:8000/demos/<slug>/?v=<angka>` (ganti angka untuk memaksa reload).
+3. Jika panel browser agent tersembunyi, animasi CSS tidak berjalan sehingga konten tampak kosong. Untuk screenshot, suntikkan style:
+   ```css
+   .hero-location,.hero-headline,.hero-actions,[data-reveal]{opacity:1!important;transform:none!important;animation:none!important}
+   ```
+4. Cek di **1440x900** dan **375x812 (mobile)**:
+   - `document.documentElement.scrollWidth === innerWidth` (tidak ada geser horizontal).
+   - Semua section gelap/terang sesuai tema, teks terbaca.
+   - Klik semua alur: tab menu, pencarian, *Bingung pesan apa?*, form reservasi, kalkulator acara, rating 1-3 (kirim anonim) dan 4-5 (link Maps), titik section rail.
+   - Kembalikan viewport ke preset desktop setelah selesai.
+5. Sampaikan ke user bagian yang belum terverifikasi (misal gerakan animasi saat panel tersembunyi).
+
+---
+
+## Langkah 8: Registrasi, Draf DM, Status Target
+
+1. Tambahkan entri ke `demos.json`:
    ```json
    {
      "slug": "nama-kafe",
@@ -98,41 +137,23 @@ Edit `demos/<slug>/cafe-data.json`:
      "path": "./demos/nama-kafe/"
    }
    ```
-2. Buat file `pitches/<slug>-dm.txt` (folder `pitches/` ada di `.gitignore` sehingga **tidak ikut ter-upload** ke GitHub Pages publik).
-   Isi 2 opsi draf DM Instagram dengan gaya komunikasi **hanvisuals** (kasual, ringkas, tanpa basa-basi kaku, tanpa tanda em dash, tanpa kata buzzword AI):
-
-   **Template Variasi 1 (Santai & Langsung):**
-   ```text
-   Halo tim [Nama Kafe],
-
-   Saya Ihan dari hanvisuals. Tadi sempat lihat [sebut 1 detail spesifik kafe, misal: menu kopi susu dan area outdoor-nya di Instagram/Maps].
-
-   Iseng bikinin konsep halaman web interaktif khusus buat [Nama Kafe], lengkap dengan menu interaktif, pencari rekomendasi rasa, dan form reservasi yang langsung nyambung ke WhatsApp:
-   https://hanvisuals-co.github.io/cafe-demos/demos/[slug]/
-
-   Boleh banget dicek lewat HP. Kalau konsepnya cocok atau ada bagian yang mau disesuaikan, kabari saja ya.
-   ```
-
-   **Template Variasi 2 (Fokus Konversi & Rating):**
-   ```text
-   Permisi admin/owner [Nama Kafe], salam kenal saya Ihan (hanvisuals).
-
-   Saya buatkan prototipe gratis halaman web untuk [Nama Kafe] supaya tamu lebih gampang cek menu, hitung estimasi booking rombongan, dan reservasi meja langsung ke WA:
-   https://hanvisuals-co.github.io/cafe-demos/demos/[slug]/
-
-   Semua warna dan menunya sudah disesuaikan dengan karakter [Nama Kafe]. Silakan dicoba dulu demonya, kalau tertarik versi live di domain sendiri bisa langsung balas DM ini.
-   ```
+2. Buat `pitches/<slug>-dm.txt` (folder `pitches/` ada di `.gitignore`). Isi 2 variasi DM + follow-up hari ke-3 dan ke-7, mengikuti `DM_TEMPLATES.md`. Gaya hanvisuals: kasual, ringkas, sebut 1 detail spesifik dari feed kafe, tanpa em dash, tanpa buzzword AI. Ihan berbasis di **Malang**, tawarkan mampir langsung.
+3. Update kolom status kafe di `MALANG_TARGETS.md`.
 
 ---
 
-## Langkah 6: Verifikasi & Deploy ke GitHub Pages
+## Langkah 9: Push ke GitHub Pages
 
-1. Validasi JSON (`cafe-data.json` dan `demos.json`) bebas error sintaks dan pastikan tidak ada karakter em dash di teks UI.
-2. Cek preview lokal di `http://localhost:8000/demos/<slug>/` pada ukuran desktop dan HP (pastikan tidak ada overflow horizontal dan seluruh tombol bekerja).
-3. Commit dan push folder publik (`demos/`, `demos.json`, dll., dan pastikan `git status` tidak menampilkan `pitches/`):
+1. **Tunggu persetujuan user** sebelum push; push membuat demo publik.
+2. Validasi JSON dan pastikan tidak ada em dash di teks UI.
+3. Commit hanya folder demo dan `demos.json`. **Jangan** commit `DM_TEMPLATES.md`, `MALANG_TARGETS.md`, atau `pitches/` (repo publik; isinya strategi dan daftar target).
    ```bash
    git add demos/<slug>/ demos.json
-   git commit -m "Add demo for <Nama Kafe>"
+   git commit -m "Add <Nama Kafe> demo (<Kota>)"
    git push origin main
    ```
-4. Tunggu sekitar 30 sampai 60 detik hingga GitHub Pages selesai build, lalu buka URL live `https://hanvisuals-co.github.io/cafe-demos/demos/<slug>/` sebelum mengirim DM dari `pitches/<slug>-dm.txt`.
+4. Cek live sampai file terbaru tersaji (biasanya kurang dari 1 menit):
+   ```bash
+   curl -s -o /dev/null -w "%{http_code}\n" https://hanvisuals-co.github.io/cafe-demos/demos/<slug>/
+   ```
+5. DM dikirim oleh user sendiri dari `pitches/<slug>-dm.txt`. Agent tidak mengirim pesan atas nama user.
