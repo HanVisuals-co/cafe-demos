@@ -1,0 +1,1361 @@
+{
+  "meta": {
+    "slug": "tous-les-jours",
+    "name": "TOUS les JOURS Indonesia",
+    "badgeNote": "Konsep Demo",
+    "city": "Indonesia",
+    "neighborhood": "80+ toko di Indonesia",
+    "address": "Kantor pusat dan daftar toko lengkap ada di bagian Cari Toko.",
+    "hours": "Online order & delivery setiap hari 10.00 - 19.00 WIB",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=TOUS+les+JOURS+Mall+Olympic+Garden+Malang",
+    "instagramHandle": "@touslesjoursid",
+    "instagramUrl": "https://www.instagram.com/touslesjoursid/",
+    "whatsappNumber": "6285715227556",
+    "wordmark": "TOUS les JOURS",
+    "wordmarkSub": "INDONESIA"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#F6F2E9",
+      "surface": "#EEE7D8",
+      "surfaceAlt": "#E6DDCA",
+      "text": "#16291F",
+      "muted": "#4C5A50",
+      "accent": "#0E5A3A",
+      "accentHover": "#0A4630",
+      "accentText": "#FFFFFF",
+      "border": "#DCD2BE",
+      "borderStrong": "#8E9A8F",
+      "darkBg": "#10382A",
+      "darkSurface": "#174634",
+      "darkText": "#F6F2E9",
+      "darkMuted": "#C3D3C8",
+      "darkAccent": "#E4C27A",
+      "darkAccentHover": "#EED39A",
+      "darkAccentText": "#10382A",
+      "darkBorder": "#24553F",
+      "darkBorderStrong": "#8E9A8F"
+    },
+    "fonts": {
+      "display": "Gilda Display",
+      "body": "Figtree",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Gilda+Display&family=Figtree:wght@400;500;600;700&display=swap"
+    },
+    "radius": {
+      "card": "10px",
+      "button": "999px",
+      "input": "8px"
+    }
+  },
+  "media": {
+    "logoImage": "",
+    "heroImage": "./assets/hero-mary-queen.jpg",
+    "heroAlt": "Holiday Strawberry Mary Queen TOUS les JOURS dipotong di atas meja hijau",
+    "ambienceImage": "",
+    "ambienceAlt": ""
+  },
+  "hero": {
+    "headline": "Semua kue TOUS les JOURS, satu halaman, langsung ke WhatsApp.",
+    "subheadline": "Bakery & cafe Korea pertama di Indonesia. Katalog kue, hampers Holiday Lights On, ukuran kue per jumlah tamu, dan 80+ toko, tanpa membuka PDF satu per satu dari Linktree.",
+    "highlights": [
+      "Bersertifikat Halal",
+      "Online order setiap hari 10.00 - 19.00 WIB",
+      "Pesanan otomatis ke WhatsApp area kamu"
+    ],
+    "headlineParts": [
+      {
+        "t": "Semua kue "
+      },
+      {
+        "t": "TOUS les JOURS",
+        "b": true
+      },
+      {
+        "t": ", satu halaman, langsung ke WhatsApp."
+      }
+    ]
+  },
+  "features": {
+    "interactiveMenu": true,
+    "flavorFinder": false,
+    "tableReservation": false,
+    "eventCalculator": false,
+    "feedbackFunnel": true
+  },
+  "motion": {
+    "enabled": true,
+    "motif": "none"
+  },
+  "menu": {
+    "title": "Katalog Kue & Hampers",
+    "subtitle": "Nama dan harga dari TLJ Cake Catalogue dan Digital Leaflet Holiday Lights On 2026 di Linktree resmi. Ukuran NO.1 - NO.4 mengikuti size chart TLJ.",
+    "signatureTitle": "Holiday Lights On",
+    "signatureSubtitle": "Dua kue musim ini dari feed @touslesjoursid.",
+    "categories": [
+      "Holiday Cakes",
+      "Fresh Cream",
+      "Chiffon",
+      "Butter Cake",
+      "Mousse",
+      "Cheese Cake",
+      "Character Cake",
+      "Gift Cakes",
+      "Hampers"
+    ],
+    "items": [
+      {
+        "id": "cheerful-rudolph",
+        "name": "Cheerful Rudolph",
+        "category": "Holiday Cakes",
+        "price": 360000,
+        "description": "Kue butter cokelat berbentuk Rudolph, lapisan chocolate butter cream dan choco pearls renyah, dibalut remah kue cokelat.",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/cheerful-rudolph.jpg"
+      },
+      {
+        "id": "choco-wonderland",
+        "name": "Choco Wonderland",
+        "category": "Holiday Cakes",
+        "price": 390000,
+        "description": "Kue cokelat spesial berlapis choco buttercream dan ganache, dibalut cokelat dengan topping mini brownies.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "hug-me-snowman",
+        "name": "Hug Me Snowman",
+        "category": "Holiday Cakes",
+        "price": 360000,
+        "description": "Kue vanilla pandan berbentuk snowman, isi kaya dan coconut puree, dibalut butter cream dan kelapa.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "matcha-tree-cake",
+        "name": "Matcha Tree Cake",
+        "category": "Holiday Cakes",
+        "price": 395000,
+        "description": "Kue cokelat dengan matcha fresh cream premium dan dekorasi yang bisa menyala.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-dubai-choco-cake",
+        "name": "Strawberry Dubai Choco Cake",
+        "category": "Holiday Cakes",
+        "price": 360000,
+        "description": "Kue cokelat premium berlapis pistachio kunafa dan chocolate fresh cream, topping stroberi segar.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-garden",
+        "name": "Strawberry Garden",
+        "category": "Holiday Cakes",
+        "price": 420000,
+        "description": "Fresh cream cake premium isi selai stroberi dan potongan stroberi segar yang melimpah.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-mary-queen",
+        "name": "Strawberry Mary Queen",
+        "category": "Fresh Cream",
+        "price": 410000,
+        "description": "Kue fresh cream premium berisi selai stroberi dan stroberi segar yang melimpah. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1",
+        "image": "./assets/strawberry-mary-queen.jpg"
+      },
+      {
+        "id": "strawberry-choco-mary-queen",
+        "name": "Strawberry Choco Mary Queen",
+        "category": "Fresh Cream",
+        "price": 410000,
+        "description": "Kue fresh cream cokelat premium berisi selai stroberi dan stroberi segar. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "golden-mandarin-fresh-cream",
+        "name": "Golden Mandarin Fresh Cream",
+        "category": "Fresh Cream",
+        "price": 380000,
+        "description": "Fresh cream cake premium isi selai jeruk dengan potongan jeruk melimpah di atasnya. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "blueberry-crown",
+        "name": "Blueberry Crown",
+        "category": "Fresh Cream",
+        "price": 410000,
+        "description": "Lapisan yogurt fresh cream dan selai bluberi, dengan bluberi segar melimpah. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "blueberry-blossom-cake",
+        "name": "Blueberry Blossom Cake",
+        "category": "Fresh Cream",
+        "price": 290000,
+        "description": "Vanilla cake dengan blueberry fresh cream, selai dan buah bluberi segar. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "strawberry-velvet-bloom",
+        "name": "Strawberry Velvet Bloom",
+        "category": "Fresh Cream",
+        "price": 340000,
+        "description": "Fresh cream cake berbentuk hati isi selai stroberi dan raspberry, dibalut dried strawberry. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "signature-fresh-cream-cake-18cm",
+        "name": "Signature Fresh Cream Cake 18cm",
+        "category": "Fresh Cream",
+        "price": 350000,
+        "description": "Fresh cream cake berisi potongan stroberi dengan topping buah segar. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "signature-fresh-cream-cake-21cm",
+        "name": "Signature Fresh Cream Cake 21cm",
+        "category": "Fresh Cream",
+        "price": 390000,
+        "description": "Fresh cream cake berisi potongan stroberi dengan topping buah segar. Ukuran NO.3 · Ø21 cm · 10-12 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.3"
+      },
+      {
+        "id": "oh-happy-peach-fresh-cream-cake",
+        "name": "Oh Happy Peach Fresh Cream Cake",
+        "category": "Fresh Cream",
+        "price": 350000,
+        "description": "Fresh cream cake berisi potongan peach dengan parutan cokelat serut. Ukuran NO.2 · Ø17 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "cherry-choco-forest",
+        "name": "Cherry Choco Forest",
+        "category": "Fresh Cream",
+        "price": 350000,
+        "description": "Black forest klasik dengan selai dark cherry dan chocolate fresh cream. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "signature-blackforest",
+        "name": "Signature Blackforest",
+        "category": "Fresh Cream",
+        "price": 415000,
+        "description": "Black forest dengan krim cokelat, black cherry, topping cherry dan cokelat serut. Ukuran NO.3 · Ø21 cm · 10-12 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.3"
+      },
+      {
+        "id": "blueberry-chiffon-cake",
+        "name": "Blueberry Chiffon Cake",
+        "category": "Chiffon",
+        "price": 320000,
+        "description": "Chiffon gaya Korea dengan selai bluberi dan fresh cream. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "earl-grey-chiffon-cake",
+        "name": "Earl Grey Chiffon Cake",
+        "category": "Chiffon",
+        "price": 320000,
+        "description": "Chiffon earl grey gaya Korea dengan earl grey fresh cream yang ringan. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "choco-chiffon-cake",
+        "name": "Choco Chiffon Cake",
+        "category": "Chiffon",
+        "price": 320000,
+        "description": "Chiffon cokelat gaya Korea dengan krim cokelat dan fresh cream. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "velvety-milk-chiffon-cake",
+        "name": "Velvety Milk Chiffon Cake",
+        "category": "Chiffon",
+        "price": 215000,
+        "description": "Chiffon susu vanilla isi selai stroberi dan stroberi segar. Ukuran Petit · Ø12 cm.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "PETIT"
+      },
+      {
+        "id": "velvety-choco-chiffon-cake",
+        "name": "Velvety Choco Chiffon Cake",
+        "category": "Chiffon",
+        "price": 215000,
+        "description": "Chiffon cokelat isi selai bluberi dan bluberi segar. Ukuran Petit · Ø12 cm.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "PETIT"
+      },
+      {
+        "id": "giving-love",
+        "name": "Giving Love",
+        "category": "Butter Cake",
+        "price": 265000,
+        "description": "Kue cokelat ringan berisi premium chocolate butter cream. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "rustic-carrot-cake",
+        "name": "Rustic Carrot Cake",
+        "category": "Butter Cake",
+        "price": 295000,
+        "description": "Carrot cake padat dengan walnut, kismis, dan cream cheese frosting. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "choco-heart-bliss",
+        "name": "Choco Heart Bliss",
+        "category": "Butter Cake",
+        "price": 250000,
+        "description": "Kue cokelat berbentuk hati dengan isian krim cokelat. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "classic-red-velvet",
+        "name": "Classic Red Velvet",
+        "category": "Butter Cake",
+        "price": 320000,
+        "description": "Red velvet klasik dengan cream cheese frosting. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "sweet-dark-choco-cake",
+        "name": "Sweet Dark Choco Cake",
+        "category": "Butter Cake",
+        "price": 385000,
+        "description": "Kue cokelat dengan krim cokelat manis dan cokelat serut melimpah. Ukuran NO.4 · Ø24 cm · 12-14 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.4"
+      },
+      {
+        "id": "ube-velvet-cake",
+        "name": "Ube Velvet Cake",
+        "category": "Butter Cake",
+        "price": 340000,
+        "description": "Kue ube dengan ube mousse dan ube crumble. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "love-me-chocolate",
+        "name": "Love Me Chocolate",
+        "category": "Mousse",
+        "price": 340000,
+        "description": "Kue cokelat dengan krim chocolate hazelnut. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "love-me-strawberry",
+        "name": "Love Me Strawberry",
+        "category": "Mousse",
+        "price": 330000,
+        "description": "Kue stroberi dengan krim yogurt dan topping macaron. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "royal-chocolate-cake",
+        "name": "Royal Chocolate Cake",
+        "category": "Mousse",
+        "price": 390000,
+        "description": "Mousse cokelat premium dibalut dark chocolate ganache. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "signature-mascarpone-tiramisu-cake",
+        "name": "Signature Mascarpone Tiramisu Cake",
+        "category": "Mousse",
+        "price": 400000,
+        "description": "Espresso dan krim mascarpone dengan taburan cocoa. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "choco-trilogy-delight",
+        "name": "Choco Trilogy Delight",
+        "category": "Mousse",
+        "price": 350000,
+        "description": "Chocolate sheet, mousse, biskuit renyah, dan chocolate coating. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "matcha-strawberry-cake",
+        "name": "Matcha Strawberry Cake",
+        "category": "Mousse",
+        "price": 360000,
+        "description": "Kue cokelat dengan mousse stroberi dan mousse matcha. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "dubai-choco-royal-mousse-cake",
+        "name": "Dubai Choco Royal Mousse Cake",
+        "category": "Mousse",
+        "price": 360000,
+        "description": "Mousse cokelat isi pistachio kunafa dan krim pistachio, dibalut ganache. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "oreo-camembert-cake-no-1",
+        "name": "Oreo Camembert Cake NO.1",
+        "category": "Cheese Cake",
+        "price": 280000,
+        "description": "Kue keju lembut dengan biskuit Oreo melimpah. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "oreo-camembert-cake-no-2",
+        "name": "Oreo Camembert Cake NO.2",
+        "category": "Cheese Cake",
+        "price": 360000,
+        "description": "Cake cokelat berlapis cream cheese dan krim Oreo, topping Oreo. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "souffle-cheese-cake",
+        "name": "Souffle Cheese Cake",
+        "category": "Cheese Cake",
+        "price": 360000,
+        "description": "Cheesecake tipe souffle dengan cream cheese pilihan. Ukuran NO.3 · Ø21 cm · 10-12 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.3"
+      },
+      {
+        "id": "very-berry-cheese-cake",
+        "name": "Very Berry Cheese Cake",
+        "category": "Cheese Cake",
+        "price": 375000,
+        "description": "Cheesecake ala New York, selai stroberi-raspberry dan stroberi segar. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "blueberry-cheese-cake",
+        "name": "Blueberry Cheese Cake",
+        "category": "Cheese Cake",
+        "price": 380000,
+        "description": "Cheesecake ala New York, selai bluberi dan bluberi segar. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "roaring-tiger-cake",
+        "name": "Roaring Tiger Cake",
+        "category": "Character Cake",
+        "price": 300000,
+        "description": "Kue cokelat berbentuk macan, krim cokelat dan crunchy choco ball. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "teddy-bear-cake",
+        "name": "Teddy Bear Cake",
+        "category": "Character Cake",
+        "price": 300000,
+        "description": "Kue butter cream berbentuk teddy bear rasa cokelat. Ukuran NO.2 · Ø18 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "judy-choco-cherry-cake",
+        "name": "Judy Choco Cherry Cake",
+        "category": "Character Cake",
+        "price": 360000,
+        "description": "Edisi Zootopia: kue cokelat dengan krim rasa cherry. Ukuran NO.1 · Ø16 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "nick-wilde-edition-chocolate-cake",
+        "name": "Nick Wilde Edition Chocolate Cake",
+        "category": "Character Cake",
+        "price": 360000,
+        "description": "Edisi Zootopia: chocolate sheet, cream chocolate butter, choco pearl. Ukuran NO.1 · Ø15 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "lotso-berry-good-day",
+        "name": "Lotso Berry Good Day",
+        "category": "Character Cake",
+        "price": 360000,
+        "description": "Edisi Lotso: kue stroberi dengan selai stroberi dan butter cream. Ukuran Petit · Ø12 cm.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "PETIT"
+      },
+      {
+        "id": "toy-story-5-let-s-click-cake",
+        "name": "Toy Story 5 Let's Click Cake",
+        "category": "Character Cake",
+        "price": 360000,
+        "description": "Edisi Toy Story: kue cokelat dengan krim cokelat.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "elsa-anna-magic-winter-choco-cake",
+        "name": "Elsa & Anna Magic Winter Choco Cake",
+        "category": "Character Cake",
+        "price": 380000,
+        "description": "Edisi Frozen: kue cokelat-vanilla dengan choco ganache dan butter cream.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "golden-honey-cake-pooh-edition",
+        "name": "Golden Honey Cake Pooh Edition",
+        "category": "Character Cake",
+        "price": 360000,
+        "description": "Edisi 100 tahun Winnie the Pooh, isi krim madu maple. Ukuran NO.1 · Ø16 cm · 5-6 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.1"
+      },
+      {
+        "id": "cinderella-magic-castle",
+        "name": "Cinderella Magic Castle",
+        "category": "Character Cake",
+        "price": 385000,
+        "description": "Kue dua tingkat: vanilla white milk choco crunchy dan strawberry cake. Ukuran NO.2 · Ø17 cm · 7-8 orang.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "size": "NO.2"
+      },
+      {
+        "id": "mocha-roll-cake",
+        "name": "Mocha Roll Cake",
+        "category": "Gift Cakes",
+        "price": 140000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "blueberry-roll-cake",
+        "name": "Blueberry Roll Cake",
+        "category": "Gift Cakes",
+        "price": 140000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cheesy-roll-cake",
+        "name": "Cheesy Roll Cake",
+        "category": "Gift Cakes",
+        "price": 140000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "gourmet-butter-roll-cake",
+        "name": "Gourmet Butter Roll Cake",
+        "category": "Gift Cakes",
+        "price": 140000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pound-cake",
+        "name": "Pound Cake",
+        "category": "Gift Cakes",
+        "price": 150000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pandan-coconut-sponge-cake",
+        "name": "Pandan Coconut Sponge Cake",
+        "category": "Gift Cakes",
+        "price": 88000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-lychee-sponge-cake",
+        "name": "Strawberry Lychee Sponge Cake",
+        "category": "Gift Cakes",
+        "price": 88000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "double-choco-sponge-cake",
+        "name": "Double Choco Sponge Cake",
+        "category": "Gift Cakes",
+        "price": 88000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cheese-time",
+        "name": "Cheese Time",
+        "category": "Gift Cakes",
+        "price": 80000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choco-time",
+        "name": "Choco Time",
+        "category": "Gift Cakes",
+        "price": 80000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "golden-financier-gift-set",
+        "name": "Golden Financier Gift Set",
+        "category": "Gift Cakes",
+        "price": 150000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tlj-prestige-hampers",
+        "name": "TLJ Prestige Hampers",
+        "category": "Hampers",
+        "price": 1750000,
+        "description": "Cookies ikonik + 2 pouch biji kopi 100gr + manual brew coffee set + 3 cookie square + classic vanilla cookies.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "voucher": 200000,
+        "fromDate": "2026-12-14",
+        "untilDate": "2026-12-26"
+      },
+      {
+        "id": "tlj-golden-treasure-hampers",
+        "name": "TLJ Golden Treasure Hampers",
+        "category": "Hampers",
+        "price": 1185000,
+        "description": "8 cookies: Lidah Kucing, Macadamian Coffee, Kaastengels, Cheese Sagoo, Nastar, Vanilla, Chocochip, Peanut Butter.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "voucher": 100000,
+        "fromDate": "2026-12-14",
+        "untilDate": "2026-12-26"
+      },
+      {
+        "id": "tlj-joyful-holiday-hampers",
+        "name": "TLJ Joyful Holiday Hampers",
+        "category": "Hampers",
+        "price": 1050000,
+        "description": "6 cookies + board game Snake & Ladder eksklusif. Kotaknya bisa jadi meja mini.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "voucher": 100000,
+        "fromDate": "2026-12-14",
+        "untilDate": "2026-12-26"
+      },
+      {
+        "id": "tlj-sparkling-cookie-hampers",
+        "name": "TLJ Sparkling Cookie Hampers",
+        "category": "Hampers",
+        "price": 970000,
+        "description": "Chocolate, Kastengels, Lidah Kucing, Macadamian Coffee cookie square + Cheese Sagoo + Nastar.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "voucher": 50000,
+        "fromDate": "2026-12-14",
+        "untilDate": "2026-12-26"
+      },
+      {
+        "id": "tlj-royal-hampers",
+        "name": "TLJ Royal Hampers",
+        "category": "Hampers",
+        "price": 575000,
+        "description": "Chocolate Cookie Square, Macadamian Coffee Cookie Square, Nastar Cookie Tube.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "voucher": 50000,
+        "fromDate": "2026-12-14",
+        "untilDate": "2026-12-26"
+      },
+      {
+        "id": "tlj-magic-shop-hampers",
+        "name": "TLJ Magic Shop Hampers",
+        "category": "Hampers",
+        "price": 295000,
+        "description": "Classic Vanilla, Real Chocochip, dan Peanut Butter Cookies.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "fromDate": "2026-12-14",
+        "untilDate": "2026-12-26"
+      },
+      {
+        "id": "tlj-brownie-gift-set",
+        "name": "TLJ Brownie Gift Set",
+        "category": "Hampers",
+        "price": 195000,
+        "description": "3 Cheese Brownie, 3 Real Brownie, 3 Ube Cheese Brownie.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "holiday-salt-butter-roll-box",
+        "name": "Holiday Salt Butter Roll Box",
+        "category": "Hampers",
+        "price": 100000,
+        "description": "4 salt butter roll aneka rasa.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "holiday-flaky-tart-box",
+        "name": "Holiday Flaky Tart Box",
+        "category": "Hampers",
+        "price": 90000,
+        "description": "2 Flaky Egg Tart dan 2 Flaky Truffle Tart.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      }
+    ]
+  },
+  "flavorFinder": {
+    "title": "Bingung pesan apa?",
+    "subtitle": "Tidak dipakai di demo ini."
+  },
+  "reservation": {
+    "title": "Reservasi Meja",
+    "subtitle": "Tidak dipakai di demo ini.",
+    "areas": [
+      "Indoor"
+    ],
+    "timeSlots": [
+      "09:00",
+      "12:00",
+      "15:00",
+      "18:00",
+      "20:00"
+    ],
+    "maxGuests": 30
+  },
+  "eventCalculator": {
+    "title": "Estimasi Wedding & Acara",
+    "subtitle": "Tidak dipakai di demo ini.",
+    "packages": [
+      {
+        "id": "buffet-175",
+        "name": "Buffet 175K",
+        "pricePerPerson": 175000,
+        "minGuests": 50,
+        "includes": "Nasi, mie, sayur, ayam, es buah, air mineral"
+      },
+      {
+        "id": "buffet-200",
+        "name": "Buffet 200K",
+        "pricePerPerson": 200000,
+        "minGuests": 50,
+        "includes": "2 olahan nasi, mie, sayur, ayam, sambal, kerupuk, es buah"
+      },
+      {
+        "id": "buffet-230",
+        "name": "Buffet 230K",
+        "pricePerPerson": 230000,
+        "minGuests": 50,
+        "includes": "+ olahan daging atau seafood, es degan, buah potong"
+      },
+      {
+        "id": "buffet-270",
+        "name": "Buffet 270K",
+        "pricePerPerson": 270000,
+        "minGuests": 50,
+        "includes": "Daging + seafood, 2 sambal, gorengan, es degan, buah potong"
+      }
+    ],
+    "addons": [
+      {
+        "id": "sound-mic",
+        "name": "Sound + 2 Mic (4 jam)",
+        "flatPrice": 500000
+      },
+      {
+        "id": "projector",
+        "name": "Proyektor + Layar (5 jam)",
+        "flatPrice": 350000
+      }
+    ]
+  },
+  "feedbackFunnel": {
+    "title": "Gimana kue dan roti kamu hari ini?",
+    "subtitle": "Contoh alur QR di kasir tiap toko. Bintang 4-5 diarahkan ke ulasan Google Maps toko itu. Bintang 1-3 bisa cerita langsung di sini, terkirim anonim ke tim pusat.",
+    "threshold": 4,
+    "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=TOUS+les+JOURS+Mall+Olympic+Garden+Malang"
+  },
+  "agency": {
+    "enabled": true,
+    "name": "hanvisuals",
+    "label": "Konsep Demo oleh hanvisuals",
+    "ctaText": "Tanya Versi Live",
+    "whatsapp": "6281334535073",
+    "instagram": "https://www.instagram.com/hanvisuals._",
+    "website": "https://hanvisuals-co.github.io"
+  },
+  "sizeChart": [
+    {
+      "size": "NO.1",
+      "cm": 15,
+      "min": 5,
+      "max": 6
+    },
+    {
+      "size": "NO.2",
+      "cm": 18,
+      "min": 7,
+      "max": 8
+    },
+    {
+      "size": "NO.3",
+      "cm": 21,
+      "min": 10,
+      "max": 12
+    },
+    {
+      "size": "NO.4",
+      "cm": 24,
+      "min": 12,
+      "max": 14
+    }
+  ],
+  "earlyBird": {
+    "start": "2026-11-18",
+    "end": "2026-12-06",
+    "pickupStart": "2026-12-14",
+    "pickupEnd": "2026-12-26",
+    "voucherValidUntil": "2026-12-31"
+  },
+  "areas": [
+    {
+      "id": "jabodetabek",
+      "label": "Jabodetabek, Bandung, Cirebon",
+      "wa": "6285715227556"
+    },
+    {
+      "id": "luar",
+      "label": "Di luar Jabodetabek, Bandung, Cirebon",
+      "wa": "6282142620332"
+    }
+  ],
+  "stores": [
+    {
+      "region": "Jakarta",
+      "area": "jabodetabek",
+      "names": [
+        "AEON Mall Tanjung Barat",
+        "Autograph Tower",
+        "Central Park",
+        "Cibubur Square",
+        "Cilandak Town Square",
+        "Citra 6",
+        "Emporium Pluit Mall",
+        "Fx Sudirman",
+        "Gajah Mada Plaza",
+        "Gandaria City",
+        "Grand Indonesia",
+        "Green Pramuka Square",
+        "Lippo Icon Cibubur",
+        "Lippo Mall Kemang",
+        "Lippo Mall Nusantara",
+        "Lippo Mall Puri",
+        "Lotte Shopping Avenue",
+        "Mal Artha Gading",
+        "Mal Kota Kasablanka",
+        "Mal Taman Anggrek",
+        "Mall of Indonesia",
+        "Menara Jamsostek",
+        "Pacific Place Jakarta",
+        "Plaza Indonesia",
+        "Pondok Indah Mall",
+        "Puri Indah Mall",
+        "Segitiga Social HUB",
+        "Senayan City",
+        "Senopati",
+        "South Quarter",
+        "Summarecon Mall Kelapa Gading 5",
+        "Sunter Mall"
+      ]
+    },
+    {
+      "region": "Banten",
+      "area": "jabodetabek",
+      "names": [
+        "Bintaro Exchange",
+        "Jakarta Premium Outlets",
+        "Krakatau Posco",
+        "Living World Alam Sutera",
+        "Mall Alam Sutera",
+        "Plaza Bintaro",
+        "Sorento Junction",
+        "Summarecon Mall Serpong",
+        "Supermal Karawaci",
+        "Tang City Mall",
+        "Terminal 3 Bandara Soekarno-Hatta"
+      ]
+    },
+    {
+      "region": "Jawa Barat",
+      "area": "jabodetabek",
+      "names": [
+        "AEON Deltamas",
+        "AEON Mall Sentul",
+        "CSB Mall Cirebon",
+        "D Mall",
+        "Istana Bandung Electronic Center",
+        "Living World Kota Wisata Cibubur",
+        "Mal Botani Square",
+        "Mal Lippo Cikarang",
+        "Margo City",
+        "Metropolitan Mall Bekasi",
+        "Pakuwon Bekasi",
+        "Paris Van Java",
+        "Paskal 23 Shopping Center",
+        "Summarecon Mall Bandung",
+        "Summarecon Mall Bekasi",
+        "Trans Studio Mall Bandung",
+        "Trans Studio Mall Cibubur"
+      ]
+    },
+    {
+      "region": "Surabaya",
+      "area": "luar",
+      "names": [
+        "Ciputra World",
+        "Galaxy Mall",
+        "TLJ Kartini Surabaya",
+        "Pakuwon City Mall",
+        "Supermal Pakuwon",
+        "Tunjungan Plaza 3"
+      ]
+    },
+    {
+      "region": "Malang",
+      "area": "luar",
+      "names": [
+        "Mall Olympic Garden"
+      ],
+      "note": "Baru buka 13 November 2026, GF"
+    },
+    {
+      "region": "Semarang",
+      "area": "luar",
+      "names": [
+        "DP Mall",
+        "Semarang Gajah Mungkur"
+      ]
+    },
+    {
+      "region": "Solo",
+      "area": "luar",
+      "names": [
+        "Solo Paragon Mall"
+      ]
+    },
+    {
+      "region": "Yogyakarta",
+      "area": "luar",
+      "names": [
+        "Pakuwon Mall",
+        "Plaza Ambarukmo"
+      ]
+    },
+    {
+      "region": "Bali",
+      "area": "luar",
+      "names": [
+        "Beachwalk",
+        "Living World Denpasar",
+        "Mal Bali Galeria",
+        "Seminyak"
+      ]
+    },
+    {
+      "region": "Medan",
+      "area": "luar",
+      "names": [
+        "Delipark",
+        "Sun Plaza",
+        "Kejaksaan Medan"
+      ]
+    },
+    {
+      "region": "Palembang",
+      "area": "luar",
+      "names": [
+        "Palembang Icon",
+        "Palembang Square"
+      ]
+    },
+    {
+      "region": "Makassar",
+      "area": "luar",
+      "names": [
+        "Mal Ratu Indah"
+      ]
+    },
+    {
+      "region": "Batam",
+      "area": "luar",
+      "names": [
+        "Grand Batam Mall"
+      ]
+    },
+    {
+      "region": "Lombok",
+      "area": "luar",
+      "names": [
+        "Lombok Epicentrum Mall"
+      ]
+    }
+  ]
+}

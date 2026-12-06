@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Kafe | hanvisuals</title>
+  <meta name="description" content="Demo website interaktif untuk kafe lokal oleh hanvisuals.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link id="dynamic-fonts" rel="stylesheet" href="">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./tlj.css">
+  <script src="./app.js" defer></script>
+  <script src="./tlj.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Langsung ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <nav class="desktop-nav" id="desktop-nav" aria-label="Navigasi utama"></nav>
+
+      <a href="#hero" class="brand-link" id="brand-link">
+        <span id="brand-text" class="brand-text">Kopi Contoh</span>
+      </a>
+
+      <div class="header-right">
+        <a href="#reservasi" id="header-cta" class="header-cta">Reservasi Meja</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop" hidden></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Navigasi halaman"
+    hidden
+  >
+    <div class="mobile-drawer-head">
+      <span class="mobile-drawer-title" id="mobile-drawer-title">Navigasi</span>
+      <button type="button" class="btn-secondary btn-compact" id="mobile-close-btn">Tutup</button>
+    </div>
+    <nav aria-label="Menu seluler">
+      <ul class="mobile-nav-list" id="mobile-nav-list"></ul>
+    </nav>
+  </aside>
+
+  <section id="state-loading" class="state-screen" aria-live="polite">
+    <div class="container state-box">
+      <p class="state-title">Memuat halaman demo kafe...</p>
+      <p class="state-desc">Menyiapkan data menu, foto sajian, tema visual, dan modul interaktif.</p>
+    </div>
+  </section>
+
+  <section id="state-error" class="state-screen" role="alert" hidden>
+    <div class="container state-box">
+      <h1 class="state-title">Data kafe gagal dimuat</h1>
+      <p class="state-desc" id="state-error-desc">
+        File <code>cafe-data.json</code> tidak dapat dibaca. Pastikan file tersedia dan halaman dibuka lewat server HTTP lokal atau GitHub Pages.
+      </p>
+      <button type="button" class="btn-primary" id="retry-load-btn">Coba Muat Ulang</button>
+    </div>
+  </section>
+
+  <main id="main" hidden>
+    <section id="hero" class="hero-section">
+      <figure class="hero-backdrop">
+        <img
+          id="hero-img"
+          src="./assets/hero-mary-queen.jpg"
+          alt="Holiday Strawberry Mary Queen TOUS les JOURS dipotong di atas meja hijau"
+          width="1080"
+          height="1100"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <svg class="tlj-lights" id="tlj-lights" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true"></svg>
+      </figure>
+
+      <div class="ambient-layer" data-ambient-zone="hero" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="hero-location" id="hero-location"></p>
+          <h1 id="hero-headline" class="hero-headline"></h1>
+          <div class="hero-actions">
+            <a href="#menu" id="hero-primary-cta" class="btn-hero-primary">Lihat Menu</a>
+            <a href="#intro" id="hero-scroll-cta" class="hero-scroll-link">Gulir pelan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="intro" class="section intro-section">
+      <div class="ambient-layer" data-ambient-zone="intro" aria-hidden="true"></div>
+      <div class="container intro-container">
+        <figure class="intro-object">
+          <div class="intro-object-frame">
+            <img id="intro-object-img" src="./assets/holiday-lights-cake.jpg" alt="Kue Holiday Lights On: stroberi di atas lapisan cokelat dan pistachio dengan topper lampu neon" width="720" height="600" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="intro-object-cap">Holiday Lights On 2026 <span class="script">Cake Collection</span></figcaption>
+        </figure>
+        <div class="intro-text">
+        <p id="hero-subheadline" class="intro-statement" data-reveal></p>
+        <div class="intro-meta" data-reveal>
+          <p class="intro-hours" id="hero-hours"></p>
+          <ul id="hero-highlights" class="intro-highlights"></ul>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section" data-feature="interactiveMenu">
+      <div class="container">
+        <div id="signature-block" class="signature-block" data-reveal>
+          <div class="section-head">
+            <p class="section-kicker">Musim Ini</p>
+            <h2 id="signature-title" class="section-title">Pilihan Signature Barista</h2>
+            <p id="signature-subtitle" class="section-subtitle"></p>
+          </div>
+          <p class="swipe-hint" id="signature-swipe-hint">Geser ke samping untuk melihat sajian</p>
+          <ul class="signature-grid" id="signature-grid"></ul>
+        </div>
+
+        <div class="menu-board-block" data-reveal>
+          <div class="section-head-split">
+            <div>
+              <p class="section-kicker">Katalog &amp; Pre-order</p>
+              <h2 id="menu-title" class="section-title">Daftar Menu</h2>
+              <p id="menu-subtitle" class="section-subtitle"></p>
+            </div>
+            <div class="menu-search-wrap">
+              <label for="menu-search" class="field-label">Cari kue, rasa, atau ukuran</label>
+              <input
+                type="search"
+                id="menu-search"
+                class="field-input"
+                placeholder="Contoh: stroberi, chiffon, NO.2, hampers"
+                autocomplete="off"
+              >
+            </div>
+          </div>
+
+          <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Kategori menu"></div>
+
+          <ul class="menu-board" id="menu-list"></ul>
+
+          <div class="empty-box" id="menu-empty" hidden>
+            <p class="empty-title">Tidak ada menu yang cocok dengan filter saat ini.</p>
+            <p class="empty-desc">Coba kata kunci lain atau tampilkan kembali seluruh kategori.</p>
+            <button type="button" class="btn-secondary" id="menu-reset-btn">Reset Filter</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rekomendasi" class="section section-dark" data-feature="flavorFinder">
+      <div class="ambient-layer" data-ambient-zone="dark" aria-hidden="true"></div>
+      <div class="container finder-grid" data-reveal>
+        <div class="finder-intro">
+          <p class="step-kicker" id="finder-step-label">Langkah 1 dari 3</p>
+          <h2 id="finder-title" class="section-title section-title-dark">Bingung pesan apa?</h2>
+          <p id="finder-subtitle" class="section-subtitle section-subtitle-dark"></p>
+        </div>
+
+        <div class="finder-panel" id="finder-panel">
+          <div id="finder-question-wrap">
+            <h3 id="finder-question" class="finder-question"></h3>
+            <div id="finder-options" class="finder-options"></div>
+            <div class="finder-controls">
+              <button type="button" class="btn-dark-outline btn-compact" id="finder-back-btn" hidden>Kembali</button>
+            </div>
+          </div>
+
+          <div id="finder-result" class="finder-result" hidden>
+            <p class="result-kicker result-kicker-dark">Rekomendasi paling pas untukmu</p>
+            <div id="finder-result-list" class="finder-result-list"></div>
+            <div class="finder-result-actions">
+              <button type="button" class="btn-dark-outline" id="finder-restart-btn">Ulangi Pilihan</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reservasi" class="section" data-feature="tableReservation">
+      <div class="container reservation-grid" data-reveal>
+        <div class="reservation-info">
+          <p class="section-kicker">Kunjungan &amp; Meja</p>
+          <h2 id="res-title" class="section-title">Reservasi Meja</h2>
+          <p id="res-subtitle" class="section-subtitle"></p>
+
+          <figure class="ambience-media" id="ambience-figure">
+            <img
+              id="ambience-img"
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80"
+              alt="Interior ruang duduk kafe"
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>Alamat</dt>
+              <dd id="res-address"></dd>
+            </div>
+            <div class="info-row">
+              <dt>Jam Operasional</dt>
+              <dd id="res-hours"></dd>
+            </div>
+            <div class="info-row">
+              <dt>Instagram</dt>
+              <dd><a id="res-ig-link" href="#" target="_blank" rel="noopener noreferrer"></a></dd>
+            </div>
+          </dl>
+
+          <a id="res-maps-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary maps-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"></path>
+              <circle cx="12" cy="11" r="2.2"></circle>
+            </svg>
+            <span>Buka di Google Maps</span>
+          </a>
+        </div>
+
+        <div class="form-card">
+          <form id="reservation-form" novalidate>
+            <div id="res-error" class="form-error" role="alert" hidden></div>
+
+            <div class="form-grid">
+              <div class="field-group">
+                <label for="res-name" class="field-label">Nama Lengkap</label>
+                <input type="text" id="res-name" name="name" class="field-input" placeholder="Nama Anda" autocomplete="name" required>
+              </div>
+
+              <div class="field-group">
+                <label for="res-guests" class="field-label">Jumlah Tamu</label>
+                <input type="number" id="res-guests" name="guests" class="field-input" min="1" max="16" value="2" required>
+              </div>
+
+              <div class="field-group">
+                <label for="res-date" class="field-label">Tanggal Kunjungan</label>
+                <input type="date" id="res-date" name="date" class="field-input" required>
+              </div>
+
+              <div class="field-group">
+                <label for="res-time" class="field-label">Jam Kedatangan</label>
+                <select id="res-time" name="time" class="field-input" required></select>
+              </div>
+
+              <div class="field-group field-full">
+                <label for="res-area" class="field-label">Pilihan Area Duduk</label>
+                <select id="res-area" name="area" class="field-input" required></select>
+              </div>
+
+              <div class="field-group field-full">
+                <label for="res-notes" class="field-label">Catatan Tambahan (Opsional)</label>
+                <textarea id="res-notes" name="notes" class="field-input field-textarea" rows="3" placeholder="Misal: butuh meja dekat colokan atau kursi bayi"></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">Buat Pesan Reservasi</button>
+          </form>
+
+          <div id="res-result" class="result-panel" hidden>
+            <p class="result-kicker">Ringkasan Reservasi Siap Dikirim</p>
+            <pre id="res-preview-text" class="wa-preview"></pre>
+            <div class="result-actions">
+              <a id="res-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                Kirim Reservasi ke WhatsApp
+              </a>
+              <button type="button" class="btn-secondary" id="res-edit-btn">Ubah Data</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="event" class="section section-alt" data-feature="eventCalculator">
+      <div class="container" data-reveal>
+        <div class="section-head">
+          <p class="section-kicker">Wedding &amp; Acara</p>
+          <h2 id="event-title" class="section-title">Estimasi Booking Acara &amp; Rombongan</h2>
+          <p id="event-subtitle" class="section-subtitle"></p>
+        </div>
+
+        <div class="event-grid">
+          <div class="event-controls">
+            <div class="control-block">
+              <p class="field-label">1. Pilih Paket Acara</p>
+              <div id="event-packages" class="package-list"></div>
+            </div>
+
+            <div class="control-block">
+              <div class="guests-head">
+                <label for="event-guests" class="field-label">2. Jumlah Peserta</label>
+                <span class="guests-min-note" id="event-min-note"></span>
+              </div>
+              <div class="guests-inputs">
+                <input type="range" id="event-guests-range" min="10" max="80" value="15" aria-label="Slider jumlah peserta">
+                <input type="number" id="event-guests" class="field-input guests-number" min="10" max="200" value="15">
+              </div>
+            </div>
+
+            <div class="control-block">
+              <p class="field-label">3. Tambahan Fasilitas (Opsional)</p>
+              <div id="event-addons" class="addon-list"></div>
+            </div>
+          </div>
+
+          <aside class="receipt-card" aria-label="Ringkasan estimasi biaya acara">
+            <p class="receipt-kicker">Ringkasan Estimasi (Simulasi)</p>
+            <h3 id="receipt-package-name" class="receipt-title"></h3>
+            <p id="receipt-package-includes" class="receipt-includes"></p>
+
+            <dl class="receipt-lines" id="receipt-lines"></dl>
+
+            <div class="receipt-total-row">
+              <span>Perkiraan Total</span>
+              <strong id="receipt-total" class="receipt-total"></strong>
+            </div>
+
+            <a id="event-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-hero-primary btn-full">
+              Minta Penawaran via WhatsApp
+            </a>
+            <p class="receipt-disclaimer">Angka di atas adalah estimasi awal demo dan dapat disesuaikan dengan kebutuhan acara.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="ukuran" class="section section-alt">
+      <div class="container" data-reveal>
+        <div class="section-head">
+          <p class="section-kicker">Size Chart TLJ</p>
+          <h2 class="section-title">Untuk berapa orang?</h2>
+          <p class="section-subtitle">Geser jumlah tamu. Ukuran NO.1 - NO.4 dan porsinya diambil dari size chart di TLJ Cake Catalogue; jumlah porsi bisa sedikit berbeda tergantung krim dan topping.</p>
+        </div>
+        <div class="size-grid">
+          <div class="size-controls">
+            <div class="guests-head">
+              <label for="size-guests" class="field-label">Jumlah tamu</label>
+              <output class="size-guests-out" id="size-guests-out" for="size-guests">8 orang</output>
+            </div>
+            <input type="range" id="size-guests" min="2" max="40" value="8" aria-describedby="size-advice">
+            <p class="size-advice" id="size-advice" aria-live="polite"></p>
+            <svg class="size-rings" id="size-rings" viewBox="0 0 300 128" role="img" aria-label="Perbandingan diameter kue NO.1 sampai NO.4"></svg>
+          </div>
+          <div class="size-list-wrap">
+            <p class="field-label" id="size-list-title">Kue ukuran ini</p>
+            <ul class="size-list" id="size-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="toko" class="section">
+      <div class="container" data-reveal>
+        <div class="section-head-split">
+          <div>
+            <p class="section-kicker">84 Toko</p>
+            <h2 class="section-title">Cari toko terdekat</h2>
+            <p class="section-subtitle">Daftar toko dari Digital Leaflet Holiday Lights On 2026. Pilih toko untuk ambil pesanan; nomor WhatsApp area ikut menyesuaikan.</p>
+          </div>
+          <div class="menu-search-wrap">
+            <label for="store-search" class="field-label">Kota atau mall</label>
+            <input type="search" id="store-search" class="field-input" placeholder="Contoh: Malang, Bandung, Senayan" autocomplete="off">
+          </div>
+        </div>
+        <div class="store-groups" id="store-groups"></div>
+        <p class="empty-desc" id="store-empty" hidden>Belum ada toko dengan nama itu. Coba nama kota.</p>
+      </div>
+    </section>
+
+    <section id="feedback" class="section" data-feature="feedbackFunnel">
+      <div class="container feedback-container" data-reveal>
+        <div class="feedback-card">
+          <p class="section-kicker">Simulasi QR di Toko</p>
+          <h2 id="feedback-title" class="section-title">Simulasi QR Meja: Penjaga Rating &amp; Masukan</h2>
+          <p id="feedback-subtitle" class="section-subtitle"></p>
+
+          <div class="rating-row" id="rating-stars" role="group" aria-label="Pilih rating pengalaman 1 sampai 5 bintang"></div>
+          <p id="rating-caption" class="rating-caption">Pilih jumlah bintang untuk mencoba alur QR meja.</p>
+
+          <div id="feedback-positive" class="feedback-branch" hidden>
+            <h3 class="branch-title">Terima kasih atas penilaian baiknya</h3>
+            <p class="branch-desc">Tamu yang puas (bintang 4 atau 5) langsung diarahkan ke halaman ulasan Google Maps kafe agar rating publik terus naik.</p>
+            <a id="feedback-maps-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              Tulis Ulasan di Google Maps
+            </a>
+          </div>
+
+          <div id="feedback-negative" class="feedback-branch" hidden>
+            <h3 class="branch-title">Ceritakan apa yang kurang</h3>
+            <p class="branch-desc">Tanpa nama, tanpa nomor. Masukanmu terkirim anonim dan hanya dibaca tim pusat TOUS les JOURS.</p>
+
+            <form id="feedback-private-form" novalidate>
+              <div id="fb-error" class="form-error" role="alert" hidden></div>
+
+              <div class="field-group">
+                <label for="fb-message" class="field-label">Apa yang perlu kami perbaiki?</label>
+                <textarea id="fb-message" class="field-input field-textarea" rows="3" placeholder="Soal rasa, suhu ruangan, pelayanan, apa saja..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary">Kirim Anonim</button>
+            </form>
+
+            <div id="fb-sent-box" class="fb-sent" role="status" hidden>
+              <p class="branch-title">Terima kasih, masukanmu sudah terkirim.</p>
+              <p class="branch-desc">Tidak ada nama atau nomor yang ikut tersimpan. Simulasi: di demo ini pesan tidak benar-benar dikirim.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer" hidden>
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <p class="footer-brand-name" id="footer-brand-name"></p>
+        <p class="footer-meta" id="footer-address"></p>
+        <p class="footer-meta" id="footer-hours"></p>
+        <p class="footer-note" id="footer-demo-note"></p>
+      </div>
+
+      <div class="footer-links-col">
+        <p class="footer-col-title">Tautan Cepat</p>
+        <ul class="footer-links" id="footer-links"></ul>
+      </div>
+    </div>
+
+    <p class="footer-watermark" id="footer-watermark" aria-hidden="true">Kopi Contoh</p>
+  </footer>
+
+
+  <!-- Pre-order cart (tlj.js) -->
+  <div class="po-bar" id="po-bar" hidden>
+    <span class="po-bar-count" id="po-bar-count"></span>
+    <button type="button" class="po-bar-btn" id="po-open">Lihat Pesanan</button>
+  </div>
+  <dialog class="po-sheet" id="po-sheet" aria-labelledby="po-title">
+    <form class="po-form" id="po-form" method="dialog" novalidate>
+      <div class="po-head">
+        <h2 id="po-title">Pesanan Pre-order</h2>
+        <button type="button" class="po-close" id="po-close" aria-label="Tutup pesanan">&times;</button>
+      </div>
+      <ul class="po-lines" id="po-lines"></ul>
+      <p class="po-total">Total <strong id="po-total"></strong></p>
+      <p class="po-voucher" id="po-voucher" hidden></p>
+      <p class="po-note">Harga sesuai katalog resmi. Ongkir, stok, dan pembayaran dikonfirmasi admin TLJ lewat WhatsApp.</p>
+      <fieldset class="po-field po-method" id="po-area">
+        <legend>Area pengiriman / toko</legend>
+        <label><input type="radio" name="po-area" value="jabodetabek"> Jabodetabek, Bandung, Cirebon</label>
+        <label><input type="radio" name="po-area" value="luar"> Di luar area itu</label>
+      </fieldset>
+      <label class="po-field">Nama
+        <input type="text" id="po-name" autocomplete="name" required>
+      </label>
+      <label class="po-field">Tanggal ambil
+        <input type="date" id="po-date" required>
+        <span class="po-hint" id="po-date-hint"></span>
+      </label>
+      <fieldset class="po-field po-method">
+        <legend>Cara ambil</legend>
+        <label><input type="radio" name="po-method" value="Ambil di toko" checked> Ambil di toko</label>
+        <label><input type="radio" name="po-method" value="Delivery"> Delivery (10.00 - 19.00 WIB)</label>
+      </fieldset>
+      <label class="po-field" id="po-store-field">Toko
+        <select id="po-store"><option value="">Pilih toko</option></select>
+      </label>
+      <label class="po-check"><input type="checkbox" id="po-heart"> Minta FREE Heart Cookie <span class="po-opt">(untuk pembelian whole cake)</span></label>
+      <label class="po-field">Catatan <span class="po-opt">(opsional)</span>
+        <textarea id="po-notes" rows="2" placeholder="Tulisan di kue, alamat delivery, dsb."></textarea>
+      </label>
+      <p class="po-error" id="po-error" role="alert" hidden></p>
+      <button type="submit" class="po-submit">Kirim Pesanan via WhatsApp</button>
+    </form>
+  </dialog>
+
+  <aside id="agency-badge" class="agency-badge" aria-label="Informasi pembuat demo" hidden>
+    <div class="agency-badge-text">
+      <span class="agency-badge-label" id="agency-label">Konsep Demo oleh hanvisuals</span>
+      <a id="agency-cta" href="#" target="_blank" rel="noopener noreferrer" class="agency-cta-btn">Tanya Versi Live</a>
+    </div>
+    <button type="button" id="agency-close-btn" class="agency-close-btn" aria-label="Tutup banner demo hanvisuals">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12"></path>
+      </svg>
+    </button>
+  </aside>
+</body>
+</html>

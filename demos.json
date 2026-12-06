@@ -40,5 +40,12 @@
     "city": "Malang",
     "themeSummary": "Linen & Terakota (pre-order) · IM Fell English + Karla",
     "path": "./demos/luke-artisan-bakery/"
+  },
+  {
+    "slug": "tous-les-jours",
+    "name": "TOUS les JOURS Indonesia",
+    "city": "Indonesia",
+    "themeSummary": "Butik Hijau Holiday (katalog + area WA) · Gilda Display + Figtree",
+    "path": "./demos/tous-les-jours/"
   }
 ]
