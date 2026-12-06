@@ -47,5 +47,12 @@
     "city": "Indonesia",
     "themeSummary": "Butik Hijau Holiday (katalog + area WA) · Gilda Display + Figtree",
     "path": "./demos/tous-les-jours/"
+  },
+  {
+    "slug": "oura-malang",
+    "name": "OURA Coffee & Dining",
+    "city": "Malang",
+    "themeSummary": "Oxblood Modern Dining (rencana acara) · Cinzel + Jost",
+    "path": "./demos/oura-malang/"
   }
 ]

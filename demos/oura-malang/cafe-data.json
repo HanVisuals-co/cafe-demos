@@ -1,0 +1,2452 @@
+{
+  "meta": {
+    "slug": "oura-malang",
+    "name": "OURA Coffee & Dining",
+    "badgeNote": "Konsep Demo",
+    "city": "Malang",
+    "neighborhood": "Oro-oro Dowo, Klojen",
+    "address": "Jl. Pahlawan Trip No.A11, Oro-oro Dowo, Kec. Klojen, Kota Malang 65112",
+    "hours": "Setiap hari, 08.00 - 23.00 WIB (last order 22.15)",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=OURA+Coffee+%26+Dining+Jl.+Pahlawan+Trip+Malang",
+    "instagramHandle": "@ouramlg",
+    "instagramUrl": "https://www.instagram.com/ouramlg/",
+    "whatsappNumber": "6281993556000",
+    "wordmark": "OURΛ",
+    "wordmarkSub": "COFFEE & DINING"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#150E0D",
+      "surface": "#201615",
+      "surfaceAlt": "#2B1C1A",
+      "text": "#F3EBDF",
+      "muted": "#C8B29C",
+      "accent": "#C9A464",
+      "accentHover": "#D8B878",
+      "accentText": "#150E0D",
+      "border": "#3A2724",
+      "borderStrong": "#A27F4E",
+      "darkBg": "#100A09",
+      "darkSurface": "#201615",
+      "darkText": "#F3EBDF",
+      "darkMuted": "#C8B29C",
+      "darkAccent": "#C9A464",
+      "darkAccentHover": "#D8B878",
+      "darkAccentText": "#150E0D",
+      "darkBorder": "#3A2724",
+      "darkBorderStrong": "#A27F4E"
+    },
+    "fonts": {
+      "display": "Cinzel",
+      "body": "Jost",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Jost:wght@300;400;500;600&display=swap"
+    },
+    "radius": {
+      "card": "2px",
+      "button": "0px",
+      "input": "2px"
+    }
+  },
+  "media": {
+    "logoImage": "",
+    "heroImage": "./assets/hero-platter.jpg",
+    "heroAlt": "Mix Grilled Platter Oura di atas papan kayu: striploin, chicken steak, shortribs, bone marrow",
+    "ambienceImage": "./assets/private-dining.jpg",
+    "ambienceAlt": "Meja panjang private dining Oura dengan mawar merah dan lilin"
+  },
+  "hero": {
+    "headline": "Modern dining for every occasion.",
+    "headlineParts": [
+      {
+        "t": "Modern dining for "
+      },
+      {
+        "t": "every occasion",
+        "b": true
+      },
+      {
+        "t": "."
+      }
+    ],
+    "subheadline": "Sejak 2018 di dekat Jalan Ijen. Steak, pasta, dan hidangan Nusantara modern, pastry dari dapur sendiri, kopi dari Labore. Ruangnya cukup untuk makan berdua, meeting, sampai jamuan keluarga.",
+    "highlights": [
+      "Rating 4,7 dari 4.603 ulasan Google",
+      "Meeting room, private dining, dan high tea",
+      "Reservasi dan rencana acara langsung ke WhatsApp"
+    ]
+  },
+  "features": {
+    "interactiveMenu": true,
+    "flavorFinder": false,
+    "tableReservation": true,
+    "eventCalculator": true,
+    "feedbackFunnel": true
+  },
+  "motion": {
+    "enabled": true,
+    "motif": "none"
+  },
+  "menu": {
+    "title": "Daftar Menu",
+    "subtitle": "172 menu dari tiga buku menu Oura: Dining, Pastry, dan Beverages. Harga bisa berubah, cek kembali di kafe.",
+    "signatureTitle": "Favorit di Oura",
+    "signatureSubtitle": "Dari platter untuk dibagi sampai cake untuk ditutup pelan.",
+    "categories": [
+      "Asian Comfort Food",
+      "Appetizer",
+      "Salad & Soup",
+      "Pasta",
+      "Pizza",
+      "Grill Steak",
+      "Main Course",
+      "Nusantara",
+      "Kids Meal",
+      "Dessert",
+      "Seasonal",
+      "Viennoiserie",
+      "Cookies & Bread",
+      "Cakes",
+      "High Tea",
+      "Coffee by Labore",
+      "Sweet Ice Coffee",
+      "Barista Signature",
+      "Classic Favourites",
+      "Mocktails",
+      "Fresh Juice",
+      "Tea & Others"
+    ],
+    "items": [
+      {
+        "id": "mix-grilled-platter",
+        "name": "Mix Grilled Platter",
+        "category": "Grill Steak",
+        "price": 455000,
+        "description": "Striploin meltique, chicken steak, shortribs, bone marrow, french bread, french fries, wedges, salad, corn ribs, tiga saus.",
+        "signature": true,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/hero-platter.jpg"
+      },
+      {
+        "id": "hojicha-basque-cheesecake",
+        "name": "Hojicha Basque Cheesecake",
+        "category": "Seasonal",
+        "price": 45000,
+        "description": "Vanilla chantilly cream, almond streusel, strawberry pear compote, kinako powder.",
+        "signature": true,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/hojicha-basque.jpg"
+      },
+      {
+        "id": "afternoon-break",
+        "name": "Afternoon Break",
+        "category": "High Tea",
+        "price": 150000,
+        "description": "Top tier: apple mango choux, matcha strawberry shortcake. Bottom tier: egg sando, crosagna, scones with vanilla whipped cream and berries jam. Satu teko teh: chamomile, jasmine, earl grey atau english breakfast.",
+        "signature": true,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/afternoon-break.jpg"
+      },
+      {
+        "id": "strawberry-shortcake",
+        "name": "Strawberry Shortcake",
+        "category": "Seasonal",
+        "price": 40000,
+        "description": "Vanilla sponge cake, vanilla whipped creamcheese frosting, berries compote. Single 40, double 75.",
+        "signature": true,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/shortcake.jpg"
+      },
+      {
+        "id": "mont-blanc",
+        "name": "Mont Blanc",
+        "category": "Barista Signature",
+        "price": 25000,
+        "description": "Cold brewed coffee, strawberry, cream, orange zest. Best seller di buku menu.",
+        "signature": true,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        },
+        "image": "./assets/mont-blanc.jpg"
+      },
+      {
+        "id": "beef-blackpepper-rice",
+        "name": "Beef Blackpepper Rice",
+        "category": "Asian Comfort Food",
+        "price": 60000,
+        "description": "Nasi lemak topped with tender beef sauteed in oriental blackpepper sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "hainanese-chicken-chop",
+        "name": "Hainanese Chicken Chop",
+        "category": "Asian Comfort Food",
+        "price": 55000,
+        "description": "Crispy chicken leg fillet, classic sweet & sour sauce, crispy potato wedges.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nyonya-laksa",
+        "name": "Nyonya Laksa",
+        "category": "Asian Comfort Food",
+        "price": 55000,
+        "description": "Spicy coconut-based Nyonya laksa with noodles and mixed seafood.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mamak-fried-chicken-with-nasi-lemak",
+        "name": "Mamak Fried Chicken with Nasi Lemak",
+        "category": "Asian Comfort Food",
+        "price": 50000,
+        "description": "Fragrant nasi lemak with mamak-style spiced fried chicken.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-campur-hainan",
+        "name": "Nasi Campur Hainan",
+        "category": "Asian Comfort Food",
+        "price": 55000,
+        "description": "Hainanese rice, poached chicken, charsiew chicken, hainan broth.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng-yangchow-with-charsiew-brisket",
+        "name": "Nasi Goreng Yangchow with Charsiew Brisket",
+        "category": "Asian Comfort Food",
+        "price": 55000,
+        "description": "Yangchow-style fried rice topped with sweet roasted charsiew brisket.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "kwetiau-siram-seafood",
+        "name": "Kwetiau Siram Seafood",
+        "category": "Asian Comfort Food",
+        "price": 50000,
+        "description": "Kway teow, mixed seafood in savory pouring sauce, crispy skin.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-siram-seafood",
+        "name": "Nasi Siram Seafood",
+        "category": "Asian Comfort Food",
+        "price": 50000,
+        "description": "Japanese-style fried rice, mixed seafood in savory pouring sauce, crispy skin.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "oura-signature-sampler",
+        "name": "Oura Signature Sampler",
+        "category": "Appetizer",
+        "price": 70000,
+        "description": "Mozarella stick, crispy chicken wings, potato munchkin, Bangkok sauce, tar-tar.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "oura-house-made-potato-chip",
+        "name": "Oura House Made Potato Chip",
+        "category": "Appetizer",
+        "price": 38000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nusantara-platter",
+        "name": "Nusantara Platter",
+        "category": "Appetizer",
+        "price": 40000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "battered-onion-rings",
+        "name": "Battered Onion Rings",
+        "category": "Appetizer",
+        "price": 40000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "popcorn-chicken-sambal-matah",
+        "name": "Popcorn Chicken Sambal Matah",
+        "category": "Appetizer",
+        "price": 42000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "golden-fries-banana",
+        "name": "Golden Fries Banana",
+        "category": "Appetizer",
+        "price": 42000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tahu-kipas-oura",
+        "name": "Tahu Kipas Oura",
+        "category": "Appetizer",
+        "price": 45000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tofu-cabe-garam",
+        "name": "Tofu Cabe Garam",
+        "category": "Appetizer",
+        "price": 45000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bbq-chicken-wings",
+        "name": "BBQ Chicken Wings",
+        "category": "Appetizer",
+        "price": 50000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "calamary-cabe-garam",
+        "name": "Calamary Cabe Garam",
+        "category": "Appetizer",
+        "price": 55000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "parmesan-fries",
+        "name": "Parmesan Fries",
+        "category": "Appetizer",
+        "price": 34000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chef-salad",
+        "name": "Chef Salad",
+        "category": "Salad & Soup",
+        "price": 45000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sesame-caesar-salad-poached-egg",
+        "name": "Sesame Caesar Salad Poached Egg",
+        "category": "Salad & Soup",
+        "price": 45000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cream-soup",
+        "name": "Cream Soup",
+        "category": "Salad & Soup",
+        "price": 40000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mushroom-soup",
+        "name": "Mushroom Soup",
+        "category": "Salad & Soup",
+        "price": 45000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "carbonara-with-striploin-steak",
+        "name": "Carbonara with Striploin Steak",
+        "category": "Pasta",
+        "price": 90000,
+        "description": "Pasta, striploin steak, carbonara sauce, onion, parmesan.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "brisket-smoked-mac-n-cheese",
+        "name": "Brisket Smoked Mac n Cheese",
+        "category": "Pasta",
+        "price": 60000,
+        "description": "Mac n cheese topped with smoked brisket.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fettucini-smoked-beef-aglio",
+        "name": "Fettucini Smoked Beef Aglio",
+        "category": "Pasta",
+        "price": 55000,
+        "description": "Smoked beef, garlic, chili, watercress, parmesan, truffle oil, french bread.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fettucini-creamy-chicken-pesto",
+        "name": "Fettucini Creamy Chicken Pesto",
+        "category": "Pasta",
+        "price": 75000,
+        "description": "Pesto sauce, cherry tomato, grilled chicken breast, parmesan.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tagliatelle-marinara-with-calamary",
+        "name": "Tagliatelle Marinara with Calamary",
+        "category": "Pasta",
+        "price": 60000,
+        "description": "Marinara sauce, calamary, parmesan.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-aglio-e-olio-salmon",
+        "name": "Spaghetti Aglio e Olio Salmon",
+        "category": "Pasta",
+        "price": 90000,
+        "description": "Garlic, chili, pan seared salmon.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-wagyu-bolognese",
+        "name": "Spaghetti Wagyu Bolognese",
+        "category": "Pasta",
+        "price": 75000,
+        "description": "Wagyu, bolognese sauce, french bread.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-arrabiata-chicken",
+        "name": "Spaghetti Arrabiata Chicken",
+        "category": "Pasta",
+        "price": 70000,
+        "description": "Arrabiata sauce, chicken katsu, parmesan.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pepperoni-pizza",
+        "name": "Pepperoni Pizza",
+        "category": "Pizza",
+        "price": 85000,
+        "description": "Mozarella, pepperoni, concase, parmesan.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "meet-my-meat",
+        "name": "Meet My Meat",
+        "category": "Pizza",
+        "price": 95000,
+        "description": "Concase, mozarella, smoked beef.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sette-formagi",
+        "name": "Sette Formagi",
+        "category": "Pizza",
+        "price": 115000,
+        "description": "Mozarella, gorgonzola, feta, emmental, ricotta, grana padano, parmesan.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bbq-steak-platter",
+        "name": "BBQ Steak Platter",
+        "category": "Grill Steak",
+        "price": 95000,
+        "description": "Grilled chicken breast, striploin, herb mix sausage, green salad, BBQ sauce. Pilih karbo: fries, mashed potato, wedges.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "steak-and-eggs",
+        "name": "Steak and Eggs",
+        "category": "Grill Steak",
+        "price": 102000,
+        "description": "Beef tenderloin 160gr, double sunny side up, potato chips, black sweet sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "steak-diane",
+        "name": "Steak Diane",
+        "category": "Grill Steak",
+        "price": 145000,
+        "description": "200gr Australian striploin, Diane sauce, pilihan karbo dan salad.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tenderloin-mb-2",
+        "name": "Tenderloin MB 2",
+        "category": "Grill Steak",
+        "price": 210000,
+        "description": "Bifuteki tenderloin MB 2, tarragon leaves, saute mushroom. Pilihan karbo, sayur dan saus.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "new-york-striploin-meltique",
+        "name": "New York Striploin Meltique",
+        "category": "Grill Steak",
+        "price": 165000,
+        "description": "Striploin meltique, saute mushroom. Pilihan karbo, sayur dan saus.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "new-york-striploin-mb-2",
+        "name": "New York Striploin MB 2",
+        "category": "Grill Steak",
+        "price": 215000,
+        "description": "Bifuteki striploin MB 2, saute mushroom. Pilihan karbo, sayur dan saus.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "surf-and-turf-mb-2",
+        "name": "Surf and Turf MB 2",
+        "category": "Grill Steak",
+        "price": 235000,
+        "description": "Bifuteki tenderloin MB 2, marinated prawn, onion rings, grilled lemon. Pilihan sayur dan saus.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "wagyu-striploin-mb-5",
+        "name": "Wagyu Striploin MB 5",
+        "category": "Grill Steak",
+        "price": 430000,
+        "description": "Wagyu striploin MB 5, teriyaki sauce. Pilihan karbo, sayur dan saus.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-monterey-jack",
+        "name": "Chicken Monterey Jack",
+        "category": "Main Course",
+        "price": 95000,
+        "description": "Grilled chicken breast, BBQ sauce, saute mushroom, mozarella, gorgonzola, beef bacon, green salad. Pilih karbo: fries atau mashed potato.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-steak-with-bbq-and-saute-mushroom",
+        "name": "Chicken Steak with BBQ and Saute Mushroom",
+        "category": "Main Course",
+        "price": 70000,
+        "description": "Grilled chicken leg fillet, saute mushroom, BBQ sauce, green salad. Pilih karbo: fries atau mashed potato.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "honey-garlic-chicken-steak",
+        "name": "Honey Garlic Chicken Steak",
+        "category": "Main Course",
+        "price": 70000,
+        "description": "Marinated honey chicken leg, BBQ sauce, mix veggie. Pilih karbo: fries atau mashed potato.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "salmon-teriyaki-sambal-matah",
+        "name": "Salmon Teriyaki Sambal Matah",
+        "category": "Main Course",
+        "price": 75000,
+        "description": "Rice, salmon, teriyaki sauce, sambal matah.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-parmagiana",
+        "name": "Chicken Parmagiana",
+        "category": "Main Course",
+        "price": 75000,
+        "description": "Breaded chicken breast, parmigiana sauce, mozarella, saute baby buncis. Pilih karbo: fries atau mashed potato.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "classic-fish-and-chips",
+        "name": "Classic Fish and Chips",
+        "category": "Main Course",
+        "price": 75000,
+        "description": "Beer battered dory, mushy peas, tar-tar. Pilih karbo: fries atau wedges.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "norwegian-salmon-steak",
+        "name": "Norwegian Salmon Steak",
+        "category": "Main Course",
+        "price": 155000,
+        "description": "Norwegian salmon, mix veggie, tar-tar sauce. Pilih karbo: fries atau mashed potato.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "japanese-salmon-fried-rice",
+        "name": "Japanese Salmon Fried Rice",
+        "category": "Main Course",
+        "price": 80000,
+        "description": "Norwegian salmon, crispy nori, mentaiko sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "oura-cheese-burger",
+        "name": "Oura Cheese Burger",
+        "category": "Main Course",
+        "price": 85000,
+        "description": "Beef patty, cheese, onion, tomato, baby romaine, honey mustard, potato chips.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-cordon-bleu-with-creamy-mustard",
+        "name": "Chicken Cordon Bleu with Creamy Mustard",
+        "category": "Main Course",
+        "price": 95000,
+        "description": "Chicken breast fillet, smoked beef, mozarella, creamy mustard, mix veggie. Pilih karbo: fries atau mashed potato.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "18-hours-smoked-brisket",
+        "name": "18 Hours Smoked Brisket",
+        "category": "Main Course",
+        "price": 95000,
+        "description": "One slice wagyu brisket, BBQ sauce, corn ribs, mashed potato.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-supreme",
+        "name": "Chicken Supreme",
+        "category": "Main Course",
+        "price": 75000,
+        "description": "American fried rice, confit chicken, supreme sauce, smoked beef, fried egg, cheese sausage.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "wagyu-meatball",
+        "name": "Wagyu Meatball",
+        "category": "Main Course",
+        "price": 75000,
+        "description": "American fried rice, wagyu meatballs, cranberry jam, cream sauce, smoked beef, fried egg.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-tjampoer-oura",
+        "name": "Nasi Tjampoer Oura",
+        "category": "Nusantara",
+        "price": 60000,
+        "description": "Nasi putih, ayam betutu, kacang panjang, bumbu base gedhe, sate lilit, sambal matah.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng-smoked-brisket",
+        "name": "Nasi Goreng Smoked Brisket",
+        "category": "Nusantara",
+        "price": 70000,
+        "description": "Nasi goreng rempah, smoked beef, smoked brisket, acar.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "duck-fried-rice",
+        "name": "Duck Fried Rice",
+        "category": "Nusantara",
+        "price": 70000,
+        "description": "Homemade sweet paste fried rice, acar, seperempat bebek, fried chicken skin, telur mata sapi.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-campur-madura",
+        "name": "Nasi Campur Madura",
+        "category": "Nusantara",
+        "price": 75000,
+        "description": "Nasi putih, empal goreng, paru goreng, telur rebus goreng, mie basah, sambal terasi, peyek kelapa.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-bakar-timbel-ayam-parayangan",
+        "name": "Nasi Bakar Timbel Ayam Parayangan",
+        "category": "Nusantara",
+        "price": 75000,
+        "description": "Nasi daun pisang, ayam ungkep, tempe bacem, ikan asin jambrong, kuah asem, sambal terasi, lalapan.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng-rempah-with-bone-marrow",
+        "name": "Nasi Goreng Rempah with Bone Marrow",
+        "category": "Nusantara",
+        "price": 95000,
+        "description": "Nasi goreng rempah Jawa, daging shortplate, bone marrow, telur, acar, kerupuk udang.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-timbel-empal-with-serundeng",
+        "name": "Nasi Timbel Empal with Serundeng",
+        "category": "Nusantara",
+        "price": 90000,
+        "description": "Nasi daun pisang, brisket ungkep, tempe bacem, ikan asin jambrong, kuah asem, lalapan, sambal terasi.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sop-iga-sapi",
+        "name": "Sop Iga Sapi",
+        "category": "Nusantara",
+        "price": 90000,
+        "description": "Iga sapi lokal dipresto, nasi putih, kuah sup, sambal.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tongseng-beef",
+        "name": "Tongseng Beef",
+        "category": "Nusantara",
+        "price": 90000,
+        "description": "Daging, kol putih, cabe rawit, daun bawang, kuah tongseng kare, nasi putih.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bebek-tiga-sambal",
+        "name": "Bebek Tiga Sambal",
+        "category": "Nusantara",
+        "price": 95000,
+        "description": "1/2 ekor bebek, tiga sambal, nasi putih, urap, kremesan.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bebek-betutu",
+        "name": "Bebek Betutu",
+        "category": "Nusantara",
+        "price": 100000,
+        "description": "1/2 ekor bebek bumbu Bali, sate lilit, plecing kangkung, nasi putih, sambal matah, sambal terasi.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bento-platter",
+        "name": "Bento Platter",
+        "category": "Kids Meal",
+        "price": 55000,
+        "description": "Beef sausage, chicken sausage, crispy chicken, french fries, steamed rice, tomato sauce, mayonaise.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chicken-katsu-fried-rice",
+        "name": "Chicken Katsu Fried Rice",
+        "category": "Kids Meal",
+        "price": 55000,
+        "description": "Hongkong fried rice, crispy chicken, coleslaw, tomato sauce, mayonaise.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "classic-poured-tiramisu",
+        "name": "Classic Poured Tiramisu",
+        "category": "Dessert",
+        "price": 38000,
+        "description": "Homemade lady finger, mascarpone cream, signature pouring sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "biscoff-poured-tiramisu",
+        "name": "Biscoff Poured Tiramisu",
+        "category": "Dessert",
+        "price": 43000,
+        "description": "Homemade lady finger, mascarpone cream, Lotus paste, Lotus biscuit, signature pouring sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "creme-brulee-cheese-cake",
+        "name": "Creme Brulee Cheese Cake",
+        "category": "Dessert",
+        "price": 43000,
+        "description": "Crust pie, cheese cake topped with creme brulee.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "oreo-bread-pudding",
+        "name": "Oreo Bread Pudding",
+        "category": "Dessert",
+        "price": 45000,
+        "description": "Oreo bread pudding, vanilla cream anglaise, croissant brittle.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "brioche-french-toast",
+        "name": "Brioche French Toast",
+        "category": "Dessert",
+        "price": 45000,
+        "description": "Brioche toast, coffee poached pear, streusel, chocolate panna cotta, chocolate sauce, vanilla ice cream.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sausage-mayo-croissant",
+        "name": "Sausage Mayo Croissant",
+        "category": "Viennoiserie",
+        "price": 31000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "canele",
+        "name": "Canele",
+        "category": "Viennoiserie",
+        "price": 25000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "butter-croissant",
+        "name": "Butter Croissant",
+        "category": "Viennoiserie",
+        "price": 21000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "egg-tart-original",
+        "name": "Egg Tart Original",
+        "category": "Viennoiserie",
+        "price": 16000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-mango-egg-tart",
+        "name": "Strawberry Mango Egg Tart",
+        "category": "Viennoiserie",
+        "price": 18000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pain-au-choco",
+        "name": "Pain au Choco",
+        "category": "Viennoiserie",
+        "price": 24000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "classic-cinnamon-roll",
+        "name": "Classic Cinnamon Roll",
+        "category": "Viennoiserie",
+        "price": 24000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "milo-dirty-bun",
+        "name": "Milo Dirty Bun",
+        "category": "Viennoiserie",
+        "price": 28000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "almond-croissant",
+        "name": "Almond Croissant",
+        "category": "Viennoiserie",
+        "price": 31000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "creme-brulee-ice-cream-sandwich",
+        "name": "Creme Brulee Ice Cream Sandwich",
+        "category": "Viennoiserie",
+        "price": 32000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "blueberry-crumble-roll",
+        "name": "Blueberry Crumble Roll",
+        "category": "Viennoiserie",
+        "price": 28000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choco-lava",
+        "name": "Choco Lava",
+        "category": "Viennoiserie",
+        "price": 32000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "ham-cheese-croissant",
+        "name": "Ham & Cheese Croissant",
+        "category": "Viennoiserie",
+        "price": 31000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "peanut-butter-pain-au-choco",
+        "name": "Peanut Butter Pain au Choco",
+        "category": "Viennoiserie",
+        "price": 36000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cookies-and-cream-roll",
+        "name": "Cookies and Cream Roll",
+        "category": "Viennoiserie",
+        "price": 26000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "brown-butter-oat-cookies",
+        "name": "Brown Butter Oat Cookies",
+        "category": "Cookies & Bread",
+        "price": 30000,
+        "description": "Cookies.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "double-dark-chocolate-cookies",
+        "name": "Double Dark Chocolate Cookies",
+        "category": "Cookies & Bread",
+        "price": 33000,
+        "description": "Cookies.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "classic-salt-bread",
+        "name": "Classic Salt Bread",
+        "category": "Cookies & Bread",
+        "price": 14000,
+        "description": "Bread.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "coffee-boy-salt-bread",
+        "name": "Coffee Boy Salt Bread",
+        "category": "Cookies & Bread",
+        "price": 15000,
+        "description": "Bread.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "double-chocolate-salt-bread",
+        "name": "Double Chocolate Salt Bread",
+        "category": "Cookies & Bread",
+        "price": 21000,
+        "description": "Bread.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spicy-smoked-beef-salt-bread",
+        "name": "Spicy Smoked Beef Salt Bread",
+        "category": "Cookies & Bread",
+        "price": 25000,
+        "description": "Bread.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cranberry-cheese-soft-sourdough",
+        "name": "Cranberry Cheese Soft Sourdough",
+        "category": "Cookies & Bread",
+        "price": 23000,
+        "description": "Bread.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "beef-floss-soft-sourdough",
+        "name": "Beef Floss Soft Sourdough",
+        "category": "Cookies & Bread",
+        "price": 23000,
+        "description": "Bread.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chocolate-cheese-soft-sourdough",
+        "name": "Chocolate Cheese Soft Sourdough",
+        "category": "Cookies & Bread",
+        "price": 23000,
+        "description": "Bread.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-cheese-cake",
+        "name": "Strawberry Cheese Cake",
+        "category": "Cakes",
+        "price": 40000,
+        "description": "Per slice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "blueberry-crumble-cheesecake",
+        "name": "Blueberry Crumble Cheesecake",
+        "category": "Cakes",
+        "price": 45000,
+        "description": "Per slice.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "carrot-cake",
+        "name": "Carrot Cake",
+        "category": "Cakes",
+        "price": 40000,
+        "description": "Per slice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chocolate-funfetti-cake",
+        "name": "Chocolate Funfetti Cake",
+        "category": "Cakes",
+        "price": 45000,
+        "description": "Per slice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choco-redvelvet",
+        "name": "Choco Redvelvet",
+        "category": "Cakes",
+        "price": 40000,
+        "description": "Per slice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "malted-chocolate-crunch-cake",
+        "name": "Malted Chocolate Crunch Cake",
+        "category": "Cakes",
+        "price": 45000,
+        "description": "Per slice.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "espresso",
+        "name": "Espresso",
+        "category": "Coffee by Labore",
+        "price": 15000,
+        "description": "Double shot espresso.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "affogato",
+        "name": "Affogato",
+        "category": "Coffee by Labore",
+        "price": 37000,
+        "description": "Scoop of ice cream with a shot of espresso.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "americano",
+        "name": "Americano",
+        "category": "Coffee by Labore",
+        "price": 21000,
+        "description": "Double espresso, water.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "smooth-latte",
+        "name": "Smooth Latte",
+        "category": "Coffee by Labore",
+        "price": 25000,
+        "description": "Single espresso, fresh milk.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "cappuccino",
+        "name": "Cappuccino",
+        "category": "Coffee by Labore",
+        "price": 26000,
+        "description": "Single espresso, steamed milk, milk foam.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "dirty-latte",
+        "name": "Dirty Latte",
+        "category": "Coffee by Labore",
+        "price": 29000,
+        "description": "Double espresso, milk blend, layered.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "ice-white",
+        "name": "Ice White",
+        "category": "Coffee by Labore",
+        "price": 25000,
+        "description": "Double espresso, fresh milk.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "magic",
+        "name": "Magic",
+        "category": "Coffee by Labore",
+        "price": 26000,
+        "description": "Double ristretto, steamed milk.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "picollo",
+        "name": "Picollo",
+        "category": "Coffee by Labore",
+        "price": 25000,
+        "description": "Single espresso, steamed milk.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "dark-mocha-royale",
+        "name": "Dark Mocha Royale",
+        "category": "Coffee by Labore",
+        "price": 29000,
+        "description": "Single espresso, Belgian dark chocolate, milk blend.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "hot-filtered-coffee",
+        "name": "Hot Filtered Coffee",
+        "category": "Coffee by Labore",
+        "price": 31000,
+        "description": "12gr hot brewed coffee. Tanya barista untuk pilihan beans.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "iced-filtered-coffee",
+        "name": "Iced Filtered Coffee",
+        "category": "Coffee by Labore",
+        "price": 31000,
+        "description": "15gr ice brewed coffee. Tanya barista untuk pilihan beans.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "cold-brewed-coffee",
+        "name": "Cold Brewed Coffee",
+        "category": "Coffee by Labore",
+        "price": 31000,
+        "description": "12 hours cold brewed coffee.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "people-s-choice",
+        "name": "People's Choice",
+        "category": "Sweet Ice Coffee",
+        "price": 22000,
+        "description": "Single espresso, condensed milk, milk blend. Best seller di buku menu.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "buttercream-latte",
+        "name": "Buttercream Latte",
+        "category": "Sweet Ice Coffee",
+        "price": 30000,
+        "description": "Single espresso, hazelnut, milk blend, cream.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "baileys-cream-coffee",
+        "name": "Baileys Cream Coffee",
+        "category": "Sweet Ice Coffee",
+        "price": 30000,
+        "description": "Single espresso, Baileys, milk blend. Best seller di buku menu.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "golden-aren-drip",
+        "name": "Golden Aren Drip",
+        "category": "Sweet Ice Coffee",
+        "price": 25000,
+        "description": "Single espresso, brown sugar, milk blend.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "salted-cream-bliss",
+        "name": "Salted Cream Bliss",
+        "category": "Sweet Ice Coffee",
+        "price": 33000,
+        "description": "Single espresso, butterscotch, milk blend, cream.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "mango-blanco",
+        "name": "Mango Blanco",
+        "category": "Barista Signature",
+        "price": 25000,
+        "description": "Cold brewed coffee, mango, orange juice, cream.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "ristretto-blanco",
+        "name": "Ristretto Blanco",
+        "category": "Barista Signature",
+        "price": 29000,
+        "description": "Double ristretto, cashew, milk blend.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "cafe-bombe",
+        "name": "Cafe Bombe",
+        "category": "Barista Signature",
+        "price": 35000,
+        "description": "Double espresso, milk blend, cream, orange.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "coffee-butter-beer",
+        "name": "Coffee Butter Beer",
+        "category": "Barista Signature",
+        "price": 35000,
+        "description": "Single espresso, butterbeer, cold foam.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "americoco",
+        "name": "Americoco",
+        "category": "Barista Signature",
+        "price": 30000,
+        "description": "Single espresso, coconut soda, dry coconut.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "o-g-matcha",
+        "name": "O.G Matcha",
+        "category": "Classic Favourites",
+        "price": 30000,
+        "description": "Original premium matcha latte (pilihan matcha: Ojji / Aoi / Sora). Best seller di buku menu.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "coconut-cloud-matcha",
+        "name": "Coconut Cloud Matcha",
+        "category": "Classic Favourites",
+        "price": 35000,
+        "description": "Dry coconut, coconut water, matcha cream.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-matcha",
+        "name": "Strawberry Matcha",
+        "category": "Classic Favourites",
+        "price": 42000,
+        "description": "Strawberry jam, milk blend, matcha.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mango-peach-matcha",
+        "name": "Mango & Peach Matcha",
+        "category": "Classic Favourites",
+        "price": 39000,
+        "description": "Mango, peach, milk blend, matcha.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choco-royale",
+        "name": "Choco Royale",
+        "category": "Classic Favourites",
+        "price": 31000,
+        "description": "Premium chocolate, milk blend. Best seller di buku menu.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choco-banana",
+        "name": "Choco Banana",
+        "category": "Classic Favourites",
+        "price": 31000,
+        "description": "Premium chocolate, milk blend, banana, cream, corn flakes.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "coguma-latte",
+        "name": "Coguma Latte",
+        "category": "Classic Favourites",
+        "price": 31000,
+        "description": "Premium taro, milk blend, cream, Froot Loops.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "velvet-latte",
+        "name": "Velvet Latte",
+        "category": "Classic Favourites",
+        "price": 31000,
+        "description": "Premium red velvet, milk blend.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "babychino-freshmilk",
+        "name": "Babychino Freshmilk",
+        "category": "Classic Favourites",
+        "price": 25000,
+        "description": "Steamed fresh milk and milk foam.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "babychino-oatmilk",
+        "name": "Babychino Oatmilk",
+        "category": "Classic Favourites",
+        "price": 25000,
+        "description": "Steamed oat milk and milk foam.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sugus",
+        "name": "Sugus",
+        "category": "Mocktails",
+        "price": 42000,
+        "description": "Cotton candy, strawberry, cranberry.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "yupi",
+        "name": "Yupi",
+        "category": "Mocktails",
+        "price": 42000,
+        "description": "Cranberry, mango, vitamin C.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "white-summer",
+        "name": "White Summer",
+        "category": "Mocktails",
+        "price": 35000,
+        "description": "Lychee pulp, yoghurt, milk blend, blended.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "classic-mojito",
+        "name": "Classic Mojito",
+        "category": "Mocktails",
+        "price": 35000,
+        "description": "Sugar, lime, lemon, soda.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lychee-mojito",
+        "name": "Lychee Mojito",
+        "category": "Mocktails",
+        "price": 35000,
+        "description": "Lychee, lime, lemon, soda.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bubble-gum",
+        "name": "Bubble Gum",
+        "category": "Mocktails",
+        "price": 42000,
+        "description": "Bubblegum, strawberry, cream.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "port",
+        "name": "Port",
+        "category": "Mocktails",
+        "price": 35000,
+        "description": "Kombucha, blueberry, grenadine, bitter.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "champagne",
+        "name": "Champagne",
+        "category": "Mocktails",
+        "price": 35000,
+        "description": "Kombucha, pineapple, vanilla, peach.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "hulk-green",
+        "name": "Hulk Green",
+        "category": "Fresh Juice",
+        "price": 45000,
+        "description": "Pokcoy, pineapple, apple, lemon.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "watermelon-juice",
+        "name": "Watermelon Juice",
+        "category": "Fresh Juice",
+        "price": 35000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "apple-juice",
+        "name": "Apple Juice",
+        "category": "Fresh Juice",
+        "price": 35000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "melon-juice",
+        "name": "Melon Juice",
+        "category": "Fresh Juice",
+        "price": 35000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "orange-juice",
+        "name": "Orange Juice",
+        "category": "Fresh Juice",
+        "price": 35000,
+        "description": ".",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "english-breakfast",
+        "name": "English Breakfast",
+        "category": "Tea & Others",
+        "price": 35000,
+        "description": "Leaf tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jasmine-tea",
+        "name": "Jasmine Tea",
+        "category": "Tea & Others",
+        "price": 35000,
+        "description": "Leaf tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chamomile-tea",
+        "name": "Chamomile Tea",
+        "category": "Tea & Others",
+        "price": 35000,
+        "description": "Leaf tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "earl-grey",
+        "name": "Earl Grey",
+        "category": "Tea & Others",
+        "price": 35000,
+        "description": "Leaf tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "butterfly-tea",
+        "name": "Butterfly Tea",
+        "category": "Tea & Others",
+        "price": 35000,
+        "description": "Leaf tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "java-black-tea",
+        "name": "Java Black Tea",
+        "category": "Tea & Others",
+        "price": 23000,
+        "description": "House blend tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lychee-tea",
+        "name": "Lychee Tea",
+        "category": "Tea & Others",
+        "price": 29000,
+        "description": "House blend tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemon-tea",
+        "name": "Lemon Tea",
+        "category": "Tea & Others",
+        "price": 29000,
+        "description": "House blend tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "peach-tea",
+        "name": "Peach Tea",
+        "category": "Tea & Others",
+        "price": 29000,
+        "description": "House blend tea.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cleo-still-water",
+        "name": "Cleo Still Water",
+        "category": "Tea & Others",
+        "price": 25000,
+        "description": "Mineral water.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "infused-water",
+        "name": "Infused Water",
+        "category": "Tea & Others",
+        "price": 50000,
+        "description": "Satu teko infused water.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "coca-cola",
+        "name": "Coca-Cola",
+        "category": "Tea & Others",
+        "price": 25000,
+        "description": "Soft drink.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sprite",
+        "name": "Sprite",
+        "category": "Tea & Others",
+        "price": 25000,
+        "description": "Soft drink.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tonic-water",
+        "name": "Tonic Water",
+        "category": "Tea & Others",
+        "price": 25000,
+        "description": "Soft drink.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fanta",
+        "name": "Fanta",
+        "category": "Tea & Others",
+        "price": 25000,
+        "description": "Soft drink.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bintang-pilsener",
+        "name": "Bintang Pilsener",
+        "category": "Tea & Others",
+        "price": 46000,
+        "description": "Beer. Small 330ml 46, large 620ml 61.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bintang-radler-lemon",
+        "name": "Bintang Radler Lemon",
+        "category": "Tea & Others",
+        "price": 46000,
+        "description": "Beer. Small 330ml.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bali-hai-draft-beer",
+        "name": "Bali Hai Draft Beer",
+        "category": "Tea & Others",
+        "price": 37000,
+        "description": "Beer. Small 220ml 37, large 620ml 65.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      }
+    ]
+  },
+  "flavorFinder": {
+    "title": "Bingung pesan apa?",
+    "subtitle": "Jawab tiga pertanyaan singkat, kami pilihkan menu Labore yang paling pas dengan seleramu."
+  },
+  "reservation": {
+    "title": "Reservasi Meja",
+    "subtitle": "Isi detail kunjungan, pesan otomatis tersusun dan siap dikirim ke WhatsApp Oura.",
+    "areas": [
+      "Indoor Lantai 1",
+      "Mezzanine Lantai 2",
+      "Private Dining",
+      "Meeting Room"
+    ],
+    "timeSlots": [
+      "08:00",
+      "11:00",
+      "13:00",
+      "16:00",
+      "18:00",
+      "19:30",
+      "21:00"
+    ],
+    "maxGuests": 30
+  },
+  "eventCalculator": {
+    "title": "Rancang Acara",
+    "subtitle": "Pilih jenis acara, jumlah tamu, dan tambahan. Harga paket di bawah adalah simulasi demo, bukan harga resmi Oura, kecuali yang ditandai harga menu.",
+    "packages": [
+      {
+        "id": "meeting-room",
+        "name": "Meeting Room",
+        "pricePerPerson": 95000,
+        "minGuests": 6,
+        "includes": "Ruang meeting 3 jam + 1 minuman + 1 makanan per orang (simulasi)"
+      },
+      {
+        "id": "romantic-dinner",
+        "name": "Romantic Dinner",
+        "pricePerPerson": 375000,
+        "minGuests": 2,
+        "includes": "Meja dekor mawar dan lilin + 3 course per orang (simulasi)"
+      },
+      {
+        "id": "high-tea",
+        "name": "High Tea",
+        "pricePerPerson": 75000,
+        "minGuests": 2,
+        "includes": "Afternoon Break Rp150.000 per set (harga menu), dihitung 1 set untuk 2 orang (asumsi demo)"
+      },
+      {
+        "id": "private-event",
+        "name": "Private Dining & Event",
+        "pricePerPerson": 185000,
+        "minGuests": 15,
+        "includes": "Ruang private dining + set menu + 1 minuman per orang (simulasi)"
+      }
+    ],
+    "addons": [
+      {
+        "id": "custom-cake",
+        "name": "Custom Cake (mulai, simulasi)",
+        "flatPrice": 350000
+      },
+      {
+        "id": "flower-setup",
+        "name": "Dekor Bunga & Lilin Meja",
+        "flatPrice": 250000
+      },
+      {
+        "id": "projector",
+        "name": "Proyektor & Sound Portable",
+        "flatPrice": 250000
+      }
+    ]
+  },
+  "feedbackFunnel": {
+    "title": "Gimana makan malammu di Oura?",
+    "subtitle": "Contoh alur QR di meja. Bintang 4-5 diarahkan ke ulasan Google Maps. Bintang 1-3 bisa cerita langsung di sini, terkirim anonim ke owner.",
+    "threshold": 4,
+    "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=OURA+Coffee+%26+Dining+Malang"
+  },
+  "agency": {
+    "enabled": true,
+    "name": "hanvisuals",
+    "label": "Konsep Demo oleh hanvisuals",
+    "ctaText": "Tanya Versi Live",
+    "whatsapp": "6281334535073",
+    "instagram": "https://www.instagram.com/hanvisuals._",
+    "website": "https://hanvisuals-co.github.io"
+  }
+}
