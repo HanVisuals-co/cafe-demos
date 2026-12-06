@@ -33,5 +33,12 @@
     "city": "Malang",
     "themeSummary": "Rumah Kaca di Kebun · Fraunces + Figtree",
     "path": "./demos/padaswatu-eatery/"
+  },
+  {
+    "slug": "luke-artisan-bakery",
+    "name": "Luke Artisan Bakery",
+    "city": "Malang",
+    "themeSummary": "Linen & Terakota (pre-order) · IM Fell English + Karla",
+    "path": "./demos/luke-artisan-bakery/"
   }
 ]

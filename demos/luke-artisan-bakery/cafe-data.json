@@ -1,0 +1,1457 @@
+{
+  "meta": {
+    "slug": "luke-artisan-bakery",
+    "name": "Luke Artisan Bakery",
+    "badgeNote": "Konsep Demo",
+    "city": "Malang",
+    "neighborhood": "Oro-oro Dowo, Malang",
+    "address": "Jl. Pahlawan Trip No. 11, Oro-oro Dowo, Klojen, Kota Malang",
+    "hours": "Bakery 07.00 - 22.00 · Eatery 07.00 - 20.00 · WA 08.00 - 18.00",
+    "mapsUrl": "https://maps.app.goo.gl/y6nb2o8sLhYK3hBy5",
+    "instagramHandle": "@lukeartisanbakery",
+    "instagramUrl": "https://www.instagram.com/lukeartisanbakery/",
+    "whatsappNumber": "62895403825017",
+    "wordmark": "LUKE",
+    "wordmarkSub": "ARTISAN BAKERY"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#EAE7E1",
+      "surface": "#E0D9CD",
+      "surfaceAlt": "#D7CFC3",
+      "text": "#2B1D16",
+      "muted": "#5F5044",
+      "accent": "#88361D",
+      "accentHover": "#6F2A16",
+      "accentText": "#FFFFFF",
+      "border": "#D3CABC",
+      "borderStrong": "#9A8C7C",
+      "darkBg": "#2B1D16",
+      "darkSurface": "#382821",
+      "darkText": "#EAE7E1",
+      "darkMuted": "#C9BBAA",
+      "darkAccent": "#F0A58C",
+      "darkAccentHover": "#F5B9A5",
+      "darkAccentText": "#2B1D16",
+      "darkBorder": "#46342A",
+      "darkBorderStrong": "#9A8C7C"
+    },
+    "fonts": {
+      "display": "IM Fell English",
+      "body": "Karla",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Karla:wght@400;500;600;700&display=swap"
+    },
+    "radius": {
+      "card": "6px",
+      "button": "999px",
+      "input": "6px"
+    }
+  },
+  "media": {
+    "logoImage": "",
+    "heroImage": "./assets/hero-tiramisu.jpg",
+    "heroAlt": "Whole tiramisu Luke dengan pita di atas taplak merah",
+    "ambienceImage": "",
+    "ambienceAlt": ""
+  },
+  "hero": {
+    "headline": "Pre-order hampers Natal, tanpa bolak-balik DM.",
+    "subheadline": "Bakery dan eatery klasik di Oro-oro Dowo. Pilih roti, whole cake, atau Christmas Hampers, lalu kirim seluruh pesanan ke WhatsApp Luke dalam satu pesan.",
+    "highlights": [
+      "Croissant mulai Rp22.000",
+      "Whole cake dan hampers pre-order H-1",
+      "Pesanan tersusun otomatis ke WhatsApp"
+    ],
+    "headlineParts": [
+      {
+        "t": "Pre-order "
+      },
+      {
+        "t": "hampers Natal",
+        "b": true
+      },
+      {
+        "t": ", tanpa bolak-balik DM."
+      }
+    ]
+  },
+  "features": {
+    "interactiveMenu": true,
+    "flavorFinder": false,
+    "tableReservation": false,
+    "eventCalculator": false,
+    "feedbackFunnel": true
+  },
+  "motion": {
+    "enabled": true,
+    "motif": "none"
+  },
+  "menu": {
+    "title": "Katalog & Pre-order",
+    "subtitle": "Nama dan harga dari Pastry Menu 2.0 dan Katalog Hampers Natal 2026 di Google Drive resmi Luke. Harga belum termasuk PB1 10%. Produk yang tidak dipajang dipesan H-1, sourdough H-2.",
+    "signatureTitle": "Paling Sering Dibawa Pulang",
+    "signatureSubtitle": "Tiramisu yang jadi andalan feed mereka, saltbread hangat, dan kaleng Guild Treats untuk hampers.",
+    "categories": [
+      "Christmas Hampers",
+      "Whole Cake",
+      "Dessert",
+      "Viennoiserie",
+      "Tarte & Choux",
+      "Cake Slice",
+      "Bread",
+      "Focaccia"
+    ],
+    "items": [
+      {
+        "id": "1-whole-roasted-chicken",
+        "name": "1 Whole Roasted Chicken",
+        "category": "Christmas Hampers",
+        "price": 525000,
+        "description": "Ayam panggang utuh dengan tomat, kyuri, roasted potato, berries sauce, giblet sauce, dan blackpepper sauce.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1,
+        "cutoff14": true
+      },
+      {
+        "id": "bundling-roast-layers",
+        "name": "Bundling Roast + Layers",
+        "category": "Christmas Hampers",
+        "price": 650000,
+        "description": "1 Roasted Chicken + 1 varian Layers of The Realm.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1,
+        "cutoff14": true
+      },
+      {
+        "id": "layers-of-the-realm-1-varian",
+        "name": "Layers of The Realm (1 Varian)",
+        "category": "Christmas Hampers",
+        "price": 155000,
+        "description": "Tiramisu, Matchamisu, Raspberrymisu, atau Lemonmisu. Tulis varian di catatan.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "layers-of-the-realm-2-varian",
+        "name": "Layers of The Realm (2 Varian)",
+        "category": "Christmas Hampers",
+        "price": 300000,
+        "description": "Dua varian layered dessert. Tulis varian di catatan.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "guild-treats",
+        "name": "Guild Treats",
+        "category": "Christmas Hampers",
+        "price": 225000,
+        "description": "Kaleng cookies: Palm Sugar Cheese, Brookies, Breton, Cheese Cracker, Linzer.",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1,
+        "image": "./assets/guild-treats.jpg"
+      },
+      {
+        "id": "guild-treats-mini-cheese-cracker",
+        "name": "Guild Treats Mini Cheese Cracker",
+        "category": "Christmas Hampers",
+        "price": 49000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "guild-treats-mini-brookies",
+        "name": "Guild Treats Mini Brookies",
+        "category": "Christmas Hampers",
+        "price": 59000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "guild-treats-mini-palm-cheese-sugar",
+        "name": "Guild Treats Mini Palm Cheese Sugar",
+        "category": "Christmas Hampers",
+        "price": 59000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "guild-treats-mini-bundling-3-varian",
+        "name": "Guild Treats Mini Bundling 3 Varian",
+        "category": "Christmas Hampers",
+        "price": 155000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "whole-tiramisu-d20",
+        "name": "Whole Tiramisu D20",
+        "category": "Whole Cake",
+        "price": 500000,
+        "description": "Diameter 20 cm.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "whole-cake-misu-d14",
+        "name": "Whole Cake Misu D14",
+        "category": "Whole Cake",
+        "price": 350000,
+        "description": "Tiramisu, Matchamisu, Lemonmisu, atau Raspberrymisu. Diameter 14 cm.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "tiramisu-21x21",
+        "name": "Tiramisu 21x21",
+        "category": "Whole Cake",
+        "price": 432000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "matchamisu-21x21",
+        "name": "Matchamisu 21x21",
+        "category": "Whole Cake",
+        "price": 450000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "lemonmisu-21x21",
+        "name": "Lemonmisu 21x21",
+        "category": "Whole Cake",
+        "price": 495000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "carrot-cake-22-cm",
+        "name": "Carrot Cake 22 cm",
+        "category": "Whole Cake",
+        "price": 490000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "cashew-gianduja-22-cm",
+        "name": "Cashew Gianduja 22 cm",
+        "category": "Whole Cake",
+        "price": 580000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "cashew-gianduja-14-cm",
+        "name": "Cashew Gianduja 14 cm",
+        "category": "Whole Cake",
+        "price": 340000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "peach-earl-grey-22-cm",
+        "name": "Peach Earl Grey 22 cm",
+        "category": "Whole Cake",
+        "price": 540000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "red-velvet-whole",
+        "name": "Red Velvet Whole",
+        "category": "Whole Cake",
+        "price": 660000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "strawberry-cake-whole",
+        "name": "Strawberry Cake Whole",
+        "category": "Whole Cake",
+        "price": 400000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "blueberry-cake-22-cm",
+        "name": "Blueberry Cake 22 cm",
+        "category": "Whole Cake",
+        "price": 400000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "san-sebastian-cheesecake-18-cm",
+        "name": "San Sebastian Cheesecake 18 cm",
+        "category": "Whole Cake",
+        "price": 400000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "strawberry-cheesecake-18-cm",
+        "name": "Strawberry Cheesecake 18 cm",
+        "category": "Whole Cake",
+        "price": 360000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "matcha-cheesecake-whole",
+        "name": "Matcha Cheesecake Whole",
+        "category": "Whole Cake",
+        "price": 384000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "brownies-cheesecake-whole",
+        "name": "Brownies Cheesecake Whole",
+        "category": "Whole Cake",
+        "price": 336000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "tiramisu-cheesecake-whole",
+        "name": "Tiramisu Cheesecake Whole",
+        "category": "Whole Cake",
+        "price": 384000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "fudge-brownies-whole",
+        "name": "Fudge Brownies Whole",
+        "category": "Whole Cake",
+        "price": 261000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "tiramisu-tower",
+        "name": "Tiramisu Tower",
+        "category": "Whole Cake",
+        "price": 1500000,
+        "description": "Menara gelas tiramisu untuk acara.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "dubai-chewy-celebration-package",
+        "name": "Dubai Chewy Celebration Package",
+        "category": "Whole Cake",
+        "price": 545000,
+        "description": "15 pcs Dubai Chewy Cookies, termasuk lilin, topper, dan kartu ucapan.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 1
+      },
+      {
+        "id": "tiramisu",
+        "name": "Tiramisu",
+        "category": "Dessert",
+        "price": 48000,
+        "description": "",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/tiramisu-slice.jpg"
+      },
+      {
+        "id": "matchamisu",
+        "name": "Matchamisu",
+        "category": "Dessert",
+        "price": 50000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemonmisu",
+        "name": "Lemonmisu",
+        "category": "Dessert",
+        "price": 55000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "raspberrymisu",
+        "name": "Raspberrymisu",
+        "category": "Dessert",
+        "price": 48000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "croissant",
+        "name": "Croissant",
+        "category": "Viennoiserie",
+        "price": 22000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pain-au-chocolat",
+        "name": "Pain Au Chocolat",
+        "category": "Viennoiserie",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pain-au-beef",
+        "name": "Pain Au Beef",
+        "category": "Viennoiserie",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pain-suisse",
+        "name": "Pain Suisse",
+        "category": "Viennoiserie",
+        "price": 36000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "banana-pain-suisse",
+        "name": "Banana Pain Suisse",
+        "category": "Viennoiserie",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "almond-croissant",
+        "name": "Almond Croissant",
+        "category": "Viennoiserie",
+        "price": 48000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cheese-croissant",
+        "name": "Cheese Croissant",
+        "category": "Viennoiserie",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pistachio-croissant",
+        "name": "Pistachio Croissant",
+        "category": "Viennoiserie",
+        "price": 48000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "crookies",
+        "name": "Crookies",
+        "category": "Viennoiserie",
+        "price": 40000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "kouign-amann",
+        "name": "Kouign Amann",
+        "category": "Viennoiserie",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pain-au-choco-hazelnut",
+        "name": "Pain Au Choco Hazelnut",
+        "category": "Viennoiserie",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cinnamon-roll",
+        "name": "Cinnamon Roll",
+        "category": "Viennoiserie",
+        "price": 40000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "beef-pastrami-n-cheese",
+        "name": "Beef Pastrami n Cheese",
+        "category": "Viennoiserie",
+        "price": 45000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "dubai-choco-croissant",
+        "name": "Dubai Choco Croissant",
+        "category": "Viennoiserie",
+        "price": 58000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-cheese-cruffin",
+        "name": "Strawberry Cheese Cruffin",
+        "category": "Viennoiserie",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemon-cruffin",
+        "name": "Lemon Cruffin",
+        "category": "Viennoiserie",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "mango-cruffin",
+        "name": "Mango Cruffin",
+        "category": "Viennoiserie",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choco-cromboloni",
+        "name": "Choco Cromboloni",
+        "category": "Viennoiserie",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pistachioberry-cromboloni",
+        "name": "Pistachioberry Cromboloni",
+        "category": "Viennoiserie",
+        "price": 45000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cookies-n-cream-cromboloni",
+        "name": "Cookies 'n Cream Cromboloni",
+        "category": "Viennoiserie",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-danish",
+        "name": "Strawberry Danish",
+        "category": "Viennoiserie",
+        "price": 44000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "smoked-beef-chimicurri",
+        "name": "Smoked Beef Chimicurri",
+        "category": "Viennoiserie",
+        "price": 45000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cheese-torsade",
+        "name": "Cheese Torsade",
+        "category": "Viennoiserie",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "canel",
+        "name": "Canelé",
+        "category": "Viennoiserie",
+        "price": 22000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "chocolate-tarte",
+        "name": "Chocolate Tarte",
+        "category": "Tarte & Choux",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemon-meringue",
+        "name": "Lemon Meringue",
+        "category": "Tarte & Choux",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-tarte",
+        "name": "Strawberry Tarte",
+        "category": "Tarte & Choux",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "quiche-lorraine",
+        "name": "Quiche Lorraine",
+        "category": "Tarte & Choux",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "quiche-smoked-salmon",
+        "name": "Quiche Smoked Salmon",
+        "category": "Tarte & Choux",
+        "price": 36000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "quiche-black-truffle",
+        "name": "Quiche Black Truffle",
+        "category": "Tarte & Choux",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choux-au-craquelin-vanila",
+        "name": "Choux Au Craquelin Vanila",
+        "category": "Tarte & Choux",
+        "price": 18000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choux-au-craquelin-lemon",
+        "name": "Choux Au Craquelin Lemon",
+        "category": "Tarte & Choux",
+        "price": 18000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choux-au-craquelin-choco",
+        "name": "Choux Au Craquelin Choco",
+        "category": "Tarte & Choux",
+        "price": 18000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choux-au-craquelin-matcha",
+        "name": "Choux Au Craquelin Matcha",
+        "category": "Tarte & Choux",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "carrot-cake",
+        "name": "Carrot Cake",
+        "category": "Cake Slice",
+        "price": 49000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "peach-earl-grey",
+        "name": "Peach Earl Grey",
+        "category": "Cake Slice",
+        "price": 54000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cashew-gianduja",
+        "name": "Cashew Gianduja",
+        "category": "Cake Slice",
+        "price": 58000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "red-velvet",
+        "name": "Red Velvet",
+        "category": "Cake Slice",
+        "price": 66000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "san-sebastian-cheesecake",
+        "name": "San Sebastian Cheesecake",
+        "category": "Cake Slice",
+        "price": 50000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-cheesecake",
+        "name": "Strawberry Cheesecake",
+        "category": "Cake Slice",
+        "price": 45000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "matcha-cheesecake",
+        "name": "Matcha Cheesecake",
+        "category": "Cake Slice",
+        "price": 48000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "brownies-cheesecake",
+        "name": "Brownies Cheesecake",
+        "category": "Cake Slice",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tiramisu-cheesecake",
+        "name": "Tiramisu Cheesecake",
+        "category": "Cake Slice",
+        "price": 48000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fudge-brownies",
+        "name": "Fudge Brownies",
+        "category": "Cake Slice",
+        "price": 29000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "dubai-choco-brownie",
+        "name": "Dubai Choco Brownie",
+        "category": "Cake Slice",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sourdough",
+        "name": "Sourdough",
+        "category": "Bread",
+        "price": 52000,
+        "description": "Pesan minimal 2 hari sebelumnya.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "leadDays": 2
+      },
+      {
+        "id": "banana-bread",
+        "name": "Banana Bread",
+        "category": "Bread",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "saltbread",
+        "name": "Saltbread",
+        "category": "Bread",
+        "price": 18000,
+        "description": "",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/salt-bread.jpg"
+      },
+      {
+        "id": "bolu-pisang-keju",
+        "name": "Bolu Pisang Keju",
+        "category": "Bread",
+        "price": 31000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cheese-bread",
+        "name": "Cheese Bread",
+        "category": "Bread",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "dirty-choco-bun",
+        "name": "Dirty Choco Bun",
+        "category": "Bread",
+        "price": 22000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "whole-focaccia",
+        "name": "Whole Focaccia",
+        "category": "Bread",
+        "price": 50000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cranberry-cheese-sourdough",
+        "name": "Cranberry Cheese Sourdough",
+        "category": "Bread",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-smoked-salmon",
+        "name": "Focaccia Smoked Salmon",
+        "category": "Focaccia",
+        "price": 67000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-creamy-menjes",
+        "name": "Focaccia Creamy Menjes",
+        "category": "Focaccia",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-beef-pastrami",
+        "name": "Focaccia Beef Pastrami",
+        "category": "Focaccia",
+        "price": 58000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-vegetables-and-avocado-with-pesto",
+        "name": "Focaccia Vegetables and Avocado with Pesto",
+        "category": "Focaccia",
+        "price": 55000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-creamy-ayam-sambal-berambang-asam",
+        "name": "Focaccia Creamy Ayam Sambal Berambang Asam",
+        "category": "Focaccia",
+        "price": 48000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-egg-arrabbiata",
+        "name": "Focaccia Egg Arrabbiata",
+        "category": "Focaccia",
+        "price": 52000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-banana-peanut-butter",
+        "name": "Focaccia Banana Peanut Butter",
+        "category": "Focaccia",
+        "price": 46000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-blueberry-cream-cheese",
+        "name": "Focaccia Blueberry Cream Cheese",
+        "category": "Focaccia",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "focaccia-choco-berry",
+        "name": "Focaccia Choco Berry",
+        "category": "Focaccia",
+        "price": 42000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      }
+    ]
+  },
+  "flavorFinder": {
+    "title": "Bingung pesan apa?",
+    "subtitle": "Jawab tiga pertanyaan singkat, kami pilihkan menu Luke yang paling pas."
+  },
+  "reservation": {
+    "title": "Reservasi Meja",
+    "subtitle": "Isi detail kunjungan, pesan otomatis tersusun dan siap dikirim ke WhatsApp Luke.",
+    "areas": [
+      "Indoor"
+    ],
+    "timeSlots": [
+      "09:00",
+      "12:00",
+      "15:00",
+      "18:00",
+      "20:00"
+    ],
+    "maxGuests": 30
+  },
+  "eventCalculator": {
+    "title": "Estimasi Wedding & Acara",
+    "subtitle": "Tidak dipakai di demo ini.",
+    "packages": [
+      {
+        "id": "buffet-175",
+        "name": "Buffet 175K",
+        "pricePerPerson": 175000,
+        "minGuests": 50,
+        "includes": "Nasi, mie, sayur, ayam, es buah, air mineral"
+      },
+      {
+        "id": "buffet-200",
+        "name": "Buffet 200K",
+        "pricePerPerson": 200000,
+        "minGuests": 50,
+        "includes": "2 olahan nasi, mie, sayur, ayam, sambal, kerupuk, es buah"
+      },
+      {
+        "id": "buffet-230",
+        "name": "Buffet 230K",
+        "pricePerPerson": 230000,
+        "minGuests": 50,
+        "includes": "+ olahan daging atau seafood, es degan, buah potong"
+      },
+      {
+        "id": "buffet-270",
+        "name": "Buffet 270K",
+        "pricePerPerson": 270000,
+        "minGuests": 50,
+        "includes": "Daging + seafood, 2 sambal, gorengan, es degan, buah potong"
+      }
+    ],
+    "addons": [
+      {
+        "id": "sound-mic",
+        "name": "Sound + 2 Mic (4 jam)",
+        "flatPrice": 500000
+      },
+      {
+        "id": "projector",
+        "name": "Proyektor + Layar (5 jam)",
+        "flatPrice": 350000
+      }
+    ]
+  },
+  "feedbackFunnel": {
+    "title": "Gimana roti dan kuemu hari ini?",
+    "subtitle": "Contoh alur QR di kasir. Bintang 4-5 diarahkan ke ulasan Google Maps. Bintang 1-3 bisa cerita langsung di sini, terkirim anonim ke owner.",
+    "threshold": 4,
+    "googleMapsReviewUrl": "https://maps.app.goo.gl/y6nb2o8sLhYK3hBy5"
+  },
+  "agency": {
+    "enabled": true,
+    "name": "hanvisuals",
+    "label": "Konsep Demo oleh hanvisuals",
+    "ctaText": "Tanya Versi Live",
+    "whatsapp": "6281334535073",
+    "instagram": "https://www.instagram.com/hanvisuals._",
+    "website": "https://hanvisuals-co.github.io"
+  }
+}
