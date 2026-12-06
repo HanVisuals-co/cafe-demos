@@ -26,5 +26,12 @@
     "city": "Malang",
     "themeSummary": "Toko Merah Retro · Poppins + DM Sans",
     "path": "./demos/djavu-coffee/"
+  },
+  {
+    "slug": "padaswatu-eatery",
+    "name": "Padaswatu Eatery & Coffee",
+    "city": "Malang",
+    "themeSummary": "Rumah Kaca di Kebun · Fraunces + Figtree",
+    "path": "./demos/padaswatu-eatery/"
   }
 ]

@@ -1,0 +1,1496 @@
+{
+  "meta": {
+    "slug": "padaswatu-eatery",
+    "name": "Padaswatu Eatery & Coffee",
+    "badgeNote": "Konsep Demo",
+    "city": "Malang",
+    "neighborhood": "Merjosari, Malang",
+    "address": "Jl. Joyosuko Agung 1B, Merjosari, Lowokwaru, Kota Malang",
+    "hours": "Setiap hari 09.00 - 21.00 (last order 20.30)",
+    "mapsUrl": "https://maps.google.com/?q=Padaswatu%20Eatery%20%26%20Coffee,%20Jl.%20Joyosuko%20Agung%201B,%20Merjosari,%20Malang",
+    "instagramHandle": "@padaswatu.mlg",
+    "instagramUrl": "https://www.instagram.com/padaswatu.mlg/",
+    "whatsappNumber": "6285126351447",
+    "wordmark": "PADASWATU",
+    "wordmarkSub": "EATERY & COFFEE"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#EEEDE5",
+      "surface": "#E4E6DB",
+      "surfaceAlt": "#D8DCCB",
+      "text": "#1C261D",
+      "muted": "#55604F",
+      "accent": "#4F6B3A",
+      "accentHover": "#3E5530",
+      "accentText": "#FFFFFF",
+      "border": "#D4D6C8",
+      "borderStrong": "#8E937F",
+      "darkBg": "#1C261D",
+      "darkSurface": "#26322A",
+      "darkText": "#EEEDE5",
+      "darkMuted": "#B9BFAE",
+      "darkAccent": "#B9CB8F",
+      "darkAccentHover": "#CAD9A5",
+      "darkAccentText": "#1C261D",
+      "darkBorder": "#344036",
+      "darkBorderStrong": "#8E937F"
+    },
+    "fonts": {
+      "display": "Fraunces",
+      "body": "Figtree",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@400;500;600&display=swap"
+    },
+    "radius": {
+      "card": "6px",
+      "button": "999px",
+      "input": "6px"
+    }
+  },
+  "media": {
+    "logoImage": "",
+    "heroImage": "./assets/hero-glasshouse.jpg",
+    "heroAlt": "Rumah kaca Padaswatu dengan sofa dan pemandangan sawah",
+    "ambienceImage": "./assets/ambience-night.jpg",
+    "ambienceAlt": "Pendopo Padaswatu di malam hari dengan lampu gantung di antara pohon kelapa"
+  },
+  "hero": {
+    "headline": "Temukan tenang di tengah kebun.",
+    "subheadline": "Eatery dan kopi di Merjosari, lima menit dari UB. Rumah kaca menghadap sawah, pendopo bambu, dan masakan Nusantara untuk makan siang sampai sore.",
+    "highlights": [
+      "Kopi mulai Rp15.000",
+      "Masakan Nusantara, pasta, dan jamu",
+      "Reservasi langsung ke WhatsApp"
+    ],
+    "headlineParts": [
+      {
+        "t": "Temukan "
+      },
+      {
+        "t": "tenang",
+        "b": true
+      },
+      {
+        "t": " di tengah kebun."
+      }
+    ]
+  },
+  "features": {
+    "interactiveMenu": true,
+    "flavorFinder": true,
+    "tableReservation": true,
+    "eventCalculator": true,
+    "feedbackFunnel": true
+  },
+  "motion": {
+    "enabled": true,
+    "motif": "none"
+  },
+  "menu": {
+    "title": "Daftar Menu",
+    "subtitle": "Nama dan harga dari Menu Padaswatu dan Matcha Series di Google Drive resmi mereka. Dua harga = dua pilihan di menu. Harga bisa berubah, cek kembali di tempat.",
+    "signatureTitle": "Favorit dari Dapur Padaswatu",
+    "signatureSubtitle": "Masakan Nusantara yang paling sering tampil di feed mereka, disajikan di atas daun pisang.",
+    "categories": [
+      "Coffee",
+      "Non Coffee",
+      "Matcha Series",
+      "Tea",
+      "Tropical Mix Juice",
+      "Original Juice",
+      "Mocktail",
+      "Traditional",
+      "Food",
+      "Snack",
+      "Menu WFC",
+      "Additional"
+    ],
+    "items": [
+      {
+        "id": "kopi-padmasari",
+        "name": "Kopi Padmasari",
+        "category": "Coffee",
+        "price": 27000,
+        "description": "Nougat, crumble, fresh milk, espresso. Harga menu 27K / 29K.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopi-norkomalawati",
+        "name": "Es Kopi Norkomalawati",
+        "category": "Coffee",
+        "price": 29000,
+        "description": "Espresso, pandan, fresh milk.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopi-komalasari",
+        "name": "Es Kopi Komalasari",
+        "category": "Coffee",
+        "price": 29000,
+        "description": "Cendol, brown sugar, pandan, fresh milk.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopsu-padaswatu",
+        "name": "Es Kopsu Padaswatu",
+        "category": "Coffee",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopi-susu-butterscooth",
+        "name": "Es Kopi Susu Butterscooth",
+        "category": "Coffee",
+        "price": 27000,
+        "description": "Harga menu 27K / 29K.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "moccacino",
+        "name": "Moccacino",
+        "category": "Coffee",
+        "price": 32000,
+        "description": "Harga menu 32K / 33K.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "americano",
+        "name": "Americano",
+        "category": "Coffee",
+        "price": 20000,
+        "description": "Harga menu 20K / 22K.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "padaswatu-latte",
+        "name": "Padaswatu Latte",
+        "category": "Coffee",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "cappucino",
+        "name": "Cappucino",
+        "category": "Coffee",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "caramel-macchiato",
+        "name": "Caramel Macchiato",
+        "category": "Coffee",
+        "price": 32000,
+        "description": "Harga menu 32K / 33K.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "kopi-tubruk",
+        "name": "Kopi Tubruk",
+        "category": "Coffee",
+        "price": 15000,
+        "description": "Harga menu 15K / 17K.",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "kopi-tubruk-susu",
+        "name": "Kopi Tubruk Susu",
+        "category": "Coffee",
+        "price": 17000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "chocolate-latte",
+        "name": "Chocolate Latte",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Harga menu 28K / 29K.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "taro-latte",
+        "name": "Taro Latte",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Harga menu 28K / 29K.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "red-velvet",
+        "name": "Red Velvet",
+        "category": "Non Coffee",
+        "price": 28000,
+        "description": "Harga menu 28K / 29K.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "es-cincau-susu",
+        "name": "Es Cincau Susu",
+        "category": "Non Coffee",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "usucha",
+        "name": "Usucha",
+        "category": "Matcha Series",
+        "price": 33000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "matcha-latte",
+        "name": "Matcha Latte",
+        "category": "Matcha Series",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "dirty-matcha",
+        "name": "Dirty Matcha",
+        "category": "Matcha Series",
+        "price": 39000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "pistachio-matcha",
+        "name": "Pistachio Matcha",
+        "category": "Matcha Series",
+        "price": 45000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "berry-matcha",
+        "name": "Berry Matcha",
+        "category": "Matcha Series",
+        "price": 45000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "coconut-matcha",
+        "name": "Coconut Matcha",
+        "category": "Matcha Series",
+        "price": 45000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "padaswatu-tea",
+        "name": "Padaswatu Tea",
+        "category": "Tea",
+        "price": 23000,
+        "description": "Jasmine tea, madu, mangga.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemongrass-tea",
+        "name": "Lemongrass Tea",
+        "category": "Tea",
+        "price": 21000,
+        "description": "Jasmine tea, madu, sereh. Harga menu 21K / 23K.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lychee-tea",
+        "name": "Lychee Tea",
+        "category": "Tea",
+        "price": 21000,
+        "description": "Harga menu 21K / 23K.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "strawberry-tea",
+        "name": "Strawberry Tea",
+        "category": "Tea",
+        "price": 21000,
+        "description": "Harga menu 21K / 23K.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jasmine-tea",
+        "name": "Jasmine Tea",
+        "category": "Tea",
+        "price": 20000,
+        "description": "Harga menu 20K / 22K.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "milk-tea",
+        "name": "Milk Tea",
+        "category": "Tea",
+        "price": 20000,
+        "description": "Harga menu 20K / 22K.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "thai-tea",
+        "name": "Thai Tea",
+        "category": "Tea",
+        "price": 28000,
+        "description": "Harga menu 28K / 29K.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemon-tea",
+        "name": "Lemon Tea",
+        "category": "Tea",
+        "price": 21000,
+        "description": "Harga menu 21K / 23K.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "amra",
+        "name": "Amra",
+        "category": "Tropical Mix Juice",
+        "price": 33000,
+        "description": "Mangga dan strawberry.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "palimanan",
+        "name": "Palimanan",
+        "category": "Tropical Mix Juice",
+        "price": 29000,
+        "description": "Jeruk, nangka, leci.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "carnelian",
+        "name": "Carnelian",
+        "category": "Tropical Mix Juice",
+        "price": 29000,
+        "description": "Jambu, wortel, strawberry.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "ratuwandang",
+        "name": "Ratuwandang",
+        "category": "Tropical Mix Juice",
+        "price": 29000,
+        "description": "Nanas, apel, timun.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "manika",
+        "name": "Manika",
+        "category": "Tropical Mix Juice",
+        "price": 33000,
+        "description": "Alpukat, fresh milk, pandan.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jus-alpukat",
+        "name": "Jus Alpukat",
+        "category": "Original Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jus-strawberry",
+        "name": "Jus Strawberry",
+        "category": "Original Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jus-mangga",
+        "name": "Jus Mangga",
+        "category": "Original Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jus-jeruk",
+        "name": "Jus Jeruk",
+        "category": "Original Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jus-nangka",
+        "name": "Jus Nangka",
+        "category": "Original Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jus-buah-naga-merah",
+        "name": "Jus Buah Naga Merah",
+        "category": "Original Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jus-jambu",
+        "name": "Jus Jambu",
+        "category": "Original Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "jus-nanas",
+        "name": "Jus Nanas",
+        "category": "Original Juice",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "delima",
+        "name": "Delima",
+        "category": "Mocktail",
+        "price": 29000,
+        "description": "Blueberry, strawberry, apple mint.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cordelia",
+        "name": "Cordelia",
+        "category": "Mocktail",
+        "price": 29000,
+        "description": "Mangga, rum, jasmine tea, soda.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "amber",
+        "name": "Amber",
+        "category": "Mocktail",
+        "price": 29000,
+        "description": "Vanilla, coconut water, orange.",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "indigo",
+        "name": "Indigo",
+        "category": "Mocktail",
+        "price": 29000,
+        "description": "Lemon, blueberry, soda.",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "kelapa-muda-utuh",
+        "name": "Kelapa Muda Utuh",
+        "category": "Traditional",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "kelapa-muda-gelas",
+        "name": "Kelapa Muda Gelas",
+        "category": "Traditional",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "es-campur",
+        "name": "Es Campur",
+        "category": "Traditional",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "es-teler",
+        "name": "Es Teler",
+        "category": "Traditional",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "es-dawet",
+        "name": "Es Dawet",
+        "category": "Traditional",
+        "price": 27000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "beras-kencur",
+        "name": "Beras Kencur",
+        "category": "Traditional",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "kunir-asem",
+        "name": "Kunir Asem",
+        "category": "Traditional",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sinom",
+        "name": "Sinom",
+        "category": "Traditional",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "wedang-jahe",
+        "name": "Wedang Jahe",
+        "category": "Traditional",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "penyetan-ayam",
+        "name": "Penyetan Ayam",
+        "category": "Food",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "penyetan-telor",
+        "name": "Penyetan Telor",
+        "category": "Food",
+        "price": 36000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "penyetan-lele",
+        "name": "Penyetan Lele",
+        "category": "Food",
+        "price": 38000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "penyetan-iga",
+        "name": "Penyetan Iga",
+        "category": "Food",
+        "price": 66000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sate-asin",
+        "name": "Sate Asin",
+        "category": "Food",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sate-asin-mozza",
+        "name": "Sate Asin Mozza",
+        "category": "Food",
+        "price": 33000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "ayam-bakar-klaten",
+        "name": "Ayam Bakar Klaten",
+        "category": "Food",
+        "price": 41000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-urap-ayam-suwir",
+        "name": "Nasi Urap Ayam Suwir",
+        "category": "Food",
+        "price": 37000,
+        "description": "",
+        "signature": true,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/nasi-urap-ayam-suwir.jpg"
+      },
+      {
+        "id": "lele-mangut",
+        "name": "Lele Mangut",
+        "category": "Food",
+        "price": 37000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "iga-bakar",
+        "name": "Iga Bakar",
+        "category": "Food",
+        "price": 68000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-campur-bali",
+        "name": "Nasi Campur Bali",
+        "category": "Food",
+        "price": 52000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng-padaswatu",
+        "name": "Nasi Goreng Padaswatu",
+        "category": "Food",
+        "price": 36000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng-spesial",
+        "name": "Nasi Goreng Spesial",
+        "category": "Food",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng-hongkong",
+        "name": "Nasi Goreng Hongkong",
+        "category": "Food",
+        "price": 36000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng-kemangi",
+        "name": "Nasi Goreng Kemangi",
+        "category": "Food",
+        "price": 36000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-goreng-iga",
+        "name": "Nasi Goreng Iga",
+        "category": "Food",
+        "price": 52000,
+        "description": "",
+        "signature": true,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/nasi-goreng-iga.jpg"
+      },
+      {
+        "id": "nasi-ayam-siram",
+        "name": "Nasi Ayam Siram",
+        "category": "Food",
+        "price": 39000,
+        "description": "",
+        "signature": true,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/nasi-ayam-siram.jpg"
+      },
+      {
+        "id": "bakmi-goreng",
+        "name": "Bakmi Goreng",
+        "category": "Food",
+        "price": 36000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "bakmi-kuah",
+        "name": "Bakmi Kuah",
+        "category": "Food",
+        "price": 34000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "burger",
+        "name": "Burger",
+        "category": "Food",
+        "price": 59000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "supreme-pizza",
+        "name": "Supreme Pizza",
+        "category": "Food",
+        "price": 65000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-aglio-olio",
+        "name": "Spaghetti Aglio Olio",
+        "category": "Food",
+        "price": 58000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-bolognese",
+        "name": "Spaghetti Bolognese",
+        "category": "Food",
+        "price": 58000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spaghetti-carbonara",
+        "name": "Spaghetti Carbonara",
+        "category": "Food",
+        "price": 58000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "snack-plater",
+        "name": "Snack Plater",
+        "category": "Snack",
+        "price": 43000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pisang-epe",
+        "name": "Pisang Epe",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pisang-goreng-madu",
+        "name": "Pisang Goreng Madu",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tempe-mendoan",
+        "name": "Tempe Mendoan",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "french-fries",
+        "name": "French Fries",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cireng",
+        "name": "Cireng",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tahu-walik",
+        "name": "Tahu Walik",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "onion-ring",
+        "name": "Onion Ring",
+        "category": "Snack",
+        "price": 29000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tahu-crispy",
+        "name": "Tahu Crispy",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tahu-petis",
+        "name": "Tahu Petis",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tahu-cabe-garam",
+        "name": "Tahu Cabe Garam",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "otak-otak-goreng",
+        "name": "Otak Otak Goreng",
+        "category": "Snack",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "fried-fish-dumpling-cheese",
+        "name": "Fried Fish Dumpling Cheese",
+        "category": "Snack",
+        "price": 29000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nastel-sambal-bawang",
+        "name": "Nastel Sambal Bawang",
+        "category": "Menu WFC",
+        "price": 22000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nastel-sambal-matah",
+        "name": "Nastel Sambal Matah",
+        "category": "Menu WFC",
+        "price": 22000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nastel-pontianak",
+        "name": "Nastel Pontianak",
+        "category": "Menu WFC",
+        "price": 22000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "nasi-putih",
+        "name": "Nasi Putih",
+        "category": "Additional",
+        "price": 6000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "telur",
+        "name": "Telur",
+        "category": "Additional",
+        "price": 6000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "sambal",
+        "name": "Sambal",
+        "category": "Additional",
+        "price": 5000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "kerupuk",
+        "name": "Kerupuk",
+        "category": "Additional",
+        "price": 5000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      }
+    ]
+  },
+  "flavorFinder": {
+    "title": "Bingung pesan apa?",
+    "subtitle": "Jawab tiga pertanyaan singkat, kami pilihkan menu Padaswatu yang paling pas dengan seleramu."
+  },
+  "reservation": {
+    "title": "Reservasi Meja",
+    "subtitle": "Isi detail kunjungan, pesan otomatis tersusun dan siap dikirim ke WhatsApp reservasi Padaswatu.",
+    "areas": [
+      "Rumah Kaca",
+      "Pendopo Bambu",
+      "Taman Outdoor"
+    ],
+    "timeSlots": [
+      "09:00",
+      "12:00",
+      "15:00",
+      "18:00",
+      "20:00"
+    ],
+    "maxGuests": 30
+  },
+  "eventCalculator": {
+    "title": "Estimasi Wedding & Acara",
+    "subtitle": "Harga buffet per pax dan add-on diambil dari price list Padaswatu 2026. Sewa venue dihitung terpisah: All Area Rp11,5 jt tanpa makanan, atau Rp19 jt sudah termasuk 50 pax. Minimal 50 pax di kalkulator ini asumsi demo.",
+    "packages": [
+      {
+        "id": "buffet-175",
+        "name": "Buffet 175K",
+        "pricePerPerson": 175000,
+        "minGuests": 50,
+        "includes": "Nasi, mie, sayur, ayam, es buah, air mineral"
+      },
+      {
+        "id": "buffet-200",
+        "name": "Buffet 200K",
+        "pricePerPerson": 200000,
+        "minGuests": 50,
+        "includes": "2 olahan nasi, mie, sayur, ayam, sambal, kerupuk, es buah"
+      },
+      {
+        "id": "buffet-230",
+        "name": "Buffet 230K",
+        "pricePerPerson": 230000,
+        "minGuests": 50,
+        "includes": "+ olahan daging atau seafood, es degan, buah potong"
+      },
+      {
+        "id": "buffet-270",
+        "name": "Buffet 270K",
+        "pricePerPerson": 270000,
+        "minGuests": 50,
+        "includes": "Daging + seafood, 2 sambal, gorengan, es degan, buah potong"
+      }
+    ],
+    "addons": [
+      {
+        "id": "sound-mic",
+        "name": "Sound + 2 Mic (4 jam)",
+        "flatPrice": 500000
+      },
+      {
+        "id": "projector",
+        "name": "Proyektor + Layar (5 jam)",
+        "flatPrice": 350000
+      }
+    ]
+  },
+  "feedbackFunnel": {
+    "title": "Gimana kunjunganmu hari ini?",
+    "subtitle": "Contoh alur QR di meja. Bintang 4-5 diarahkan ke ulasan Google Maps. Bintang 1-3 bisa cerita langsung di sini, terkirim anonim ke owner.",
+    "threshold": 4,
+    "googleMapsReviewUrl": "https://maps.google.com/?q=Padaswatu%20Eatery%20%26%20Coffee,%20Jl.%20Joyosuko%20Agung%201B,%20Merjosari,%20Malang"
+  },
+  "agency": {
+    "enabled": true,
+    "name": "hanvisuals",
+    "label": "Konsep Demo oleh hanvisuals",
+    "ctaText": "Tanya Versi Live",
+    "whatsapp": "6281334535073",
+    "instagram": "https://www.instagram.com/hanvisuals._",
+    "website": "https://hanvisuals-co.github.io"
+  }
+}
