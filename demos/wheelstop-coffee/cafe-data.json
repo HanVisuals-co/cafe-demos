@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "slug": "wheelstop-coffee",
+    "name": "Wheelstop Coffee",
+    "badgeNote": "Konsep Demo",
+    "city": "Malang",
+    "neighborhood": "Candi Panggung, Mojolangu",
+    "address": "Jl. Candi Panggung Dalam RRI No. 58, Mojolangu, Lowokwaru, Kota Malang",
+    "hours": "Setiap hari, 08.00 - 22.00 WIB",
+    "mapsUrl": "https://maps.app.goo.gl/ng2uLyURutUrXGHx9",
+    "instagramHandle": "@wheelstop.coffee",
+    "instagramUrl": "https://www.instagram.com/wheelstop.coffee/",
+    "whatsappNumber": "6285151948686",
+    "wordmark": "WHEELSTOP",
+    "wordmarkSub": "COFFEE SUPPLY"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#332113",
+      "surface": "#2A1A0E",
+      "surfaceAlt": "#3F2A1A",
+      "text": "#FFFDF1",
+      "muted": "#D8C2A3",
+      "accent": "#F2735C",
+      "accentHover": "#F68C78",
+      "accentText": "#241509",
+      "border": "#4A3220",
+      "borderStrong": "#A88763",
+      "darkBg": "#332113",
+      "darkSurface": "#2A1A0E",
+      "darkText": "#FFFDF1",
+      "darkMuted": "#D8C2A3",
+      "darkAccent": "#F2735C",
+      "darkAccentHover": "#F68C78",
+      "darkAccentText": "#241509",
+      "darkBorder": "#4A3220",
+      "darkBorderStrong": "#A88763"
+    },
+    "fonts": {
+      "display": "Rye",
+      "body": "Barlow Semi Condensed",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Rye&family=Barlow+Semi+Condensed:wght@300;400;500;600;700&display=swap"
+    },
+    "radius": {
+      "card": "4px",
+      "button": "2px",
+      "input": "2px"
+    }
+  },
+  "media": {
+    "logoImage": "",
+    "heroImage": "./assets/hero-cappuccino.jpg",
+    "heroAlt": "Cappuccino latte art di cangkir kuning Wheelstop",
+    "ambienceImage": "./assets/interior-glassblock.jpg",
+    "ambienceAlt": "Interior Wheelstop: dinding glass block, sofa kulit, lampu meja dan helm retro"
+  },
+  "hero": {
+    "headline": "For every road ahead.",
+    "subheadline": "Kedai kopi baru di Candi Panggung. Kopi, pasta, dan pastry untuk berhenti sebentar sebelum lanjut jalan: a good stop before a long day.",
+    "highlights": [
+      "Buka setiap hari 08.00 - 22.00",
+      "Kopi, pasta, snack, dan pastry",
+      "Reservasi meja langsung ke WhatsApp"
+    ],
+    "headlineParts": [
+      {
+        "t": "For every "
+      },
+      {
+        "t": "road ahead.",
+        "b": true
+      }
+    ]
+  },
+  "features": {
+    "interactiveMenu": true,
+    "flavorFinder": true,
+    "tableReservation": true,
+    "eventCalculator": true,
+    "feedbackFunnel": true
+  },
+  "motion": {
+    "enabled": true,
+    "motif": "none"
+  },
+  "menu": {
+    "title": "Daftar Menu",
+    "subtitle": "Nama dan harga dari buku menu Wheelstop. Harga bisa berubah, cek kembali di kafe.",
+    "signatureTitle": "Rekomendasi Wheelstop",
+    "signatureSubtitle": "Tiga menu yang wajib dicoba waktu mampir, sebelum lanjut jalan.",
+    "categories": [
+      "Classic Coffee",
+      "Black in Black",
+      "Coffee Milk",
+      "Refreshment",
+      "Milk Based",
+      "Tea Based",
+      "Pasta",
+      "Snacks",
+      "Pastry",
+      "Dessert"
+    ],
+    "items": [
+      {
+        "id": "americano",
+        "name": "Americano",
+        "category": "Classic Coffee",
+        "price": 22000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "cappucino",
+        "name": "Cappucino",
+        "category": "Classic Coffee",
+        "price": 28000,
+        "description": "Rainy days call for a warm cup of cappuccino.",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "magic",
+        "name": "Magic",
+        "category": "Classic Coffee",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "dirty-latte",
+        "name": "Dirty Latte",
+        "category": "Classic Coffee",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "moccacino",
+        "name": "Moccacino",
+        "category": "Classic Coffee",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "berry-manuka",
+        "name": "Berry Manuka",
+        "category": "Black in Black",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "mont-blanc",
+        "name": "Mont Blanc",
+        "category": "Black in Black",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopi-susu-kelapa",
+        "name": "Es Kopi Susu Kelapa",
+        "category": "Coffee Milk",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopi-susu-creamy",
+        "name": "Es Kopi Susu Creamy",
+        "category": "Coffee Milk",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopi-susu-strong",
+        "name": "Es Kopi Susu Strong",
+        "category": "Coffee Milk",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopi-susu-aren",
+        "name": "Es Kopi Susu Aren",
+        "category": "Coffee Milk",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "es-kopi-susu-mocha",
+        "name": "Es Kopi Susu Mocha",
+        "category": "Coffee Milk",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "iced",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "caramel-machiato",
+        "name": "Caramel Machiato",
+        "category": "Coffee Milk",
+        "price": 30000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "mojito",
+        "name": "Mojito",
+        "category": "Refreshment",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "orange-sunset",
+        "name": "Orange Sunset",
+        "category": "Refreshment",
+        "price": 30000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "in-the-sky",
+        "name": "In The Sky",
+        "category": "Refreshment",
+        "price": 28000,
+        "description": "A little dreamy, a little refreshing. Disajikan dengan leci dan daun mint.",
+        "signature": true,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/in-the-sky.jpg"
+      },
+      {
+        "id": "matcha",
+        "name": "Matcha",
+        "category": "Milk Based",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "coklat",
+        "name": "Coklat",
+        "category": "Milk Based",
+        "price": 32000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "choco-berry",
+        "name": "Choco Berry",
+        "category": "Milk Based",
+        "price": 35000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cookies-and-cream",
+        "name": "Cookies and Cream",
+        "category": "Milk Based",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "blusha",
+        "name": "Blusha",
+        "category": "Milk Based",
+        "price": 35000,
+        "description": "A little sweet, a little earthy.",
+        "signature": true,
+        "tags": {
+          "taste": "creamy",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/blusha.jpg"
+      },
+      {
+        "id": "tea",
+        "name": "Tea",
+        "category": "Tea Based",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "ice-lychee-tea",
+        "name": "Ice Lychee Tea",
+        "category": "Tea Based",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "lemon-tea",
+        "name": "Lemon Tea",
+        "category": "Tea Based",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "fresh",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "ice-milk-tea",
+        "name": "Ice Milk Tea",
+        "category": "Tea Based",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "iced",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "arumanis",
+        "name": "Arumanis",
+        "category": "Tea Based",
+        "price": 28000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "both",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "affogato",
+        "name": "Affogato",
+        "category": "Dessert",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "coffee"
+        }
+      },
+      {
+        "id": "matchagato",
+        "name": "Matchagato",
+        "category": "Dessert",
+        "price": 27000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spagetti-carbonara",
+        "name": "Spagetti Carbonara",
+        "category": "Pasta",
+        "price": 33000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spagetti-bolognese",
+        "name": "Spagetti Bolognese",
+        "category": "Pasta",
+        "price": 33000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "spagetti-aglio-olio",
+        "name": "Spagetti Aglio Olio",
+        "category": "Pasta",
+        "price": 33000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "french-fries",
+        "name": "French Fries",
+        "category": "Snacks",
+        "price": 23000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "tahu-walik",
+        "name": "Tahu Walik",
+        "category": "Snacks",
+        "price": 24000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pisang-goreng-wijen",
+        "name": "Pisang Goreng Wijen",
+        "category": "Snacks",
+        "price": 25000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "singkong-keju-meletus",
+        "name": "Singkong Keju Meletus",
+        "category": "Snacks",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "creamy",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "cireng",
+        "name": "Cireng",
+        "category": "Snacks",
+        "price": 20000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "bold",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "donat-kampung",
+        "name": "Donat Kampung",
+        "category": "Snacks",
+        "price": 7000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "croissant-almond",
+        "name": "Croissant Almond",
+        "category": "Pastry",
+        "price": 30000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "pain-au-suisse",
+        "name": "Pain au Suisse",
+        "category": "Pastry",
+        "price": 26000,
+        "description": "",
+        "signature": false,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        }
+      },
+      {
+        "id": "waffle-salted-caramel",
+        "name": "Waffle Salted Caramel",
+        "category": "Dessert",
+        "price": 32000,
+        "description": "Waffle dengan es krim dan siraman salted caramel.",
+        "signature": true,
+        "tags": {
+          "taste": "sweet",
+          "temp": "hot",
+          "caffeine": "non-coffee"
+        },
+        "image": "./assets/waffle-salted-caramel.jpg"
+      }
+    ]
+  },
+  "flavorFinder": {
+    "title": "Bingung pesan apa?",
+    "subtitle": "Jawab tiga pertanyaan singkat, kami pilihkan menu Wheelstop yang paling pas dengan seleramu."
+  },
+  "reservation": {
+    "title": "Reservasi Meja",
+    "subtitle": "Isi detail kunjungan, pesan otomatis tersusun dan siap dikirim ke WhatsApp Wheelstop.",
+    "areas": [
+      "Indoor",
+      "Sofa",
+      "Meja Kerja"
+    ],
+    "timeSlots": [
+      "08:00",
+      "11:00",
+      "14:00",
+      "17:00",
+      "20:00"
+    ],
+    "maxGuests": 12
+  },
+  "eventCalculator": {
+    "title": "Estimasi Kumpul Rombongan",
+    "subtitle": "Hitung cepat kisaran biaya kumpul komunitas atau touring (angka simulasi demo, bukan harga resmi Wheelstop).",
+    "packages": [
+      {
+        "id": "coffee-stop",
+        "name": "Coffee Stop Rombongan",
+        "pricePerPerson": 45000,
+        "minGuests": 8,
+        "includes": "1 minuman + 1 snack per orang"
+      },
+      {
+        "id": "touring-breakfast",
+        "name": "Sarapan Sebelum Touring",
+        "pricePerPerson": 60000,
+        "minGuests": 10,
+        "includes": "1 kopi + 1 pasta atau pastry per orang"
+      },
+      {
+        "id": "community-night",
+        "name": "Kumpul Komunitas Malam",
+        "pricePerPerson": 55000,
+        "minGuests": 12,
+        "includes": "1 minuman + snack platter meja"
+      }
+    ],
+    "addons": [
+      {
+        "id": "snack-platter",
+        "name": "Snack Platter Tambahan",
+        "flatPrice": 120000
+      },
+      {
+        "id": "reserved-area",
+        "name": "Area Khusus Rombongan (2 jam)",
+        "flatPrice": 200000
+      }
+    ]
+  },
+  "feedbackFunnel": {
+    "title": "Gimana kunjunganmu hari ini?",
+    "subtitle": "Contoh alur QR di meja. Bintang 4-5 diarahkan ke Google Maps Wheelstop. Bintang 1-3 bisa cerita langsung di sini, terkirim anonim ke owner.",
+    "threshold": 4,
+    "googleMapsReviewUrl": "https://maps.app.goo.gl/ng2uLyURutUrXGHx9"
+  },
+  "agency": {
+    "enabled": true,
+    "name": "hanvisuals",
+    "label": "Konsep Demo oleh hanvisuals",
+    "ctaText": "Tanya Versi Live",
+    "whatsapp": "6281334535073",
+    "instagram": "https://www.instagram.com/hanvisuals._",
+    "website": "https://hanvisuals-co.github.io"
+  }
+}

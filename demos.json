@@ -54,5 +54,12 @@
     "city": "Malang",
     "themeSummary": "Oxblood Modern Dining (rencana acara) · Cinzel + Jost",
     "path": "./demos/oura-malang/"
+  },
+  {
+    "slug": "wheelstop-coffee",
+    "name": "Wheelstop Coffee",
+    "city": "Malang",
+    "themeSummary": "Cokelat Logo & Merah Menu (retro road) · Rye + Barlow Semi Condensed",
+    "path": "./demos/wheelstop-coffee/"
   }
 ]
