@@ -55,7 +55,7 @@
     "ambienceAlt": ""
   },
   "hero": {
-    "headline": "Semua kue TOUS les JOURS, satu halaman, langsung ke WhatsApp.",
+    "headline": "Pesan TOUS les JOURS lewat WA.",
     "subheadline": "Bakery & cafe Korea pertama di Indonesia. Katalog kue, hampers Holiday Lights On, ukuran kue per jumlah tamu, dan 80+ toko, tanpa membuka PDF satu per satu dari Linktree.",
     "highlights": [
       "Bersertifikat Halal",
@@ -64,14 +64,14 @@
     ],
     "headlineParts": [
       {
-        "t": "Semua kue "
+        "t": "Pesan "
       },
       {
         "t": "TOUS les JOURS",
         "b": true
       },
       {
-        "t": ", satu halaman, langsung ke WhatsApp."
+        "t": " lewat WA."
       }
     ]
   },

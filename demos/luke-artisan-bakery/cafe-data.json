@@ -55,7 +55,7 @@
     "ambienceAlt": ""
   },
   "hero": {
-    "headline": "Pre-order hampers Natal, tanpa bolak-balik DM.",
+    "headline": "Hampers Natal dalam satu pesan.",
     "subheadline": "Bakery dan eatery klasik di Oro-oro Dowo. Pilih roti, whole cake, atau Christmas Hampers, lalu kirim seluruh pesanan ke WhatsApp Luke dalam satu pesan.",
     "highlights": [
       "Croissant mulai Rp22.000",
@@ -64,14 +64,11 @@
     ],
     "headlineParts": [
       {
-        "t": "Pre-order "
-      },
-      {
-        "t": "hampers Natal",
+        "t": "Hampers Natal",
         "b": true
       },
       {
-        "t": ", tanpa bolak-balik DM."
+        "t": " dalam satu pesan."
       }
     ]
   },

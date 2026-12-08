@@ -72,7 +72,7 @@
 
 /* Hero: product photo on black, copy small and calm */
 .hero-section {
-  background-color: #000;
+  background-color: #0E0806;
   align-items: flex-end;
 }
 
@@ -82,7 +82,7 @@
 
 /* Mobile: photo on top, copy sits on near-black at the bottom */
 .hero-scrim {
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.1) 30%, rgba(0, 0, 0, 0.85) 58%, #000 78%);
+  background: linear-gradient(180deg, rgba(14, 8, 6, 0.5) 0%, rgba(14, 8, 6, 0.1) 30%, rgba(14, 8, 6, 0.85) 58%, #0E0806 78%);
 }
 
 .hero-copy {
@@ -128,7 +128,7 @@
   }
 
   .hero-scrim {
-    background: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.6) 22%, rgba(0, 0, 0, 0) 55%);
+    background: linear-gradient(90deg, #0E0806 0%, rgba(14, 8, 6, 0.6) 22%, rgba(14, 8, 6, 0) 55%);
   }
 
   .hero-copy {
@@ -647,4 +647,39 @@
 
 .section-rail-track {
   box-shadow: 0 0 4px rgba(0, 0, 0, 0.6);
+}
+
+/* Rekomendasi: satu kartu utama + sisanya bertumpuk di kanan, bukan kolom sama lebar */
+@media (min-width: 1024px) {
+  .signature-grid {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+  .signature-card:first-child:nth-last-child(3) { grid-row: span 2; }
+  .signature-card:first-child:nth-last-child(4) { grid-row: span 3; }
+  .signature-card:first-child:nth-last-child(n+3) .signature-media { flex: 1; min-height: 300px; }
+  .signature-card:first-child:nth-last-child(n+3) .signature-media img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .signature-card:first-child:nth-last-child(n+3) .signature-body { flex: 0 0 auto; }
+  .signature-card:first-child:nth-last-child(n+3) ~ .signature-card { flex-direction: row; }
+  .signature-card:first-child:nth-last-child(n+3) ~ .signature-card .signature-media { flex: 0 0 42%; }
+  .signature-card:first-child:nth-last-child(n+3) ~ .signature-card .signature-media img {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+/* Grain tipis supaya gradasi gelap tidak banding di layar asli */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }

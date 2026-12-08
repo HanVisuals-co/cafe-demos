@@ -109,7 +109,7 @@ body,
 .hero-headline {
   color: var(--text);
   font-weight: 300;
-  font-size: clamp(2.4rem, 5.2vw, 4.2rem);
+  font-size: clamp(2.4rem, 4.6vw, 3.7rem);
   line-height: 1.08;
   letter-spacing: -0.02em;
 }
@@ -1105,5 +1105,29 @@ body.has-cart .agency-badge {
 
   @keyframes size-pop {
     from { transform: scale(0.6); }
+  }
+}
+
+/* Rekomendasi: satu kartu utama + sisanya bertumpuk di kanan, bukan kolom sama lebar */
+@media (min-width: 1024px) {
+  .signature-grid {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+  .signature-card:first-child:nth-last-child(3) { grid-row: span 2; }
+  .signature-card:first-child:nth-last-child(4) { grid-row: span 3; }
+  .signature-card:first-child:nth-last-child(n+3) .signature-media { flex: 1; min-height: 300px; }
+  .signature-card:first-child:nth-last-child(n+3) .signature-media img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .signature-card:first-child:nth-last-child(n+3) .signature-body { flex: 0 0 auto; }
+  .signature-card:first-child:nth-last-child(n+3) ~ .signature-card { flex-direction: row; }
+  .signature-card:first-child:nth-last-child(n+3) ~ .signature-card .signature-media { flex: 0 0 42%; }
+  .signature-card:first-child:nth-last-child(n+3) ~ .signature-card .signature-media img {
+    height: 100%;
+    aspect-ratio: auto;
   }
 }
